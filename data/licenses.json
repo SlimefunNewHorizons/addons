@@ -167,7 +167,8 @@
  "DrakesNanotech": {
   "archived": false,
   "issues": true,
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "site": true
  },
  "DrakesPurpur": {
   "archived": false,
@@ -527,7 +528,8 @@
  "MultiverseCreatures": {
   "archived": false,
   "issues": true,
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "site": true
  },
  "MultiverseGambling": {
   "archived": false,
@@ -542,12 +544,14 @@
  "MultiverseProgramming": {
   "archived": false,
   "issues": true,
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "site": true
  },
  "MultiverseTinker": {
   "archived": false,
   "issues": true,
-  "license": ""
+  "license": "",
+  "site": true
  },
  "MusicMP3-Downloader": {
   "archived": false,

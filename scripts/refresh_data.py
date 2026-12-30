@@ -28,9 +28,9 @@ def entry(p):
 with ThreadPoolExecutor(4) as pool:
     mirror = dict(filter(None, pool.map(entry, get("projects"))))
 out = subprocess.run(["gh", "api", "--paginate", "orgs/SlimefunNewHorizons/repos?type=public&per_page=100", "--jq",
-    '.[]|[.name,(.license.spdx_id//""),(.archived|tostring),(.has_issues|tostring)]|@tsv'], capture_output=True, text=True, check=True).stdout
-licenses = {n: {"license": "" if l == "NOASSERTION" else l, "archived": a == "true", "issues": i == "true"}
-            for n, l, a, i in (r.split("\t") for r in out.splitlines())}
+    '.[]|[.name,(.license.spdx_id//""),(.archived|tostring),(.has_issues|tostring),(.has_pages|tostring)]|@tsv'], capture_output=True, text=True, check=True).stdout
+licenses = {n: {"license": "" if l == "NOASSERTION" else l, "archived": a == "true", "issues": i == "true", **({"site": True} if s == "true" and n not in ("addons", "maven-repo") else {})}
+            for n, l, a, i, s in (r.split("\t") for r in out.splitlines())}
 assert len(mirror) > 50 and len(licenses) > 50, "suspiciously small answer, keeping the previous data"
 save("mirror.json", mirror)
 save("licenses.json", licenses)

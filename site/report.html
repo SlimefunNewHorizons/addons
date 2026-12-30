@@ -1,0 +1,37 @@
+<div id="report" data-api="https://pack.drakescraft.cl/reports/api/">
+<div id="v-form"><div class="top"><h1>Report a bug</h1>
+<p>Found an addon or Slimefun 6 doing something wrong? Show us what happened. We credit you by name when the report is accepted.</p>
+<p class="meta">You can write in English. <span lang="es">También puedes escribir en español.</span></p></div>
+<form id="f" class="rep" novalidate>
+<div class="panel">
+<fieldset><legend>Where did it happen?</legend><div class="opts">
+<label><input type="radio" name="place" value="own" checked><span><b>My own server</b>With files from this website</span></label>
+<label><input type="radio" name="place" value="drakescraft"><span><b>DrakesCraft server</b>mc.drakescraft.cl</span></label>
+<label><input type="radio" name="place" value="other"><span><b>Another server</b>Someone else runs it</span></label>
+<label><input type="radio" name="place" value="old"><span><b>Slimefun 4 or older</b>Or another build of it</span></label></div></fieldset>
+<div class="note" id="old" hidden><p><b>We only maintain Slimefun 6 and the addons on this website.</b></p><p>Slimefun 4 files come from other teams. Try the same thing with the files from our <a href="addons.html">addons page</a>. If it still happens, come back and choose "My own server".</p></div>
+<div class="note" id="server" hidden><p><b>The server has its own tickets.</b></p><p>They ask for your game mode and player name, so the team can find what happened.</p><p><a class="btn sm" href="https://web.drakescraft.cl/tickets-en.html">Open a server ticket</a></p><p lang="es"><a href="https://web.drakescraft.cl/tickets.html">Abrir un ticket en español</a></p></div>
+<div id="rest">
+<label>Which addon?<select name="addon" required><option value="">Choose one</option><option value="not-sure">I'm not sure</option>{{reportoptions}}</select><small class="err" id="e-addon"></small></label>
+<div class="tip" id="unsure" hidden><p>That is fine. These can help us find it:</p><ul><li>The name of the item or machine, exactly as it appears in the game. You can <a href="items.html" target="_blank">look it up here</a>.</li><li>If you run the server: the newest file in <code>plugins/Slimefun/error-reports</code> and the answer to <code>/sf versions</code>.</li></ul></div>
+<label>What goes wrong, in one sentence?<input name="title" maxlength="120" required placeholder="Cargo node stops moving items after a restart"><small class="err" id="e-title"></small></label>
+<label>What happened, step by step?<textarea name="detail" rows="9" maxlength="6000" required placeholder="1. I placed…&#10;2. I clicked…&#10;3. I expected… but instead…"></textarea><span class="row"><small class="err" id="e-detail"></small><small id="count"></small></span></label>
+<fieldset><legend>Show it <span class="opt">at least one helps a lot</span></legend>
+<div class="drop" id="drop"><p><b>Drop photos here</b>, paste them, or</p><button type="button" class="btn sm" id="pick">Choose photos</button><input type="file" id="photos" accept="image/png,image/jpeg,image/webp" multiple hidden><p class="meta">Up to 4, PNG, JPG or WebP. We make them smaller for you.</p><div class="thumbs" id="thumbs"></div></div><small class="err" id="e-photo" role="alert"></small>
+<label>Video link<input name="video" type="url" maxlength="200" placeholder="https://youtu.be/…"><small class="err" id="e-video"></small><small>YouTube, Streamable, Medal, Twitch, Vimeo, Imgur or Google Drive</small></label></fieldset>
+<details id="tech"><summary>Versions and server log</summary><div class="three">
+<label>Minecraft version<input name="mc" maxlength="60" placeholder="{{mc}}"></label><label>Slimefun file date or version<input name="sf" maxlength="60"></label><label>Addon file date or version<input name="ver" maxlength="60"></label></div>
+<label>Server log or Slimefun error report<input type="file" id="log" accept=".log,.txt,.err,text/plain"><small>A text file, up to 1 MB. We remove IP addresses, emails and passwords we recognize, but check it before you send it.</small><small class="err" id="e-log" role="alert"></small></label></details>
+<fieldset><legend>Who should we credit?</legend><label>Minecraft name, or the name you want us to show<input name="credit" maxlength="40" required autocomplete="nickname"><small class="err" id="e-credit"></small></label>
+<label class="ck"><input type="checkbox" name="premium" checked><span>This is my Minecraft Java account name</span></label></fieldset>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<p class="meta">Do not include passwords, real names or addresses. Your text, photos, video and log stay private: only our team and the AI tools we use to find bugs read them. The list below shows the report number, the addon and the date at once. If we accept the report, it also shows a short title and your credit name.</p>
+<button class="btn" id="send">Send report</button><p id="msg" role="status"></p></div></div>
+<aside><h2>What happens next</h2><ol class="path"><li><b>You get a private link</b><span>It is the only way to follow the report, so keep it. This browser remembers it too.</span></li><li><b>A person reviews it</b><span>Then we try to make the bug happen on our side.</span></li><li><b>You check the link</b><span>We will not message you. If something is missing or we have an answer, the link shows it.</span></li><li><b>The fix gets your name</b><span>The list shows the date of the file that fixes it.</span></li></ol>
+<div id="mine" hidden><h2>Your reports</h2><div id="minelist"></div></div></aside></form></div>
+<div id="v-status" hidden><p style="padding-top:44px"><a href="report.html" id="back">Report another bug</a></p><div id="card"></div></div>
+<section id="board"><h2>Reports so far</h2><div class="tools"><label class="grow">Addon<select id="b-addon"><option value="">All addons</option></select></label><label>Status<select id="b-status"><option value="">Any status</option></select></label></div><p class="meta" id="b-msg" role="status">Loading reports…</p><div class="blist" id="blist"></div></section>
+<section class="cols"><div><h2>What we keep</h2><p>Photos are converted to a new file, which removes the location and other hidden data. Your text, photos and logs are deleted 90 days after the report is closed. Local safety copies last up to 7 more days. The public line stays.</p><p>You can delete your report at any time from its private link.</p></div>
+<div><h2>Other questions</h2><p>To get help with an installation or talk to other people, use the <a href="index.html#discord">Discord servers</a>. For a security problem that others could abuse, send it here. Only the report number, the addon and the date are public before a person reads it.</p></div></section>
+<noscript><p class="note">The report form needs JavaScript.</p></noscript></div>
+<script src="static/report.js"></script>

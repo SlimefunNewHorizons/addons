@@ -88,7 +88,7 @@ def detail(a):
              ("Author", esc(a["author"]) or "See the source"), ("License", license_of(a))]
     if m["commands"]:
         facts.append(("Commands", " ".join(f"<code>/{esc(c)}</code>" for c in m["commands"][:12])))
-    links = f'<a href="{repo}">Source code</a>' + (f'<a href="{repo}/issues">Report a bug</a>' if licenses.get(a["repo"], {}).get("issues") else "")
+    links = f'<a href="{repo}">Source code</a>' + f'<a href="../report.html#addon={slug(a)}">Report a bug</a>' + (f'<a href="https://slimefunnewhorizons.github.io/{esc(a["repo"])}/">Its own website</a>' if licenses.get(a["repo"], {}).get("site") else "")
     return (f'<div class="top"><p><a href="../addons.html">All addons</a></p><div class="title">{cube(a["category"])}<h1>{esc(a["name"])}</h1></div><p style="font-size:1.15rem;margin-top:16px">{esc(a["text"])}</p>'
             f'<div class="btns"><a class="btn" href="{file_url(b)}">Download {b["size"] / 1048576:.1f} MB</a><a class="btn alt" href="../islands.html#{slug(a)}">Visit its island</a></div>{warning}<div class="split"><div><h2>Versions</h2><div class="scroll"><table><thead><tr><th>Version</th><th>What changed</th><th>File</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p class="meta" style="margin-top:14px">SHA-256 of the newest file: <code>{b["sha256"]}</code></p></div>'
@@ -200,6 +200,7 @@ drawn = set(re.findall(r"^    '?([a-z0-9-]+)'?: \['", (root / "docs/static/world
 for a in items:
     if slug(a) not in drawn: print("no island scene for", slug(a))
 (root / "docs/islands.json").write_text(json.dumps({"rows": isle["rows"], "islands": isles}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+reportoptions = "".join(f'<optgroup label="{esc(c)}">' + "".join(f'<option value="{slug(a)}">{esc(a["name"])}</option>' for a in items if a["category"] == c) + "</optgroup>" for c in dict.fromkeys(a["category"] for a in items))
 islelist = "".join(f'<h3 style="margin:22px 0 10px">{esc(c)}</h3><div class="tags">' + "".join(f'<a class="tag" href="#{slug(a)}">{esc(a["name"])}</a>' for a in items if a["category"] == c) + "</div>" for c in dict.fromkeys(a["category"] for a in items))
 
 starter = load("data/starter.json")
@@ -221,7 +222,7 @@ values = {
     "builds": str(sum(len(mirror[a["key"]]["builds"]) for a in items)), "testdate": boot["date"], "bench": bench,
     "starter": "".join(f'<tr><td><b>{n.replace("Slimefun6", "Slimefun 6")}</b></td><td>{esc(t[1])}</td><td><a href="{file_url(mirror[by_name[n.lower()]]["builds"][0])}">Download</a></td></tr>' for n, t in starter.items()),
     "options": "".join(f"<option>{esc(c)}</option>" for c in sorted({a["category"] for a in items})), "cards": "".join(map(card, items)),
-    "islecount": str(len(items)), "islelist": islelist,
+    "reportoptions": reportoptions, "islecount": str(len(items)), "islelist": islelist,
     "actrepos": str(len(tracked)), "actiso": act["checked"], "actchecked": date(act["checked"], True) + " at " + act["checked"][11:16] + " UTC", "actcards": "".join(map(act_card, hot)), "actlog": act_log(),
     "actoptions": "".join(f"<option>{esc(r['name'])}</option>" for r in sorted(tracked, key=lambda r: r["name"].lower()) if r["commits"]), "actauthors": "".join(f"<option>{esc(n)}</option>" for n in sorted({c["by"] for r in tracked for c in r["commits"]}, key=str.lower)),
     "actbranches": str(sum(len(r["branches"]) for r in tracked)), "acttable": "".join(f'<tr><td><a href="{GH}{esc(r["name"])}">{esc(r["name"])}</a></td><td>{branches(r)}</td><td>{esc(r["release"]["tag"]) + "<br><span class=meta>" + date(r["release"]["at"], True) + "</span>" if r["release"] else "None"}</td></tr>' for r in sorted(tracked, key=lambda r: r["name"].lower())),
@@ -234,7 +235,7 @@ values = {
 }
 fill = lambda p: re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], (root / f"site/{p}.html").read_text(encoding="utf-8"))
 TODAY = max(b["date"] for m in mirror.values() for b in m["builds"])
-nav = {"index": "Home", "guide": "Build a server", "addons": "Addons", "islands": "Islands", "items": "Items", "learn": "How to play", "textures": "Textures", "updates": "Updates", "drakescraft": "DrakesCraft"}
+nav = {"index": "Home", "guide": "Guide", "addons": "Addons", "islands": "Islands", "items": "Items", "learn": "How to play", "textures": "Textures", "updates": "Updates", "report": "Report a bug", "drakescraft": "DrakesCraft"}
 urls = []
 
 JACK = {"@type": "Person", "@id": SITE + "#jackstar", "name": "JackStar6677-1", "url": "https://github.com/JackStar6677-1"}
@@ -275,7 +276,7 @@ def write(path, title, desc, body, base="", active="", graph=(), changed=None):
 <div class="who"><a href="https://web.drakescraft.cl/"><img src="{base}static/drakescraft.webp" alt="DrakesCraft website" width="56" height="56" loading="lazy"></a><p><b>Built around <a href="https://web.drakescraft.cl/">DrakesCraft</a></b><br>The server that uses this set daily</p></div>
 <div class="who"><i class="star" aria-hidden="true"></i><p><b>Runs on Star</b><br>The server that builds and serves the plugin files</p></div></div>
 <p class="links"><a href="https://github.com/JackStar6677-1">JackStar6677-1 on GitHub</a><a href="https://github.com/SlimefunNewHorizons">SlimefunNewHorizons on GitHub</a><a href="https://discord.gg/BfV4ve3ZNY">Slimefun: New Horizons Discord (help and addons)</a><a href="https://discord.gg/rv3vtXZTk7">DrakesCraft Discord (our server)</a><a href="https://web.drakescraft.cl/index-en.html">DrakesCraft website</a><a href="https://github.com/SlimefunNewHorizons/Slimefun6">Slimefun 6 source</a><a href="https://maven.drakescraft.cl">Maven for developers</a></p>
-<p>Independent community project by DrakesCraft Labs, not affiliated with Mojang or the original Slimefun team. Addons keep their original authors and licenses. Wrong credit? <a href="https://github.com/SlimefunNewHorizons/addons/issues">Tell us</a> and we will fix it.</p></div></footer><script src="{base}static/site.js"></script>{scene}</body></html>
+<p>Independent community project by DrakesCraft Labs, not affiliated with Mojang or the original Slimefun team. Addons keep their original authors and licenses. Wrong credit? <a href="https://github.com/SlimefunNewHorizons/addons/issues">Tell us</a> and we will fix it. Found a bug? <a href="{base}report.html">Report it here</a>.</p></div></footer><script src="{base}static/site.js"></script>{scene}</body></html>
 """
     (root / "docs" / path).write_text(out, encoding="utf-8", newline="\n")
 
@@ -291,6 +292,7 @@ write("drakescraft.html", "DrakesCraft, a Slimefun server for Java and Bedrock",
 write("items.html", "Slimefun items and recipes", f'Search {tex["items"]:,} Slimefun items from {len(wiki["A"]) - 1} addons: recipe, machine, research cost and what each item is used for.', fill("items"), active="items", graph=[crumbs(("Items", "items.html"))], changed=wiki["gen"])
 write("learn.html", "How to play Slimefun: first machines, dust and power", "Slimefun for beginners: how to build each multiblock machine, get your first metal dust, use the Output Chest and fix a machine that stops.", fill("learn"), active="learn", graph=[crumbs(("How to play", "learn.html"))])
 write("islands.html", "Slimefun addon islands: a 3D map of every addon", f"Fly over {len(items)} floating islands, one for each Slimefun addon, with real items, scenes and links to download them.", fill("islands"), active="islands", graph=[crumbs(("Islands", "islands.html"))])
+write("report.html", "Report a Slimefun bug", f"Report a bug in Slimefun 6 or one of its {total} addons with photos, a video or a log, and follow it with a private link. No account needed.", fill("report"), active="report", graph=[crumbs(("Report a bug", "report.html"))])
 write("updates.html", "Slimefun 6 and addons: latest commits and branches", f"Follow the development of Slimefun 6, Networks V6, MultiverseNets and {len(tracked)} projects: recent commits, active branches and releases.", fill("updates"), active="updates", graph=[crumbs(("Updates", "updates.html"))], changed=act["checked"][:10])
 write("textures.html", "Slimefun texture pack for Minecraft 1.21.5 to " + MC, f'Free Slimefun resource pack with {tex["pack"]["ids"]:,} items and addons covered. Download, install on your server, coverage by addon and artist credits.', fill("textures"), active="textures",
       graph=[crumbs(("Textures", "textures.html")), {"@type": "SoftwareApplication", "name": "Slimefun Texture, Drake edition", "applicationCategory": "GameApplication", "operatingSystem": f"Minecraft Java 1.21.5 to {MC}", "softwareVersion": tex["pack"]["version"], "downloadUrl": tex["pack"]["url"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}])
@@ -326,6 +328,7 @@ put("llms.txt", f"""# Slimefun 6
 - [How to play]({SITE}learn.html): first machines, metal dust, Output Chest, power problems.
 - [Textures]({SITE}textures.html): the resource pack, how to install it and who made the art.
 - [Islands]({SITE}islands.html): interactive 3D map with one island per addon.
+- [Report a bug]({SITE}report.html): form with photos, video and logs, plus the public list of accepted reports.
 - [Updates]({SITE}updates.html): recent commits, active branches and releases of every public project.
 - [Catalog as JSON]({SITE}catalog.json): every addon with its latest file, SHA-256, dependencies and test result.
 - [DrakesCraft]({SITE}drakescraft.html): the Java and Bedrock server that runs this set, at mc.drakescraft.cl.
