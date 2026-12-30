@@ -1,0 +1,682 @@
+{
+ "pack": {
+  "url": "https://github.com/SlimefunNewHorizons/Slimefun-Texture-Drake/releases/download/v2.5.0/DrakesCraft-Slimefun-Texture-2.5.0.zip",
+  "version": "2.5.0",
+  "size": 3500249,
+  "sha1": "f2908175adf5f0752acebf5dba1ebb8dbae67bb5",
+  "sha256": "3e9dead38f03339d8e6a3d1585a8a7840b581fe538ee9b0741e8e348fb0139d1",
+  "definitions": 327,
+  "models": 4070,
+  "textures": 2818,
+  "ids": 2374,
+  "credits": {
+   "Raulh22": "https://www.planetminecraft.com/texture-pack/slimefun-texture-by-raulh22/",
+   "Den4enko": "https://github.com/Den4enko/Slimefun-Resourcepack",
+   "LoneDev": " https://www.spigotmc.org/resources/addon-slimefun4-textures-for-itemsadder.83877/",
+   "Caribax": "https://github.com/Mooy1/InfinityExpansion/releases/tag/v1",
+   "ybw0014": "https://gzss.link/sf-texture",
+   "DragonMysterious": "On Discord",
+   "AnsonYK": "On Discord",
+   "Sofia Redmond": "https://github.com/SofiaRedmond",
+   "Jerry": "https://github.com/Keeywe",
+   "haiman": "https://github.com/haiman233",
+   "RelativoBR": "https://github.com/RelativoBR",
+   "Filosofas154": "https://github.com/Filosofas154",
+   "JustAHuman-xD": "https://github.com/JustAHuman-xD",
+   "MathMelo": "https://www.planetminecraft.com/texture-pack/slimefun-supreme-resource-pack",
+   "Pandicka": "https://github.com/AlmostPanda"
+  }
+ },
+ "items": 12298,
+ "all": 20458,
+ "covered": 9274,
+ "by_pack": {
+  "texture": 2179,
+  "server": 7095,
+  "stand_in": 3024
+ },
+ "date": "2026-12-28",
+ "sheets": 25,
+ "addons": [
+  {
+   "n": "Slimefun",
+   "s": "slimefun",
+   "p": "slimefun6",
+   "items": 677,
+   "texture": 529,
+   "server": 53
+  },
+  {
+   "n": "AdvancedTech",
+   "s": "advancedtech",
+   "p": "advancedtech",
+   "items": 9,
+   "texture": 0,
+   "server": 5
+  },
+  {
+   "n": "AlchimiaVitae",
+   "s": "alchimiavitae",
+   "p": "alchimiavitae",
+   "items": 33,
+   "texture": 0,
+   "server": 32
+  },
+  {
+   "n": "BetterChests",
+   "s": "betterchests",
+   "p": "betterchests",
+   "items": 38,
+   "texture": 0,
+   "server": 38
+  },
+  {
+   "n": "BetterReactor",
+   "s": "betterreactor",
+   "p": "betterreactor",
+   "items": 13,
+   "texture": 0,
+   "server": 11
+  },
+  {
+   "n": "Bump",
+   "s": "bump",
+   "p": "bump",
+   "items": 38,
+   "texture": 32,
+   "server": 5
+  },
+  {
+   "n": "ChestTerminal",
+   "s": "chestterminal",
+   "p": "chestterminal",
+   "items": 9,
+   "texture": 0,
+   "server": 5
+  },
+  {
+   "n": "ColoredEnderChests",
+   "s": "coloredenderchests",
+   "p": "",
+   "items": 32,
+   "texture": 0,
+   "server": 32
+  },
+  {
+   "n": "CompressionCraft",
+   "s": "compressioncraft",
+   "p": "",
+   "items": 318,
+   "texture": 0,
+   "server": 318
+  },
+  {
+   "n": "Coronalis",
+   "s": "coronalis",
+   "p": "coronalis",
+   "items": 9,
+   "texture": 0,
+   "server": 2
+  },
+  {
+   "n": "CrystamaeHistoria",
+   "s": "crystamaehistoria",
+   "p": "crystamaehistoria",
+   "items": 319,
+   "texture": 0,
+   "server": 179
+  },
+  {
+   "n": "Cultivation",
+   "s": "cultivation",
+   "p": "cultivation",
+   "items": 1401,
+   "texture": 97,
+   "server": 1077
+  },
+  {
+   "n": "DankTech2",
+   "s": "danktech2",
+   "p": "danktech2",
+   "items": 29,
+   "texture": 0,
+   "server": 2
+  },
+  {
+   "n": "DemonicExpansion",
+   "s": "demonicexpansion",
+   "p": "demonicexpansion",
+   "items": 9,
+   "texture": 0,
+   "server": 8
+  },
+  {
+   "n": "Drakes Nanotech",
+   "s": "drakes-nanotechnology-stark-engineering",
+   "p": "",
+   "items": 158,
+   "texture": 0,
+   "server": 143
+  },
+  {
+   "n": "Drugfun",
+   "s": "drugfun",
+   "p": "drugfun",
+   "items": 1,
+   "texture": 0,
+   "server": 1
+  },
+  {
+   "n": "DyeBench",
+   "s": "dyebench",
+   "p": "",
+   "items": 17,
+   "texture": 0,
+   "server": 17
+  },
+  {
+   "n": "DyedBackpacks",
+   "s": "dyedbackpacks",
+   "p": "dyedbackpacks",
+   "items": 96,
+   "texture": 96,
+   "server": 0
+  },
+  {
+   "n": "DynaTech",
+   "s": "dynatech",
+   "p": "dynatech",
+   "items": 122,
+   "texture": 0,
+   "server": 103
+  },
+  {
+   "n": "EcoPower",
+   "s": "ecopower",
+   "p": "ecopower",
+   "items": 12,
+   "texture": 0,
+   "server": 1
+  },
+  {
+   "n": "ElectricSpawners",
+   "s": "electricspawners",
+   "p": "electricspawners",
+   "items": 27,
+   "texture": 27,
+   "server": 0
+  },
+  {
+   "n": "ElementManipulation",
+   "s": "elementmanipulation",
+   "p": "elementmanipulation",
+   "items": 126,
+   "texture": 0,
+   "server": 126
+  },
+  {
+   "n": "EMCTech",
+   "s": "emctech",
+   "p": "emctech",
+   "items": 37,
+   "texture": 0,
+   "server": 37
+  },
+  {
+   "n": "EquivalencyTech",
+   "s": "equivalencytech",
+   "p": "equivalencytech",
+   "items": 8,
+   "texture": 0,
+   "server": 2
+  },
+  {
+   "n": "ExoticGarden",
+   "s": "exoticgarden",
+   "p": "exoticgarden",
+   "items": 263,
+   "texture": 260,
+   "server": 0
+  },
+  {
+   "n": "ExtraGear",
+   "s": "extragear",
+   "p": "extragear",
+   "items": 59,
+   "texture": 58,
+   "server": 1
+  },
+  {
+   "n": "ExtraHeads",
+   "s": "extraheads",
+   "p": "extraheads",
+   "items": 56,
+   "texture": 0,
+   "server": 0
+  },
+  {
+   "n": "ExtraTools",
+   "s": "extratools",
+   "p": "extratools",
+   "items": 8,
+   "texture": 0,
+   "server": 8
+  },
+  {
+   "n": "FastMachines",
+   "s": "fastmachines",
+   "p": "fastmachines",
+   "items": 22,
+   "texture": 0,
+   "server": 22
+  },
+  {
+   "n": "FlowerPower",
+   "s": "flowerpower",
+   "p": "flowerpower",
+   "items": 22,
+   "texture": 0,
+   "server": 21
+  },
+  {
+   "n": "FluffyMachines",
+   "s": "fluffymachines",
+   "p": "fluffymachines",
+   "items": 49,
+   "texture": 32,
+   "server": 16
+  },
+  {
+   "n": "FNAmplifications",
+   "s": "fnamplifications",
+   "p": "fnamplifications",
+   "items": 186,
+   "texture": 0,
+   "server": 130
+  },
+  {
+   "n": "FoxyMachines",
+   "s": "foxymachines",
+   "p": "foxymachines",
+   "items": 461,
+   "texture": 2,
+   "server": 72
+  },
+  {
+   "n": "Galaxyfun",
+   "s": "galaxyfun",
+   "p": "galaxyfun",
+   "items": 99,
+   "texture": 0,
+   "server": 75
+  },
+  {
+   "n": "Gastronomicon",
+   "s": "gastronomicon",
+   "p": "gastronomicon",
+   "items": 417,
+   "texture": 143,
+   "server": 38
+  },
+  {
+   "n": "GeneticChickengineering",
+   "s": "geneticchickengineering",
+   "p": "geneticchickengineering",
+   "items": 104,
+   "texture": 0,
+   "server": 98
+  },
+  {
+   "n": "GlobiaMachines",
+   "s": "globiamachines",
+   "p": "globiamachines",
+   "items": 1,
+   "texture": 0,
+   "server": 1
+  },
+  {
+   "n": "HotbarPets",
+   "s": "hotbarpets",
+   "p": "hotbarpets",
+   "items": 31,
+   "texture": 0,
+   "server": 4
+  },
+  {
+   "n": "IDreamOfEasy",
+   "s": "idreamofeasy",
+   "p": "idreamofeasy",
+   "items": 49,
+   "texture": 0,
+   "server": 36
+  },
+  {
+   "n": "InfernalExpansion",
+   "s": "infernalexpansion",
+   "p": "infernalexpansion",
+   "items": 8,
+   "texture": 0,
+   "server": 8
+  },
+  {
+   "n": "InfinityExpansion",
+   "s": "infinityexpansion",
+   "p": "infinityexpansion",
+   "items": 156,
+   "texture": 98,
+   "server": 53
+  },
+  {
+   "n": "Liquid",
+   "s": "liquid",
+   "p": "liquid",
+   "items": 53,
+   "texture": 46,
+   "server": 7
+  },
+  {
+   "n": "LiteXpansion",
+   "s": "litexpansion",
+   "p": "litexpansion",
+   "items": 61,
+   "texture": 0,
+   "server": 59
+  },
+  {
+   "n": "Magic8Ball",
+   "s": "magic8ball",
+   "p": "magic8ball",
+   "items": 2,
+   "texture": 0,
+   "server": 1
+  },
+  {
+   "n": "MagicXpansion",
+   "s": "magicxpansion",
+   "p": "magicxpansion",
+   "items": 29,
+   "texture": 0,
+   "server": 19
+  },
+  {
+   "n": "MiniBlocks",
+   "s": "miniblocks",
+   "p": "miniblocks",
+   "items": 153,
+   "texture": 0,
+   "server": 3
+  },
+  {
+   "n": "MobCapturer",
+   "s": "mobcapturer",
+   "p": "mobcapturer",
+   "items": 78,
+   "texture": 0,
+   "server": 1
+  },
+  {
+   "n": "Netheopoiesis",
+   "s": "netheopoiesis",
+   "p": "netheopoiesis",
+   "items": 268,
+   "texture": 0,
+   "server": 195
+  },
+  {
+   "n": "NetworksV6-Drake",
+   "s": "networksv6-drake",
+   "p": "networksv6-drake",
+   "items": 76,
+   "texture": 0,
+   "server": 75
+  },
+  {
+   "n": "Nexcavate",
+   "s": "nexcavate",
+   "p": "",
+   "items": 13,
+   "texture": 0,
+   "server": 13
+  },
+  {
+   "n": "NotEnoughAddons",
+   "s": "notenoughaddons",
+   "p": "notenoughaddons",
+   "items": 12,
+   "texture": 0,
+   "server": 11
+  },
+  {
+   "n": "Obsidian-Armor",
+   "s": "obsidian-armor",
+   "p": "obsidian-armor",
+   "items": 5,
+   "texture": 0,
+   "server": 5
+  },
+  {
+   "n": "ObsidianExpansion",
+   "s": "obsidianexpansion",
+   "p": "obsidianexpansion",
+   "items": 26,
+   "texture": 0,
+   "server": 26
+  },
+  {
+   "n": "PotionExpansion",
+   "s": "potionexpansion",
+   "p": "potionexpansion",
+   "items": 21,
+   "texture": 0,
+   "server": 21
+  },
+  {
+   "n": "PrivateStorage",
+   "s": "privatestorage",
+   "p": "privatestorage",
+   "items": 24,
+   "texture": 0,
+   "server": 0
+  },
+  {
+   "n": "Quaptics",
+   "s": "quaptics",
+   "p": "quaptics",
+   "items": 139,
+   "texture": 0,
+   "server": 139
+  },
+  {
+   "n": "RandomExpansion",
+   "s": "randomexpansion",
+   "p": "randomexpansion",
+   "items": 9,
+   "texture": 0,
+   "server": 9
+  },
+  {
+   "n": "RelicsOfCthonia",
+   "s": "relicsofcthonia",
+   "p": "relicsofcthonia",
+   "items": 38,
+   "texture": 0,
+   "server": 0
+  },
+  {
+   "n": "SensibleToolbox",
+   "s": "sensibletoolbox",
+   "p": "sensibletoolbox",
+   "items": 89,
+   "texture": 0,
+   "server": 89
+  },
+  {
+   "n": "SFPortalGunsExtension",
+   "s": "sfportalgunsextension",
+   "p": "sfportalgunsextension",
+   "items": 3,
+   "texture": 0,
+   "server": 3
+  },
+  {
+   "n": "SimpleMaterialGenerators",
+   "s": "simplematerialgenerators",
+   "p": "simplematerialgenerators",
+   "items": 18,
+   "texture": 0,
+   "server": 18
+  },
+  {
+   "n": "SimpleStorage",
+   "s": "simplestorage",
+   "p": "simplestorage",
+   "items": 50,
+   "texture": 0,
+   "server": 36
+  },
+  {
+   "n": "SimpleUtils",
+   "s": "simpleutils",
+   "p": "simpleutils",
+   "items": 3,
+   "texture": 1,
+   "server": 2
+  },
+  {
+   "n": "SlimeChem",
+   "s": "slimechem",
+   "p": "slimechem",
+   "items": 3131,
+   "texture": 0,
+   "server": 3129
+  },
+  {
+   "n": "SlimeFrame",
+   "s": "slimeframe",
+   "p": "slimeframe",
+   "items": 177,
+   "texture": 0,
+   "server": 112
+  },
+  {
+   "n": "Slimefun-Disc",
+   "s": "slimefun-disc",
+   "p": "slimefun-disc",
+   "items": 6,
+   "texture": 0,
+   "server": 6
+  },
+  {
+   "n": "SlimefunLuckyBlocks",
+   "s": "slimefunluckyblocks",
+   "p": "",
+   "items": 4,
+   "texture": 0,
+   "server": 0
+  },
+  {
+   "n": "SlimefunOreChunks",
+   "s": "slimefunorechunks",
+   "p": "slimefunorechunks",
+   "items": 11,
+   "texture": 0,
+   "server": 0
+  },
+  {
+   "n": "SlimefunWarfare",
+   "s": "slimefunwarfare",
+   "p": "slimefunwarfare",
+   "items": 97,
+   "texture": 41,
+   "server": 34
+  },
+  {
+   "n": "SlimeTinker",
+   "s": "slimetinker",
+   "p": "slimetinker",
+   "items": 1361,
+   "texture": 500,
+   "server": 99
+  },
+  {
+   "n": "SlimyBees",
+   "s": "slimybees",
+   "p": "slimybees",
+   "items": 82,
+   "texture": 0,
+   "server": 30
+  },
+  {
+   "n": "SlimyRepair",
+   "s": "slimyrepair",
+   "p": "slimyrepair",
+   "items": 1,
+   "texture": 0,
+   "server": 1
+  },
+  {
+   "n": "SlimyTreeTaps",
+   "s": "slimytreetaps",
+   "p": "slimytreetaps",
+   "items": 14,
+   "texture": 7,
+   "server": 6
+  },
+  {
+   "n": "SmallSpace",
+   "s": "smallspace",
+   "p": "smallspace",
+   "items": 10,
+   "texture": 0,
+   "server": 9
+  },
+  {
+   "n": "SoulJars",
+   "s": "souljars",
+   "p": "souljars",
+   "items": 130,
+   "texture": 0,
+   "server": 43
+  },
+  {
+   "n": "SpiritsUnchained",
+   "s": "spiritsunchained",
+   "p": "spiritsunchained",
+   "items": 27,
+   "texture": 0,
+   "server": 27
+  },
+  {
+   "n": "Supreme",
+   "s": "supreme",
+   "p": "supreme",
+   "items": 507,
+   "texture": 210,
+   "server": 66
+  },
+  {
+   "n": "TranscEndence",
+   "s": "transcendence",
+   "p": "transcendence",
+   "items": 33,
+   "texture": 0,
+   "server": 14
+  },
+  {
+   "n": "VillagerUtil",
+   "s": "villagerutil",
+   "p": "villagerutil",
+   "items": 7,
+   "texture": 0,
+   "server": 6
+  },
+  {
+   "n": "WorldEditSlimefun",
+   "s": "worldeditslimefun",
+   "p": "worldeditslimefun",
+   "items": 1,
+   "texture": 0,
+   "server": 1
+  }
+ ]
+}

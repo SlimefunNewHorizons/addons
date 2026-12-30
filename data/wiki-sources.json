@@ -1,0 +1,9 @@
+{
+ "wiki": "https://web.drakescraft.cl/assets/sfwiki/",
+ "packs": [
+  {"id": "texture", "file": "texture.zip", "url": "https://github.com/SlimefunNewHorizons/Slimefun-Texture-Drake/releases/download/v2.5.0/DrakesCraft-Slimefun-Texture-2.5.0.zip", "overlays": ["overlay_26_1_2", "overlay_1_21_11", "overlay_1_21_6_plus"]},
+  {"id": "server", "file": "server.zip", "url": "https://pack.drakescraft.cl/t2-v54.zip", "overlays": ["overlay_26_2", "overlay_26_1_2", "overlay_1_21_11", "overlay_1_21_6_plus"]}
+ ],
+ "pages": {},
+ "moved_credits": {"Den4enko": "https://github.com/Den4enko", "ybw0014": "https://github.com/ybw0014"}
+}

@@ -92,7 +92,54 @@ def detail(a):
     return (f'<div class="top"><p><a href="../addons.html">All addons</a></p><div class="title">{cube(a["category"])}<h1>{esc(a["name"])}</h1></div><p style="font-size:1.15rem;margin-top:16px">{esc(a["text"])}</p>'
             f'<div class="btns"><a class="btn" href="{file_url(b)}">Download {b["size"] / 1048576:.1f} MB</a></div>{warning}<div class="split"><div><h2>Versions</h2><div class="scroll"><table><thead><tr><th>Version</th><th>What changed</th><th>File</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p class="meta" style="margin-top:14px">SHA-256 of the newest file: <code>{b["sha256"]}</code></p></div>'
-            f'<aside class="panel"><dl>{"".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts)}</dl><div class="links" style="margin-top:14px">{links}</div></aside></div></div>')
+            f'<aside class="panel"><dl>{"".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts)}</dl><div class="links" style="margin-top:14px">{links}</div></aside></div>{in_addon(a)}</div>')
+
+# ---- item list, how to play and textures (docs/wiki comes from build_items.py) ----
+wiki, tex, blocks = load("docs/wiki/index.json"), load("data/textures.json"), load("data/multiblocks.json")
+item_at = {i: k for k, i in enumerate(wiki["id"])}
+anchor = lambda n: re.sub(r"[^a-z]+", "-", n.lower())
+def pic(t, base=""):
+    return f'<i class="ic" style="background-image:url({base}wiki/{t >> 8}.webp);background-position:{(t & 15) / .15:.3f}% {(t >> 4 & 15) / .15:.3f}%"></i>'
+def pick(i, base=""):
+    k = item_at[i]
+    return f'<a class="pick" href="{base}items.html#{esc(i)}">{pic(wiki["t"][k], base)}{esc(wiki["n"][k])}</a>'
+def in_addon(a):
+    """A sample of the addon's items, spread over its categories, with real pictures first."""
+    w = next((w for w in wiki["A"] if w["p"] == slug(a)), None)
+    if not w:
+        return ""
+    mine = range(w["f"], w["f"] + w["k"])
+    turn, order = {}, []
+    for k in sorted(mine, key=lambda k: wiki["o"][k] == "0"):
+        turn[wiki["c"][k]] = turn.get(wiki["c"][k], 0) + 1
+        order.append((wiki["o"][k] == "0", turn[wiki["c"][k]], k))
+    seen, some = set(), []
+    for _, _, k in sorted(order):
+        if wiki["t"][k] not in seen and len(some) < 18:
+            seen.add(wiki["t"][k]); some.append(k)
+    return (f'<section><h2>Items in this addon</h2><p>{w["k"]:,} {"item" if w["k"] == 1 else "items"} with recipes and uses. Pick one to open it.</p><div class="picks">{"".join(pick(wiki["id"][k], "../") for k in some)}</div>'
+            f'<div class="btns"><a class="btn" href="../items.html?addon={w["s"]}">{"See it in the item list" if w["k"] == 1 else "See all " + format(w["k"], ",")}</a></div></section>')
+made = {m: sum(1 for a in wiki["A"] for row in load(f"docs/wiki/d/{a['s']}.json") if row[0] == k) for k, m in enumerate(wiki["M"]) if m in {b["n"] for b in blocks}}
+def build(b):
+    layers = [[b["k"].get(c, "") for c in row] for row in b["p"] if row.strip(".")]
+    on = b["click"].split(",")[0]
+    rows = "".join("<li>" + ", ".join(f'<span class="click">{esc(n)}</span>' if n == on else esc(n) for n in row if n) + "</li>" for row in layers)
+    count = f'<div class="meta">Makes {made[b["n"]]:,} items in our list</div>' if made.get(b["n"], 0) > 1 else ""
+    return (f'<article class="card panel" id="{anchor(b["n"])}"><div class="pic"><img src="wiki/build/{anchor(b["n"])}.webp" alt="{esc(b["n"])} built from blocks" loading="lazy"></div><h3>{esc(b["n"])}</h3><p>{esc(b["use"])}</p>'
+            f'<ul class="rows" aria-label="Blocks, top to bottom">{rows}</ul><div class="meta">Right-click: <b class="click">{esc(b["click"])}</b></div>{count}</article>')
+PATH = [("Resources", "Dust, ingots and alloys", "STEEL_INGOT"), ("Armor and tools", "Better gear and special pickaxes", "EXPLOSIVE_PICKAXE"), ("Talismans and magic", "Passive effects and staffs", "STAFF_WIND"), ("Technical parts", "Motors, magnets and circuits", "ELECTRIC_MOTOR"),
+        ("GPS", "Transmitters, geo resources, teleporters", "GPS_CONTROL_PANEL"), ("Androids", "Robots that mine, farm and fish", "PROGRAMMABLE_ANDROID"), ("Electricity", "Generators and automatic machines", "ENERGY_REGULATOR"), ("Cargo", "Move items between machines", "CARGO_MANAGER")]
+def wall():
+    seen, out = set(), []
+    for step in (37, 41, 53, 29, 31):
+        for k in range(0, len(wiki["id"]), step):
+            t = wiki["t"][k]
+            if wiki["o"][k] == "1" and t >> 8 in (0, 2, 7, 12) and t not in seen:
+                seen.add(t); out.append(pic(t))
+            if len(out) == 54: return "".join(out)
+    return "".join(out)
+link = lambda n, u: f'<a href="{esc(u.strip())}">{esc(n)}</a>' if u.strip().startswith("https://") else f"<span>{esc(n)}</span>"
+pct = lambda n: f'{n / tex["items"] * 100:.0f}'
 
 starter = load("data/starter.json")
 bad = [n for n in starter if n != "Slimefun6" and not results.get(n.lower(), {}).get("ok")]
@@ -113,10 +160,16 @@ values = {
     "builds": str(sum(len(mirror[a["key"]]["builds"]) for a in items)), "testdate": boot["date"], "bench": bench,
     "starter": "".join(f'<tr><td><b>{n.replace("Slimefun6", "Slimefun 6")}</b></td><td>{esc(t[1])}</td><td><a href="{file_url(mirror[by_name[n.lower()]]["builds"][0])}">Download</a></td></tr>' for n, t in starter.items()),
     "options": "".join(f"<option>{esc(c)}</option>" for c in sorted({a["category"] for a in items})), "cards": "".join(map(card, items)),
+    "itemcount": f'{tex["items"]:,}', "itemaddons": str(sum(a["n"] != "Slimefun" for a in wiki["A"])), "itemdate": wiki["gen"], "chests": f'{tex["all"] - tex["items"] + 32:,}', "builds": "".join(map(build, blocks)),
+    "dustpicks": "".join(map(pick, ("IRON_DUST", "GOLD_DUST", "COPPER_DUST", "TIN_DUST", "ZINC_DUST", "ALUMINUM_DUST", "MAGNESIUM_DUST", "LEAD_DUST", "SILVER_DUST", "SIFTED_ORE", "GOLD_PAN"))),
+    "path": "".join(f'<a href="items.html#{i}">{pic(wiki["t"][item_at[i]])}<div><b>{esc(n)}</b><span>{esc(x)}</span></div></a>' for n, x, i in PATH), "wall": wall(), "door1": "".join(pic(wiki["t"][item_at[i]]) for i in ("ELECTRIC_MOTOR", "GILDED_IRON", "POWER_CRYSTAL", "HEATING_COIL")), "door3": "".join(pic(wiki["t"][item_at[i]]) for i in ("STAFF_WIND", "ANCIENT_RUNE_FIRE", "EXPLOSIVE_PICKAXE", "REINFORCED_ALLOY_INGOT")),
+    "packurl": tex["pack"]["url"], "packver": tex["pack"]["version"], "packmb": f'{tex["pack"]["size"] / 1048576:.1f}', "packsha": tex["pack"]["sha1"], "packids": f'{tex["pack"]["ids"]:,}', "packmodels": f'{tex["pack"]["models"]:,}', "packtextures": f'{tex["pack"]["textures"]:,}',
+    "covered": f'{tex["covered"]:,}', "pubpct": pct(tex["by_pack"]["texture"]), "srvpct": pct(tex["by_pack"]["server"]), "credits": "".join(link(n, u) for n, u in (tex["pack"]["credits"] | load("data/wiki-sources.json")["moved_credits"]).items()),
+    "coverage": "".join(f'<tr><td><a href="items.html?addon={a["s"]}">{esc(a["n"])}</a></td><td>{a["items"]}</td><td>{a["texture"]}</td><td>{a["texture"] + a["server"]}</td></tr>' for a in tex["addons"]),
 }
 fill = lambda p: re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], (root / f"site/{p}.html").read_text(encoding="utf-8"))
 TODAY = max(b["date"] for m in mirror.values() for b in m["builds"])
-nav = {"index": "Home", "guide": "Build a server", "addons": "Addons", "drakescraft": "DrakesCraft"}
+nav = {"index": "Home", "guide": "Build a server", "addons": "Addons", "items": "Items", "learn": "How to play", "textures": "Textures", "drakescraft": "DrakesCraft"}
 urls = []
 
 JACK = {"@type": "Person", "@id": SITE + "#jackstar", "name": "JackStar6677-1", "url": "https://github.com/JackStar6677-1"}
@@ -170,6 +223,10 @@ write("addons.html", f"{total} Slimefun addons for Minecraft {MC}", "Slimefun ad
       graph=[crumbs(("Addons", "addons.html")), {"@type": "ItemList", "name": "Slimefun addons", "numberOfItems": len(items), "itemListElement": [{"@type": "ListItem", "position": i, "name": a["name"], "url": f"{SITE}addon/{slug(a)}.html"} for i, a in enumerate(items, 1)]}])
 write("drakescraft.html", "DrakesCraft, a Slimefun server for Java and Bedrock", "Join mc.drakescraft.cl: six game modes, Slimefun with over 100 addons, Java and Bedrock together. Guides, Discord and source code.", fill("drakescraft"), active="drakescraft",
       graph=[crumbs(("DrakesCraft", "drakescraft.html")), {"@type": "GameServer", "name": "DrakesCraft", "url": "https://web.drakescraft.cl/", "game": {"@type": "VideoGame", "name": "Minecraft"}, "description": "Minecraft survival server for Java and Bedrock with Slimefun and six game modes. Address: mc.drakescraft.cl"}])
+write("items.html", "Slimefun items and recipes", f'Search {tex["items"]:,} Slimefun items from {len(wiki["A"]) - 1} addons: recipe, machine, research cost and what each item is used for.', fill("items"), active="items", graph=[crumbs(("Items", "items.html"))], changed=wiki["gen"])
+write("learn.html", "How to play Slimefun: first machines, dust and power", "Slimefun for beginners: how to build each multiblock machine, get your first metal dust, use the Output Chest and fix a machine that stops.", fill("learn"), active="learn", graph=[crumbs(("How to play", "learn.html"))])
+write("textures.html", "Slimefun texture pack for Minecraft 1.21.5 to " + MC, f'Free Slimefun resource pack with {tex["pack"]["ids"]:,} items and addons covered. Download, install on your server, coverage by addon and artist credits.', fill("textures"), active="textures",
+      graph=[crumbs(("Textures", "textures.html")), {"@type": "SoftwareApplication", "name": "Slimefun Texture, Drake edition", "applicationCategory": "GameApplication", "operatingSystem": f"Minecraft Java 1.21.5 to {MC}", "softwareVersion": tex["pack"]["version"], "downloadUrl": tex["pack"]["url"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}])
 write("404.html", "Page not found", "This page does not exist.", f'<div class="top"><h1>Nothing here</h1><p>That page does not exist or has moved.</p><div class="btns"><a class="btn" href="{SITE}addons.html">Browse addons</a><a class="btn alt" href="{SITE}">Go home</a></div></div>', SITE)
 for a in items:
     write(f"addon/{slug(a)}.html", f'{a["name"]} for Minecraft {MC}: download and versions', f'{a["text"]} Download {a["name"]} for Minecraft {MC}, with version history, dependencies and license.', detail(a), "../", "addons", [crumbs(("Addons", "addons.html"), (a["name"], f"addon/{slug(a)}.html")), software(a)], mirror[a["key"]]["builds"][0]["date"])
@@ -198,6 +255,9 @@ put("llms.txt", f"""# Slimefun 6
 
 - [Build a server]({SITE}guide.html): step by step from an empty folder, with backups and common errors.
 - [Addon catalog]({SITE}addons.html): search, downloads, versions, licenses.
+- [Items and recipes]({SITE}items.html): {tex["items"]:,} items with recipe, machine, research and uses. Data: {SITE}wiki/index.json (names and icons) and {SITE}wiki/d/<addon>.json (recipes). Link to one item with items.html#ITEM_ID.
+- [How to play]({SITE}learn.html): first machines, metal dust, Output Chest, power problems.
+- [Textures]({SITE}textures.html): the resource pack, how to install it and who made the art.
 - [Catalog as JSON]({SITE}catalog.json): every addon with its latest file, SHA-256, dependencies and test result.
 - [DrakesCraft]({SITE}drakescraft.html): the Java and Bedrock server that runs this set, at mc.drakescraft.cl.
 - [Slimefun 6 source](https://github.com/SlimefunNewHorizons/Slimefun6)

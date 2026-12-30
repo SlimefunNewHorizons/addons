@@ -2,7 +2,7 @@ name: Pages
 on:
   push:
     branches: [main]
-    paths: [addons.json, data/**, site/**, docs/static/**, scripts/**, .github/workflows/pages.yml]
+    paths: [addons.json, data/**, site/**, docs/static/**, docs/wiki/**, scripts/**, .github/workflows/pages.yml]
   workflow_dispatch:
   schedule:
     - cron: '40 6 * * *'

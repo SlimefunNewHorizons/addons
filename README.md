@@ -33,6 +33,21 @@ The pages themselves are generated and not committed. The workflow refreshes the
 
 Preview with `python3 -m http.server -d docs`.
 
+### Items, recipes and textures
+
+`docs/wiki/` holds the item list, recipes and icon sheets. It is generated and committed, so the daily site build does not download the packs.
+
+```bash
+pip install pillow numpy
+python scripts/build_items.py [cache-folder]   # a few minutes
+python scripts/build_page.py
+```
+
+- `data/wiki-sources.json` says where the data comes from: the item export of the DrakesCraft website and the two resource packs. Change the pack URLs there after a pack release and run the script again.
+- Icons are matched by Slimefun ID, first in Slimefun-Texture-Drake and then in the server pack. Vanilla materials and items without a picture use original icons from `scripts/stand_ins.py`. Do not add Mojang textures.
+- `data/multiblocks.json` has the shapes on the "How to play" page. They match the Slimefun 6 source.
+- `data/textures.json` has the coverage figures for the textures page. It is generated too.
+
 ## Publishing from an addon repository
 
 Add this workflow to the addon repository (replace `project`):

@@ -1,0 +1,16 @@
+[
+ {"n": "Enhanced Crafting Table", "p": ["...", ".A.", ".B."], "k": {"A": "Crafting Table", "B": "Dispenser"}, "click": "Crafting Table", "use": "The first one to build. Most Slimefun items are made here."},
+ {"n": "Grind Stone", "p": ["...", ".A.", ".B."], "k": {"A": "Oak Fence", "B": "Dispenser"}, "click": "Oak Fence", "use": "Grinds food, magical lumps and other materials."},
+ {"n": "Armor Forge", "p": ["...", ".A.", ".B."], "k": {"A": "Anvil", "B": "Dispenser"}, "click": "Anvil", "use": "Makes Slimefun armor."},
+ {"n": "Ore Crusher", "p": ["...", ".A.", "CBC"], "k": {"A": "Nether Brick Fence", "B": "Dispenser", "C": "Iron Bars"}, "click": "Nether Brick Fence", "use": "Turns one iron or gold ore into 2 dust."},
+ {"n": "Ore Washer", "p": [".A.", ".B.", ".C."], "k": {"A": "Dispenser", "B": "Oak Fence", "C": "Cauldron"}, "click": "Oak Fence", "use": "Washes Sifted Ore into one random dust."},
+ {"n": "Smeltery", "p": [".A.", "CBC", ".D."], "k": {"A": "Nether Brick Fence", "B": "Dispenser", "C": "Nether Bricks", "D": "Fire"}, "click": "Nether Brick Fence", "use": "Melts dust and ingots into alloys such as Steel or Bronze."},
+ {"n": "Makeshift Smeltery", "p": [".A.", "CBC", ".D."], "k": {"A": "Oak Fence", "B": "Dispenser", "C": "Bricks", "D": "Fire"}, "click": "Oak Fence", "use": "A cheap smeltery for turning dust into ingots."},
+ {"n": "Compressor", "p": ["...", ".A.", "CBC"], "k": {"A": "Nether Brick Fence", "B": "Dispenser", "C": "Piston"}, "click": "Nether Brick Fence", "use": "Presses materials: Carbon, Steel Plate, Reinforced Plate."},
+ {"n": "Pressure Chamber", "p": ["ABA", "CDC", "CEC"], "k": {"A": "Smooth Stone Slab", "B": "Dispenser", "C": "Piston", "D": "Glass", "E": "Cauldron"}, "click": "Glass", "use": "Makes Synthetic Diamond and Carbonado."},
+ {"n": "Magic Workbench", "p": ["...", "...", "ABC"], "k": {"A": "Bookshelf", "B": "Crafting Table", "C": "Dispenser"}, "click": "Crafting Table", "use": "Makes staffs, runes and other magical items."},
+ {"n": "Juicer", "p": [".A.", ".B.", ".C."], "k": {"A": "Glass", "B": "Nether Brick Fence", "C": "Dispenser"}, "click": "Nether Brick Fence", "use": "Turns fruit into juice."},
+ {"n": "Table Saw", "p": ["...", "ABA", ".C."], "k": {"A": "Smooth Stone Slab", "B": "Stonecutter", "C": "Iron Block"}, "click": "Stonecutter, holding the wood", "use": "Gets more planks from each log."},
+ {"n": "Automated Panning Machine", "p": ["...", ".A.", ".B."], "k": {"A": "Oak Trapdoor", "B": "Cauldron"}, "click": "Oak Trapdoor, holding gravel", "use": "Pans gravel without wearing out a Gold Pan."},
+ {"n": "Industrial Miner", "p": ["...", "ABA", "CDC"], "k": {"A": "Piston", "B": "Chest", "C": "Iron Block", "D": "Blast Furnace"}, "click": "Blast Furnace", "use": "Digs the ores under it and puts them in the chest. Needs fuel in the chest."}
+]

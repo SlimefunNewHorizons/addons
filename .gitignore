@@ -6,3 +6,4 @@
 /docs/llms.txt
 /docs/catalog.json
 /docs/site.webmanifest
+__pycache__/
