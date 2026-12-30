@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate the public site in docs/ from site/*.html, addons.json and the snapshots in data/."""
-import html, json, pathlib, re, shutil
+import datetime, html, json, pathlib, re, shutil
 
 root = pathlib.Path(__file__).resolve().parent.parent
 load = lambda p: json.loads((root / p).read_text(encoding="utf-8"))
@@ -8,7 +8,7 @@ esc = lambda s: html.escape(str(s or ""), quote=True)
 data, mirror, licenses, boot = load("addons.json"), load("data/mirror.json"), load("data/licenses.json"), load("data/clean-boot.json")
 by_name = {k.lower(): k for k in mirror}
 results = {k.lower(): v for k, v in boot["results"].items()}
-SITE = "https://sf.drakescraft.cl/"
+SITE = load("data/site.json")["url"]
 PACK = "https://pack.drakescraft.cl"
 MC = data["minecraft"]
 PLUGIN_SITES = {"Vault": "https://www.spigotmc.org/resources/vault.34315/", "LuckPerms": "https://luckperms.net/download", "PlaceholderAPI": "https://www.spigotmc.org/resources/placeholderapi.6245/",
@@ -115,17 +115,38 @@ values = {
     "options": "".join(f"<option>{esc(c)}</option>" for c in sorted({a["category"] for a in items})), "cards": "".join(map(card, items)),
 }
 fill = lambda p: re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], (root / f"site/{p}.html").read_text(encoding="utf-8"))
+TODAY = max(b["date"] for m in mirror.values() for b in m["builds"])
 nav = {"index": "Home", "guide": "Build a server", "addons": "Addons", "drakescraft": "DrakesCraft"}
 urls = []
 
-def write(path, title, desc, body, base="", active=""):
+ORG = {"@type": "Organization", "@id": SITE + "#org", "name": "DrakesCraft Labs", "url": "https://web.drakescraft.cl/", "sameAs": ["https://github.com/SlimefunNewHorizons", "https://discord.gg/rv3vtXZTk7"]}
+
+def crumbs(*steps):
+    return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": SITE + u} for i, (n, u) in enumerate((("Home", ""),) + steps, 1)]}
+
+def software(a):
+    b = mirror[a["key"]]["builds"][0]
+    out = {"@type": "SoftwareApplication", "name": a["name"], "description": a["text"], "applicationCategory": "GameApplication", "applicationSubCategory": "Minecraft server plugin", "operatingSystem": f"Minecraft {MC}, Java {b['java']} or newer",
+           "softwareVersion": b["version"], "datePublished": b["date"], "downloadUrl": PACK + b["url"], "fileSize": f"{b['size'] // 1024} KB", "url": f"{SITE}addon/{slug(a)}.html", "isAccessibleForFree": True,
+           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": SITE + "#org"}}
+    if a["author"]:
+        out["author"] = [{"@type": "Person", "name": n.strip()} for n in a["author"].split(",")]
+    lic = licenses.get(a["repo"], {}).get("license")
+    if lic:
+        out["license"] = f"https://spdx.org/licenses/{lic}.html"
+    return out
+
+def write(path, title, desc, body, base="", active="", graph=(), changed=None):
     url = SITE + ("" if path == "index.html" else path)
-    urls.append(url)
+    if path != "404.html":
+        urls.append((url, changed or TODAY))
+    ld = json.dumps({"@context": "https://schema.org", "@graph": [ORG, *graph]}, ensure_ascii=False).replace("<", "\\u003c")
     menu = "".join(f'<a href="{base}{p}.html"{" aria-current=page" if p == active else ""}>{t}</a>' for p, t in nav.items())
     scene = f'<script type="module" src="{base}static/scene.js"></script>' if active == "index" else ""
     out = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><meta name="theme-color" content="#0a1811"><link rel="canonical" href="{url}">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}"><meta property="og:type" content="website">
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Slimefun 6"><meta property="og:image" content="{SITE}static/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="{base}site.webmanifest"><link rel="alternate" type="text/plain" title="Summary for AI agents" href="{base}llms.txt"><script type="application/ld+json">{ld}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%2386dc55' d='M0 0h8v8H0z'/%3E%3Cpath fill='%2317301f' d='M1 2h2v2H1zM5 2h2v2H5zM4 5h1v1H4z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="{base}static/site.css"></head><body><canvas id="grid" aria-hidden="true"></canvas>
 <header><div class="wrap"><a class="brand" href="{base}index.html"><i></i>Slimefun 6</a><nav aria-label="Main">{menu}<a href="https://discord.gg/rv3vtXZTk7">Discord</a><button id="sound" type="button">Sound on</button></nav></div></header>
@@ -138,12 +159,44 @@ def write(path, title, desc, body, base="", active=""):
 
 shutil.rmtree(root / "docs/addon", ignore_errors=True)
 (root / "docs/addon").mkdir()
-write("index.html", "Slimefun server files and addons for Minecraft " + MC, f"Download Slimefun 6 and {total} addons for Minecraft {MC}, with a guide to build your own server. No client mods needed.", fill("index"), active="index")
-write("guide.html", "How to make a Slimefun server", f"Set up a Slimefun server on Minecraft {MC}: Java 25, Purpur, Slimefun 6, first addons, backups and common errors.", fill("guide"), active="guide")
-write("addons.html", f"{total} Slimefun addons for Minecraft {MC}", "Slimefun addon catalog with downloads, version history, authors, licenses, dependencies and clean server test results.", fill("addons"), active="addons")
-write("drakescraft.html", "DrakesCraft, a Slimefun server for Java and Bedrock", "Join mc.drakescraft.cl: six game modes, Slimefun with over 100 addons, Java and Bedrock together. Guides, Discord and source code.", fill("drakescraft"), active="drakescraft")
+write("index.html", "Slimefun server files and addons for Minecraft " + MC, f"Download Slimefun 6 and {total} addons for Minecraft {MC}, with a guide to build your own server. No client mods needed.", fill("index"), active="index",
+      graph=[{"@type": "WebSite", "name": "Slimefun 6", "url": SITE, "inLanguage": "en", "publisher": {"@id": SITE + "#org"}}])
+write("guide.html", "How to make a Slimefun server", f"Set up a Slimefun server on Minecraft {MC}: Java 25, Purpur, Slimefun 6, first addons, backups and common errors.", fill("guide"), active="guide", graph=[crumbs(("Build a server", "guide.html"))])
+write("addons.html", f"{total} Slimefun addons for Minecraft {MC}", "Slimefun addon catalog with downloads, version history, authors, licenses, dependencies and clean server test results.", fill("addons"), active="addons",
+      graph=[crumbs(("Addons", "addons.html")), {"@type": "ItemList", "name": "Slimefun addons", "numberOfItems": len(items), "itemListElement": [{"@type": "ListItem", "position": i, "name": a["name"], "url": f"{SITE}addon/{slug(a)}.html"} for i, a in enumerate(items, 1)]}])
+write("drakescraft.html", "DrakesCraft, a Slimefun server for Java and Bedrock", "Join mc.drakescraft.cl: six game modes, Slimefun with over 100 addons, Java and Bedrock together. Guides, Discord and source code.", fill("drakescraft"), active="drakescraft",
+      graph=[crumbs(("DrakesCraft", "drakescraft.html")), {"@type": "GameServer", "name": "DrakesCraft", "url": "https://web.drakescraft.cl/", "game": {"@type": "VideoGame", "name": "Minecraft"}, "description": "Minecraft survival server for Java and Bedrock with Slimefun and six game modes. Address: mc.drakescraft.cl"}])
+write("404.html", "Page not found", "This page does not exist.", f'<div class="top"><h1>Nothing here</h1><p>That page does not exist or has moved.</p><div class="btns"><a class="btn" href="{SITE}addons.html">Browse addons</a><a class="btn alt" href="{SITE}">Go home</a></div></div>', SITE)
 for a in items:
-    write(f"addon/{slug(a)}.html", f'{a["name"]} for Minecraft {MC}: download and versions', f'{a["text"]} Download {a["name"]} for Minecraft {MC}, with version history, dependencies and license.', detail(a), "../", "addons")
-(root / "docs/sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>\n", encoding="utf-8", newline="\n")
-(root / "docs/robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8", newline="\n")
+    write(f"addon/{slug(a)}.html", f'{a["name"]} for Minecraft {MC}: download and versions', f'{a["text"]} Download {a["name"]} for Minecraft {MC}, with version history, dependencies and license.', detail(a), "../", "addons", [crumbs(("Addons", "addons.html"), (a["name"], f"addon/{slug(a)}.html")), software(a)], mirror[a["key"]]["builds"][0]["date"])
+def put(path, text):
+    (root / "docs" / path).write_text(text, encoding="utf-8", newline="\n")
+
+put("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
+bots = ("Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-User", "Claude-SearchBot", "PerplexityBot", "Google-Extended", "Applebot-Extended", "*")
+put("robots.txt", "".join(f"User-agent: {b}\n" for b in bots) + f"Allow: /\n\nSitemap: {SITE}sitemap.xml\n# Summary for AI agents: {SITE}llms.txt\n# Whole catalog as JSON: {SITE}catalog.json\n")
+put("site.webmanifest", json.dumps({"name": "Slimefun 6 server files and addons", "short_name": "Slimefun 6", "start_url": "./index.html", "scope": "./", "display": "browser", "background_color": "#10241a", "theme_color": "#0a1811",
+    "icons": [{"src": "static/icon.svg", "sizes": "any", "type": "image/svg+xml"}]}, indent=1) + "\n")
+put("catalog.json", json.dumps({"minecraft": MC, "tested": boot["date"], "addons": [{"name": a["name"], "category": a["category"], "description": a["text"], "author": a["author"] or None, "license": licenses.get(a["repo"], {}).get("license") or None,
+    "page": f"{SITE}addon/{slug(a)}.html", "source": "https://github.com/SlimefunNewHorizons/" + a["repo"], "needs": mirror[a["key"]]["depend"], "clean_server_test": state(a)[1], "latest": {**mirror[a["key"]]["builds"][0], "url": PACK + mirror[a["key"]]["builds"][0]["url"]}} for a in items]}, indent=1, ensure_ascii=False) + "\n")
+groups = "".join(f"\n### {c}\n\n" + "".join(f"- [{a['name']}]({SITE}addon/{slug(a)}.html): {a['text']} {state(a)[1]}.\n" for a in items if a["category"] == c) for c in sorted({a["category"] for a in items}))
+put("llms.txt", f"""# Slimefun 6
+
+> Server files, {total} addons and a setup guide for running a Slimefun server on Minecraft {MC}. Slimefun is a server plugin, so players join with the normal game and install nothing.
+
+- Server software: Purpur {MC} with Java 25. Use {MC}, not the newest Purpur release.
+- Slimefun 6 is an independent continuation of Slimefun 4 by DrakesCraft Labs, under GPL-3.0. It is not affiliated with the original team.
+- Tested on {boot["date"]}: {ok} of {len(states)} addons start on a clean server, {outside} need a common plugin such as Vault or LuckPerms, {len(states) - ok - outside} fail. This checks startup only.
+- Each addon keeps its original author and license.
+
+## Main pages
+
+- [Build a server]({SITE}guide.html): step by step from an empty folder, with backups and common errors.
+- [Addon catalog]({SITE}addons.html): search, downloads, versions, licenses.
+- [Catalog as JSON]({SITE}catalog.json): every addon with its latest file, SHA-256, dependencies and test result.
+- [DrakesCraft]({SITE}drakescraft.html): the Java and Bedrock server that runs this set, at mc.drakescraft.cl.
+- [Slimefun 6 source](https://github.com/SlimefunNewHorizons/Slimefun6)
+
+## Addons
+{groups}""")
 print("addons", total, "pages", len(urls), "tested", len(states), "ok", ok, "need other plugins", outside)

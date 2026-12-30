@@ -24,6 +24,7 @@ channel `Release`, Minecraft 26.2.
 - `mirror.json` and `licenses.json`: run `scripts/refresh_data.py` to update them.
 - `extra.json`: the core and server plugins listed besides the addons.
 - `drakescraft.json`: game modes, pages and repositories on the DrakesCraft page.
+- `site.json`: the public address, used by canonical links, `sitemap.xml`, `robots.txt`, `llms.txt`, `catalog.json` and the structured data. Change it when the site moves.
 - `starter.json`: the small set recommended in the server guide. The build fails if one of them did not pass the clean start test.
 - `clean-boot.json`: result of starting each addon alone on a clean Purpur server with Slimefun 6 and its declared dependencies.
 
