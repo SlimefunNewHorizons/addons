@@ -1,0 +1,1974 @@
+{
+"rows": 19,
+"items": {
+"slimefun": [
+[
+"FIRE_TALISMAN",
+"Talisman of the Firefighter",
+0
+],
+[
+"RAINBOW_GLAZED_TERRACOTTA",
+"Rainbow Glazed Terracotta",
+1
+],
+[
+"ENCHANTED_GOLDEN_APPLE",
+"[Enchanted Golden Apple]",
+2
+],
+[
+"WIZARD_TALISMAN",
+"Talisman of the Wizard",
+3
+],
+[
+"MVN_MVN_CELL_T2",
+"Quantum Cell T2",
+4
+]
+],
+"advancedtech": [
+[
+"FIRE_CAKE",
+"Fire Cake",
+5
+],
+[
+"HANDHELD_DIGGER_2",
+"Advanced Handheld Power Digger",
+6
+],
+[
+"COMMAND_HUB_ENGINE",
+"Command Hub Engine",
+7
+],
+[
+"COMMAND_HUB",
+"Command Hub",
+8
+],
+[
+"ADVANCED_SOLAR_GEN",
+"Advanced Solar Generator",
+9
+]
+],
+"alchimiavitae": [
+[
+"AV_GOOD_ESSENCE",
+"Light Essence",
+10
+],
+[
+"AV_COMPRESSED_CARBON",
+"Compressed Carbon",
+11
+],
+[
+"AV_POTION_OF_OSMOSIS",
+"Potion of Osmosis",
+12
+],
+[
+"AV_DIVINE_ALTAR",
+"Divine Altar",
+13
+],
+[
+"AV_EXP_CRYSTALLIZER",
+"Experience Crystallizer",
+14
+]
+],
+"betterchests": [
+[
+"BC_LOCATION_RECORDER",
+"Location Recorder",
+15
+],
+[
+"BC_TIGHTLY_BLISTERING_PLATE",
+"Tightly Blistering Plate",
+16
+],
+[
+"BC_TIGHTLY_BLISTERING_INGOT",
+"Tightly Blistering Ingot",
+17
+],
+[
+"BC_TTTTTTTTTTTTTTTTTTTTIP_ITEM",
+"Tip",
+18
+],
+[
+"BC_CHEST_COLORER",
+"Chest Color Changer",
+19
+]
+],
+"betterreactor": [
+[
+"SUPER_FREEZER",
+"Super Freezer",
+20
+],
+[
+"REACTOR_INPUT",
+"Reactor Input",
+21
+],
+[
+"REACTOR_STOP",
+"Reactor Stop",
+22
+],
+[
+"HEAT_SENSOR",
+"Heat Sensor",
+23
+],
+[
+"REACTOR_CORE",
+"Reactor Core",
+24
+]
+],
+"bump": [
+[
+"SUN_ENERGY",
+"Energía fotosintética",
+25
+],
+[
+"WITHERSKULL_BOW",
+"Withered Bow",
+26
+],
+[
+"FANGBIANMIAN",
+"Fideos instantáneos Master Kong",
+27
+],
+[
+"XUEBI",
+"Sprite",
+28
+],
+[
+"LATIAO",
+"Gluten picante",
+29
+]
+],
+"chestterminal": [
+[
+"CT_PANEL",
+"CT Illuminated Panel",
+30
+],
+[
+"CHEST_TERMINAL",
+"CT Access Terminal",
+31
+],
+[
+"MILKY_QUARTZ",
+"Milky Quartz",
+32
+],
+[
+"CT_WIRELESS_ACCESS_TERMINAL_64",
+"CT Wireless Access Terminal (64)",
+33
+],
+[
+"CT_IMPORT_BUS",
+"CT Import Bus",
+34
+]
+],
+"coloredenderchests": [
+[
+"COLORED_ENDER_CHEST_BIG_9_9_9",
+"Cyan Ender Chest (Big)",
+35
+],
+[
+"COLORED_ENDER_CHEST_SMALL_9_9_9",
+"Cyan Ender Chest (Small)",
+36
+]
+],
+"compressioncraft": [
+[
+"JC_GOLD_NUGGET_4",
+"Quadruple Compressed Gold Nugget",
+37
+],
+[
+"JC_LAPIS_BLOCK_6",
+"Sextuple Compressed Lapis Block",
+38
+],
+[
+"JC_GOLD_INGOT_5",
+"Quintuple Compressed Gold Ingot",
+39
+],
+[
+"JC_EMERALD_4",
+"Quadruple Compressed Emerald",
+40
+],
+[
+"JC_LAPIS_LAZULI_2",
+"Double Compressed Lapis Lazuli",
+41
+]
+],
+"coronalis": [
+[
+"CORONALIS_PID_CONTROLLER",
+"Controlador PID del Vacío",
+42
+],
+[
+"CORONALIS_SIGNAL_CORE",
+"Núcleo de Energía SU",
+43
+],
+[
+"CORONALIS_COAXIAL_CABLE",
+"Cable Coaxial de Fase",
+44
+],
+[
+"CORONALIS_RECEIVER",
+"Receptor de Radiofrecuencia (1mm)",
+45
+],
+[
+"CORONALIS_ANTENNA_DISH",
+"Plato de Antena Parabólica",
+46
+]
+],
+"crystamaehistoria": [
+[
+"CRY_BRUSH_LIME_100",
+"Magic Paintbrush (Lime)",
+47
+],
+[
+"CRY_BRUSH_ORANGE_1000",
+"Magic Paintbrush (Orange)",
+48
+],
+[
+"CRY_VALENTINES_TROPHY",
+"Happy Valentines Day",
+49
+],
+[
+"CRY_TROPHY_DISPLAY_1",
+"Trophy Display",
+50
+],
+[
+"CRY_ANNIVERSARY_TROPHY",
+"Slimefun's 10th Anniversary",
+51
+]
+],
+"cultivation": [
+[
+"CLT_LEAVES_TREE_LEMON",
+"Cultivation Leaves",
+52
+],
+[
+"CLT_GRILLED_RADDISH",
+"Grilled Raddish",
+53
+],
+[
+"CLT_GRILLED_GREEN_APPLE",
+"Grilled Green Apple",
+54
+],
+[
+"CLT_GRILLED_MINT",
+"Grilled Mint",
+55
+],
+[
+"CLT_GRILLED_AVOCADO",
+"Grilled Avocado",
+56
+]
+],
+"danktech2": [
+[
+"DK2_CELL_9",
+"Dank Cell - Tier ★",
+57
+],
+[
+"DK2_CRAFTER_1",
+"Dank Crafter",
+58
+],
+[
+"DK2_UNLOADER_1",
+"Dank Unloader",
+59
+],
+[
+"DK2_TRASH_9",
+"Trash Pack",
+60
+],
+[
+"DK2_CELL_8",
+"Dank Cell - Tier 8",
+61
+]
+],
+"demonicexpansion": [
+[
+"DX_THERMAL_GENERATOR",
+"Demonic Thermal Generator",
+62
+],
+[
+"DX_DEVILS_RING",
+"Devil's Ring",
+63
+],
+[
+"DX_DEMONIC_HELMET",
+"Demonic Helmet",
+64
+],
+[
+"DX_DEMONIC_CHESTPLATE",
+"Demonic Chestplate",
+65
+],
+[
+"DX_DEMONIC_LEGGINGS",
+"Demonic Leggings",
+66
+]
+],
+"drakes-nanotechnology-stark-engineering": [
+[
+"MICRO_MISSILE",
+"Guided Micro-Missile",
+67
+],
+[
+"MIND_STONE",
+"Mind Stone",
+68
+],
+[
+"SLING_RING",
+"Sling Ring",
+69
+],
+[
+"MARK_III_HELMET",
+"Mark III Helmet",
+70
+],
+[
+"ULTRON_INFINITY_BEAM",
+"Ultron Infinity Beam",
+71
+]
+],
+"drugfun": [
+[
+"DRUG_MORPHINE",
+"Morfina médica",
+72
+]
+],
+"dyebench": [
+[
+"JC_YELLOW_PIGMENT",
+"Yellow Pigment",
+73
+],
+[
+"JC_DYEBENCH",
+"Dye Bench",
+74
+],
+[
+"JC_ORANGE_PIGMENT",
+"Orange Pigment",
+75
+]
+],
+"dyedbackpacks": [
+[
+"DYED_RADIANT_BACKPACK_ORANGE",
+"Radiant Backpack (Orange)",
+76
+],
+[
+"DYED_RADIANT_BACKPACK_PURPLE",
+"Radiant Backpack (Purple)",
+77
+],
+[
+"DYED_RADIANT_BACKPACK_YELLOW",
+"Radiant Backpack (Yellow)",
+78
+],
+[
+"DYED_RADIANT_BACKPACK_LIME",
+"Radiant Backpack (Lime)",
+79
+],
+[
+"DYED_RADIANT_BACKPACK_CYAN",
+"Radiant Backpack (Cyan)",
+80
+]
+],
+"dynatech": [
+[
+"DYNATECH_EGG_MILL",
+"Dragon Egg Mill",
+81
+],
+[
+"DYNATECH_DEGRADED_EGG_MILL_2",
+"Degraded Dragon Egg Turbine",
+82
+],
+[
+"DYNATECH_DIAMONDMINERALIZED_APIARY",
+"[Diamond] Mineralized Apiary",
+83
+],
+[
+"DYNATECH_MATERIAL_HIVE",
+"Material Hive",
+84
+],
+[
+"DYNATECH_WOOD_MACHINE_CORE",
+"Wood Machine Core",
+85
+]
+],
+"ecopower": [
+[
+"HIGH_ENERGY_SOLAR_GENERATOR",
+"High-Energy Solar Generator",
+86
+],
+[
+"HIGH_ENERGY_SOLAR_HELMET",
+"High-Energy Solar Helmet",
+87
+],
+[
+"STEAM_TURBINE",
+"Simple Steam Turbine",
+88
+],
+[
+"LIGHTNING_RECEPTOR",
+"Lightning Receptor",
+89
+],
+[
+"STEEL_ROTOR",
+"Steel Rotor",
+90
+]
+],
+"electricspawners": [
+[
+"ELECTRIC_SPAWNER_BLAZE",
+"Powered Spawner (Blaze)",
+91
+],
+[
+"ELECTRIC_SPAWNER_CREEPER",
+"Powered Spawner (Creeper)",
+92
+],
+[
+"ELECTRIC_SPAWNER_PIG",
+"Powered Spawner (Pig)",
+93
+],
+[
+"ELECTRIC_SPAWNER_OCELOT",
+"Powered Spawner (Ocelot)",
+94
+],
+[
+"ELECTRIC_SPAWNER_ZOMBIE",
+"Powered Spawner (Zombie)",
+95
+]
+],
+"elementmanipulation": [
+[
+"EM_WART",
+"Nether wart",
+96
+],
+[
+"EM_SUGAR",
+"Sugar",
+97
+],
+[
+"EM_EGG",
+"Egg",
+98
+],
+[
+"EM_BERRIES",
+"Sweet berries",
+99
+],
+[
+"EM_POTATO",
+"Potato",
+100
+]
+],
+"emctech": [
+[
+"ETC_MATERIALIZER_4",
+"Materializer <➍>",
+101
+],
+[
+"ETC_MATERIALIZER_3",
+"Materializer <➌>",
+102
+],
+[
+"ETC_MATERIALIZER_5",
+"Materializer <➎>",
+103
+],
+[
+"ETC_UNORTHADOX_FRAME",
+"Unorthadox Frame",
+104
+],
+[
+"ETC_MATERIALIZER_2",
+"Materializer <➋>",
+105
+]
+],
+"equivalencytech": [
+[
+"EQ_D_CHEST",
+"Dissolution Chest",
+106
+],
+[
+"EQ_T_ORB",
+"Transmutation Orb",
+107
+],
+[
+"EQ_RED_MATTER",
+"Red Matter",
+108
+],
+[
+"EQ_COAL_2",
+"Mobius Fuel",
+109
+],
+[
+"EQ_COAL_1",
+"Alchemical Coal",
+110
+]
+],
+"exoticgarden": [
+[
+"STUFFED_RED_BELL_PEPPER",
+"Stuffed Red Bell Pepper",
+111
+],
+[
+"THAI_TEA",
+"Thai Tea",
+112
+],
+[
+"CLUB_SANDWICH",
+"Club Sandwich",
+113
+],
+[
+"BLUEBERRY_PANCAKES",
+"Blueberry Pancakes",
+114
+],
+[
+"DRAGON_FRUIT",
+"Dragon Fruit",
+115
+]
+],
+"extragear": [
+[
+"COPPER_SWORD",
+"Copper Sword",
+116
+],
+[
+"COBALT_CHESTPLATE",
+"Cobalt Chestplate",
+117
+],
+[
+"COBALT_LEGGINGS",
+"Cobalt Leggings",
+118
+],
+[
+"MAGNESIUM_HELMET",
+"Magnesium Helmet",
+119
+],
+[
+"MAGNESIUM_BOOTS",
+"Magnesium Boots",
+120
+]
+],
+"extraheads": [
+[
+"BLAZE_HEAD",
+"Blaze Head",
+121
+],
+[
+"GHAST_HEAD",
+"Ghast Head",
+122
+],
+[
+"EVOKER_HEAD",
+"Evoker Head",
+123
+],
+[
+"BAT_HEAD",
+"Bat Head",
+124
+],
+[
+"ZOMBIFIED_PIGLIN_HEAD",
+"Zombified Piglin Head",
+125
+]
+],
+"extratools": [
+[
+"ELECTRIC_COMPOSTER_2",
+"Electric Composter (II)",
+126
+],
+[
+"ELECTRIC_COMPOSTER",
+"Electric Composter",
+127
+],
+[
+"PULVERIZER",
+"Pulverizer",
+128
+],
+[
+"CONCRETE_FACTORY",
+"Concrete Factory",
+129
+]
+],
+"fastmachines": [
+[
+"FM_FAST_JUICER",
+"Fast Juicer",
+130
+],
+[
+"FM_FAST_GRIND_STONE",
+"Fast Grind Stone",
+131
+],
+[
+"FM_FAST_MOB_DATA_INFUSER",
+"Fast Mob Data Infuser",
+132
+],
+[
+"FM_FAST_CORE",
+"Fast Core",
+133
+],
+[
+"FM_ETERNAL_FIRE",
+"Eternal Fire",
+134
+]
+],
+"flowerpower": [
+[
+"INFINITY_BANDAGE",
+"Infinity Bandage",
+135
+],
+[
+"MAGIC_CREAM",
+"Magic Cream",
+136
+],
+[
+"OVERGROWTH_SEED",
+"Flowering Seed",
+137
+],
+[
+"GLISTENING_POPPY",
+"Glistening Poppy",
+138
+],
+[
+"EXPERIENCE_TOME",
+"Experience Tome (0 / 1000000)",
+139
+]
+],
+"fluffymachines": [
+[
+"ADVANCED_AUTO_DISENCHANTER",
+"Advanced Auto Disenchanter",
+140
+],
+[
+"AUTO_ARMOR_FORGE",
+"Auto Armor Forge",
+141
+],
+[
+"ADVANCED_CHARGING_BENCH",
+"Advanced Charging Bench",
+142
+],
+[
+"WARP_PAD",
+"Warp Pad",
+143
+],
+[
+"WATER_SPRINKLER_CHUNK_UPGRADE",
+"Modulo de Riego por Chunk",
+144
+]
+],
+"fnamplifications": [
+[
+"FMG_GENERATOR_HONEYCOMB",
+"FN Honey Comb Generator",
+145
+],
+[
+"FN_FAL_GENERATOR_TIER1",
+"FN Solar Generator Tier I",
+146
+],
+[
+"FN_MACHINERY_REINFORCED_CASING",
+"Reinforced Casing",
+147
+],
+[
+"FN_GEAR_LEGGINGS",
+"FN's Chausses of Eminence",
+148
+],
+[
+"FMG_GENERATOR_DIRT_BROKEN",
+"FN Dirt Generator (Broken)",
+149
+]
+],
+"foxymachines": [
+[
+"MAGMA_ESSENCE",
+"Magma Essence",
+150
+],
+[
+"POSEIDONS_BLESSING",
+"Poseidon's Blessing",
+151
+],
+[
+"GHOST_BLOCK_BEE_NEST",
+"Ghost Block: Bee Nest",
+152
+],
+[
+"IMPROVEMENT_FORGE",
+"Improvement Forge",
+153
+],
+[
+"LIGHT_BOOTS",
+"Light Boots",
+154
+]
+],
+"galaxyfun": [
+[
+"STARGATE_RING",
+"Stargate Ring",
+155
+],
+[
+"OXYGEN_REGENERATOR",
+"Oxygen Regenerator",
+156
+],
+[
+"DIAMOND_ANVIL",
+"Diamond Anvil",
+157
+],
+[
+"FUSION_REACTOR",
+"Fusion Reactor",
+158
+],
+[
+"LAPIS_CIRCUIT",
+"Lapis Circuit",
+159
+]
+],
+"gastronomicon": [
+[
+"GN_APPLE_BUBBLE_TEA",
+"Apple Bubble Tea",
+160
+],
+[
+"GN_ENCHANTED_GLISTERING_MELON_SLICE",
+"Enchanted Glistering Melon Slice",
+161
+],
+[
+"GN_LEMON_TART",
+"Lemon Tart",
+162
+],
+[
+"GN_BBQ_MUTTON",
+"BBQ Mutton",
+163
+],
+[
+"GN_BOK_CHOY",
+"Bok Choy",
+164
+]
+],
+"geneticchickengineering": [
+[
+"GCE_NETHER_WART_CHICKEN_ICON",
+"[Nether Wart]",
+165
+],
+[
+"GCE_NETHERRACK_CHICKEN_ICON",
+"[Netherrack]",
+166
+],
+[
+"GCE_DIAMOND_CHICKEN_ICON",
+"[Diamond]",
+167
+],
+[
+"GCE_LAPIS_CHICKEN_ICON",
+"[Lapis Lazuli]",
+168
+],
+[
+"GCE_GOLD_DUST_CHICKEN_ICON",
+"Gold Dust",
+169
+]
+],
+"globiamachines": [
+[
+"GLOBIA_BUDGET_DUST_FABRICATOR",
+"Bomba de polvo económica",
+170
+]
+],
+"hotbarpets": [
+[
+"HOTBAR_PET_GOLDEN_COW",
+"Golden Cow Pet",
+171
+],
+[
+"HOTBAR_PET_BLAZE",
+"Blaze Pet",
+172
+],
+[
+"HOTBAR_PET_PIG",
+"Pig Pet",
+173
+],
+[
+"HOTBAR_PET_SPIDER",
+"Spider Pet",
+174
+],
+[
+"HOTBAR_PET_GHAST",
+"Ghast Pet",
+175
+]
+],
+"idreamofeasy": [
+[
+"IDOE_IDOL_FLAMEHEART",
+"Ídolo del Corazón de Fuego",
+176
+],
+[
+"IDOE_POTION_BAD_OMEN",
+"Poción Nefasta",
+177
+],
+[
+"IDOE_IDOL_TERRAN",
+"Ídolo Humano",
+178
+],
+[
+"IDOE_TRIM_VAULT",
+"Bóveda de Grabados de Armadura",
+179
+],
+[
+"IDOE_ELECTRIC_BLASTFURNACE_3",
+"Alto Horno Eléctrico (III)",
+180
+]
+],
+"infernalexpansion": [
+[
+"PIGLIN_TALISMAN",
+"Talisman of the Piglins",
+181
+],
+[
+"PORTABLE_NETHER_TELEPORTER",
+"Portable Nether Teleporter",
+182
+],
+[
+"FIREBALL_LAUNCHER",
+"Fireball Launcher",
+183
+],
+[
+"PIGLIN_ATTRACTOR",
+"Piglin Attractor",
+184
+],
+[
+"ENDER_PIGLIN_TALISMAN",
+"Ender Talisman of the Piglins",
+185
+]
+],
+"infinityexpansion": [
+[
+"INFINITY_SHIELD",
+"Cosmic Aegis",
+186
+],
+[
+"INFINITY_DUST_EXTRACTOR",
+"Infinity Dust Extractor",
+187
+],
+[
+"INFINITE_INGOT",
+"Infinity Ingot",
+188
+],
+[
+"INFINITE_MACHINE_CIRCUIT",
+"Infinite Machine Circuit",
+189
+],
+[
+"INFINITY_COBBLE_GEN",
+"Infinity Cobble Generator",
+190
+]
+],
+"liquid": [
+[
+"SLAG",
+"Slag",
+191
+],
+[
+"CRYSTALLIZER",
+"Crystallizer",
+192
+],
+[
+"MELTER",
+"Melter",
+193
+],
+[
+"SPRAY_SOLIDIFIER",
+"Spray Solidifier",
+194
+],
+[
+"MIXER",
+"Mixer",
+195
+]
+],
+"litexpansion": [
+[
+"MASS_FABRICATOR_MACHINE",
+"Mass Fabricator",
+196
+],
+[
+"GOLD_PLATE",
+"Gold Plate",
+197
+],
+[
+"LAPOTRON_CRYSTAL",
+"Lapotron Crystal",
+198
+],
+[
+"UU_MATTER",
+"UU-Matter",
+199
+],
+[
+"COPPER_ITEM_CASING",
+"Copper Item Casing",
+200
+]
+],
+"magic8ball": [
+[
+"MAGIC_8_BALL_FRAGMENT",
+"Magic 8 Ball Fragment",
+201
+],
+[
+"MAGIC_8_BALL",
+"Magic 8 Ball",
+202
+]
+],
+"magicxpansion": [
+[
+"NETHER_STAR_BLOCK",
+"Nether Star Block",
+203
+],
+[
+"NAUTILUS_SHELL",
+"[Nautilus Shell]",
+204
+],
+[
+"SOUL_REACTOR_CATALYST",
+"Soul Reactor Catalyst",
+205
+],
+[
+"SOUL_COOLANT",
+"Soul Reactor Coolant Cell",
+206
+],
+[
+"SOUL_REACTOR",
+"Soul Reactor",
+207
+]
+],
+"miniblocks": [
+[
+"JUKEBOXMINIBLOCK",
+"Jukebox (MiniBlock)",
+208
+],
+[
+"SYNTHETICBOOK",
+"Synthetic Enchanted Book",
+209
+],
+[
+"BLOCKEXPANDER",
+"Block Expander",
+210
+],
+[
+"RAW_GOLD_BLOCKMINIBLOCK",
+"Raw gold block (MiniBlock)",
+211
+],
+[
+"GOLD_BLOCKMINIBLOCK",
+"Gold block (MiniBlock)",
+212
+]
+],
+"mobcapturer": [
+[
+"MOB_CANNON",
+"Mob Capturing Cannon",
+213
+],
+[
+"MOB_EGG_BLAZE",
+"Mob Egg (Blaze)",
+214
+],
+[
+"MOB_EGG_WITCH",
+"Mob Egg (Witch)",
+215
+],
+[
+"MOB_EGG_PARROT",
+"Mob Egg (Parrot)",
+216
+],
+[
+"MOB_EGG_GUARDIAN",
+"Mob Egg (Guardian)",
+217
+]
+],
+"netheopoiesis": [
+[
+"NPS_IRREGULAR_CRYSTAL",
+"Irregular Crystal",
+218
+],
+[
+"NPS_NETHEO_BALL_TERIYAKI",
+"Teriyaki Netheo Ball",
+219
+],
+[
+"NPS_CRUX_GATHERER",
+"Crux Gatherer",
+220
+],
+[
+"NPS_BEACON",
+"Nether Beacon",
+221
+],
+[
+"NPS_PURIFICATION_BAROMETER",
+"Purification Barometer",
+222
+]
+],
+"networksv6-drake": [
+[
+"NTW_VANILLA_PUSHER",
+"Network Vanilla Pusher",
+223
+],
+[
+"NTW_SIMPLE_NANOBOTS",
+"Simple Nanobots",
+224
+],
+[
+"NTW_ADVANCED_GREEDY_BLOCK",
+"Advanced Network Greedy Block",
+225
+],
+[
+"NTW_PRISTINE_AI_CORE",
+"Pristine A.I. Core",
+226
+],
+[
+"NTW_ADVANCED_AUTO_CRAFTER",
+"Advanced Network Auto Crafter",
+227
+]
+],
+"nexcavate": [
+[
+"NE_ADVANCED_ASSEMBLER",
+"Máquina de montaje avanzada",
+228
+],
+[
+"NE_BASIC_ASSEMBLER",
+"Maquina de montaje basica",
+229
+],
+[
+"NE_UPGRADE_CORE",
+"Núcleo de actualización antiguo",
+230
+],
+[
+"NE_ANCIENT_PART",
+"partes antiguas",
+231
+],
+[
+"NE_ITEM_HOLDER",
+"Soporte de piezas",
+232
+]
+],
+"notenoughaddons": [
+[
+"MINER_BACKPACK",
+"Miner's Backpack",
+233
+],
+[
+"FLYING_BUBBLE",
+"Flying Bubble",
+234
+],
+[
+"ANGEL_BLOCK",
+"Angel Block",
+235
+],
+[
+"BUDGET_DUST_FABRICATOR",
+"Budget Dust Fabricator",
+236
+]
+],
+"obsidian-armor": [
+[
+"OBSIDIAN_HELMET",
+"Yelmo de obsidiana",
+237
+],
+[
+"OBSIDIAN_LEGGINGS",
+"Grebas de obsidiana",
+238
+],
+[
+"OBSIDIAN_CHESTPLATE",
+"Coraza de obsidiana",
+239
+],
+[
+"OBSIDIAN_ALLOY",
+"Aleación de obsidiana",
+240
+],
+[
+"OBSIDIAN_BOOTS",
+"Botas de obsidiana",
+241
+]
+],
+"obsidianexpansion": [
+[
+"OMC_CHEST",
+"Coraza del Defensor",
+242
+],
+[
+"OMC_VOID_CORE",
+"Núcleo del Vacío",
+243
+],
+[
+"OMC_ANGEL_GEM",
+"Núcleo de Vuelo Reforzado I",
+244
+],
+[
+"OMC_PHANTOM_SCALE",
+"Esencia Espectral",
+245
+],
+[
+"OMC_LEGGINGS",
+"Grebas del Lamento",
+246
+]
+],
+"potionexpansion": [
+[
+"LAPIS_POWDER",
+"Lapis Powder",
+247
+],
+[
+"IRON_SIGHT",
+"IronSight",
+248
+],
+[
+"PESTLE",
+"Pestle",
+249
+],
+[
+"EMERALD_SIGHT",
+"EmeraldSight",
+250
+],
+[
+"DIAMOND_SIGHT",
+"DiamondSight",
+251
+]
+],
+"privatestorage": [
+[
+"PRIVATE_SAFE_ACACIA",
+"Caja fuerte de madera de acacia",
+252
+],
+[
+"PRIVATE_SAFE_DARK_OAK",
+"caja fuerte de roble oscuro",
+253
+],
+[
+"PRIVATE_SAFE_STEEL",
+"caja fuerte de acero",
+254
+],
+[
+"PRIVATE_SAFE_JUNGLE",
+"Caja fuerte de madera de la selva",
+255
+],
+[
+"PRIVATE_SAFE_OAK",
+"caja fuerte de roble",
+256
+]
+],
+"quaptics": [
+[
+"QP_INFUSED_FREQUENCY_CRYSTAL",
+"Infused Frequency Crystal",
+257
+],
+[
+"QP_BEACON_CONTROLLER_1",
+"Beacon Controller I",
+258
+],
+[
+"QP_INTERFEROMETER",
+"Interferometer",
+259
+],
+[
+"QP_DIFFRACTION_GRATING_1",
+"Diffraction Grating I",
+260
+],
+[
+"QP_CAPACITOR_1",
+"Capacitor I",
+261
+]
+],
+"randomexpansion": [
+[
+"DARK_HEART",
+"Corazón de las Tinieblas",
+262
+],
+[
+"ANIMAL_DUST",
+"Polvo Bestial",
+263
+],
+[
+"MONSTER_HELMET",
+"Casco Monstruoso",
+264
+],
+[
+"MONSTER_LEGGINGS",
+"Grebas Monstruosas",
+265
+],
+[
+"MONSTER_DUST",
+"Polvo de Carne Podrida",
+266
+]
+],
+"relicsofcthonia": [
+[
+"LEGENDARY_RELIC_SKULL_OF_PROMETHEUS",
+"Skull of Prometheus",
+267
+],
+[
+"UNCOMMON_RELIC_TANZANITE_BLOCK",
+"Tanzanite Block",
+268
+],
+[
+"EPIC_RELIC_FLAWLESS_AQUA_GEM",
+"Flawless Aqua Gem",
+269
+],
+[
+"RARE_RELIC_GOLDEN_JAR",
+"Golden Jar",
+270
+],
+[
+"EPIC_RELIC_LUMINOUS_PEARL",
+"Luminous Pearl",
+271
+]
+],
+"sensibletoolbox": [
+[
+"STB_INFERNALDUST",
+"Infernal Dust",
+272
+],
+[
+"STB_FISHBAIT",
+"Fish Bait",
+273
+],
+[
+"STB_ENERGIZEDGOLDINGOT",
+"Energized Gold Ingot",
+274
+],
+[
+"STB_INFERNALFARM",
+"Infernal Farm",
+275
+],
+[
+"STB_ADVANCEDRECIPEBOOK",
+"Advanced Recipe Book",
+276
+]
+],
+"sfportalgunsextension": [
+[
+"GRAVITY_GUN",
+"Gravity Gun",
+277
+],
+[
+"PORTAL_FLUID",
+"Portal Fluid",
+278
+],
+[
+"PORTAL_GUN",
+"Portal Gun",
+279
+]
+],
+"simplematerialgenerators": [
+[
+"SMG_GENERATOR_NETHERRACK",
+"Netherrack generator",
+280
+],
+[
+"SMG_GENERATOR_REDSTONE_BROKEN",
+"Redstone generator (Broken)",
+281
+],
+[
+"SMG_GENERATOR_OBSIDIAN_BADLY_FORMED",
+"Obsidian generator (Badly Formed)",
+282
+],
+[
+"SMG_GENERATOR_SOUL_SAND",
+"Soul sand generator",
+283
+],
+[
+"SMG_GENERATOR_STONE_BROKEN",
+"Stone generator (Broken)",
+284
+]
+],
+"simplestorage": [
+[
+"BLOCK_CHEST_GOLD",
+"Gold Chest",
+285
+],
+[
+"MATERIAL_ELECTRUM_PLATE",
+"Electrum Alloy Plate",
+286
+],
+[
+"MATERIAL_SUPER_INGOT",
+"Nickel-Superalloy Ingot",
+287
+],
+[
+"MATERIAL_CHEST_CORE_ADVANCED",
+"Advanced Chest Core",
+288
+],
+[
+"BLOCK_CELL_BASIC",
+"Inventory Cell",
+289
+]
+],
+"simpleutils": [
+[
+"SIMPLE_WRENCH",
+"Simple Wrench",
+290
+],
+[
+"SIMPLE_WORKBENCH",
+"Simple Workbench",
+291
+],
+[
+"SIMPLE_ELEVATOR",
+"Simple Elevator",
+292
+]
+],
+"slimechem": [
+[
+"ISOTOPE_THALLIUM_181",
+"Thallium-181",
+293
+],
+[
+"ISOTOPE_SODIUM_18",
+"Sodium-18",
+294
+],
+[
+"ISOTOPE_SULFUR_30",
+"Sulfur-30",
+295
+],
+[
+"ISOTOPE_GOLD_200",
+"Gold-200",
+296
+],
+[
+"ELEMENT_IODINE",
+"Iodine",
+297
+]
+],
+"slimeframe": [
+[
+"WF_PYROTIC_ALLOY_PLATE",
+"Pyrotic Alloy Plate",
+298
+],
+[
+"WF_WOOL_GEN_2",
+"Advanced Wool Generator",
+299
+],
+[
+"WF_TERRACOTTA_GEN_3_POWER_CELL",
+"Terracotta Generator Power Cell",
+300
+],
+[
+"WF_TERRACOTTA_GEN_3_CONTROL_UNIT",
+"Terracotta Generator Control",
+301
+],
+[
+"WF_PYROL",
+"Pyrol",
+302
+]
+],
+"slimefun-disc": [
+[
+"SF_DISC_SOLIDER_SIDE",
+"Solider Side - System of a Down",
+303
+]
+],
+"slimefunluckyblocks": [
+[
+"PANDORAS_BOX",
+"Pandora\"s Box",
+304
+],
+[
+"LUCKY_BLOCK_LUCKY",
+"Very lucky Block",
+305
+],
+[
+"LUCKY_BLOCK",
+"Lucky Block",
+306
+],
+[
+"LUCKY_BLOCK_UNLUCKY",
+"Very unlucky Block",
+307
+]
+],
+"slimefunorechunks": [
+[
+"GOLD_ORE_CHUNK",
+"Gold Ore Chunk",
+308
+],
+[
+"COBALT_ORE_CHUNK",
+"Cobalt Ore Chunk",
+309
+],
+[
+"COPPER_ORE_CHUNK",
+"Copper Ore Chunk",
+310
+],
+[
+"NICKEL_ORE_CHUNK",
+"Nickel Ore Chunk",
+311
+],
+[
+"LEAD_ORE_CHUNK",
+"Lead Ore Chunk",
+312
+]
+],
+"slimefunwarfare": [
+[
+"SLIME_BALL",
+"[Slimeball]",
+313
+],
+[
+"POWER_SUIT_LEGGINGS",
+"Power Suit Leggings",
+314
+],
+[
+"ADVANCED_BARREL",
+"Advanced Barrel",
+315
+],
+[
+"GOLD_BULLET",
+"Gold Bullet",
+316
+],
+[
+"POWER_SUIT_GENERATOR",
+"Power Suit Generator",
+317
+]
+],
+"slimetinker": [
+[
+"BLOCK_CAST_COPPER",
+"Copper Block",
+318
+],
+[
+"NUGGET_CAST_ADVANCED_ALLOY",
+"Advanced Alloy Nugget",
+319
+],
+[
+"PART_REPAIR_KIT_VOID",
+"Void Repair Kit",
+320
+],
+[
+"PART_PLATES_CHESTPLATESEFIRITE",
+"Sefirite Chestplate Plates",
+321
+],
+[
+"PART_LINKS_CRINGLEIUM",
+"Cringleium Mail Links",
+322
+]
+],
+"slimybees": [
+[
+"NETHER_BEE_NEST",
+"NetherCera",
+323
+],
+[
+"PUMPKIN_PRINCESS",
+"PumpkinReina",
+324
+],
+[
+"CARROT_PRINCESS",
+"CarrotReina",
+325
+],
+[
+"BEETROOT_PRINCESS",
+"BeetrootReina",
+326
+],
+[
+"DRY_COMB",
+"SecoCera",
+327
+]
+],
+"slimyrepair": [
+[
+"SLIMY_ANVIL",
+"Slimy Anvil",
+328
+]
+],
+"slimytreetaps": [
+[
+"RESIN_EXTRACTOR",
+"Resin Extractor",
+329
+],
+[
+"RESIN_EXTRACTOR_2",
+"Resin Extractor (II)",
+330
+],
+[
+"MAGICAL_MIRROR",
+"Magical Mirror (Unbound)",
+331
+],
+[
+"AMBER_BLOCK",
+"Block of Amber",
+332
+],
+[
+"TREE_SCRAPER",
+"Tree Scraper",
+333
+]
+],
+"smallspace": [
+[
+"BLOCK_ASSIGNER",
+"Block Assigner",
+334
+],
+[
+"SPACE_INTERFACE",
+"Space Interface",
+335
+],
+[
+"TELEPORT",
+"TELEPORT",
+336
+],
+[
+"EXPORT_BUS",
+"EXPORT_BUS",
+337
+],
+[
+"IMPORT_BUS",
+"IMPORT_BUS",
+338
+]
+],
+"souljars": [
+[
+"ZOMBIFIED_PIGLIN_BROKEN_SPAWNER",
+"Broken Spawner (Zombified Piglin)",
+339
+],
+[
+"CHICKEN_BROKEN_SPAWNER",
+"Broken Spawner (Chicken)",
+340
+],
+[
+"RABBIT_BROKEN_SPAWNER",
+"Broken Spawner (Rabbit)",
+341
+],
+[
+"ZOMBIE_VILLAGER_BROKEN_SPAWNER",
+"Broken Spawner (Zombie Villager)",
+342
+],
+[
+"ENDERMAN_BROKEN_SPAWNER",
+"Broken Spawner (Enderman)",
+343
+]
+],
+"spiritsunchained": [
+[
+"SU_UNIDENTIFIED_SPIRIT",
+"Unidentified Spirit",
+344
+],
+[
+"SU_SPIRIT_RUNE",
+"Ancient Rune [Spirit]",
+345
+],
+[
+"SU_ELECTRIC_SPIRIT_BOTTLER",
+"Electric Spirit Bottler",
+346
+],
+[
+"SU_SPIRIT_LENSES",
+"Spirit Lenses",
+347
+],
+[
+"SU_ELECTRIC_SPIRIT_WRITER",
+"Electric Spirit Writer",
+348
+]
+],
+"supreme": [
+[
+"SUPREME_INDUCTIVE_MACHINE",
+"Inductive Machine",
+349
+],
+[
+"SUPREME_EFFICIENCY_BEE_VII",
+"Efficient Robotic Bee VII",
+350
+],
+[
+"SUPREME_EFFICIENCY_GOLEM_VI",
+"Efficient Robotic Golem VI",
+351
+],
+[
+"SUPREME_FORGE_INGOT_II",
+"Forge Ingot II",
+352
+],
+[
+"SUPREME_GOLD_QUARRY",
+"Gold Quarry",
+353
+]
+],
+"transcendence": [
+[
+"STABLEBLOCK",
+"Stable Block",
+354
+],
+[
+"TE_INFO",
+"TranscEndence Info",
+355
+],
+[
+"ZOT_OVERLOADER",
+"Zot Overloader",
+356
+],
+[
+"STABILIZER",
+"Stabilizer",
+357
+],
+[
+"VERTICAL_POLARIZER",
+"Vertical Polarizer",
+358
+]
+],
+"villagerutil": [
+[
+"VU_TRANSPORT_CHARM",
+"Villager Charm",
+359
+],
+[
+"VU_ESSENCE",
+"Villager Essence",
+360
+],
+[
+"VU_TOKEN",
+"Villager Token",
+361
+]
+],
+"worldeditslimefun": []
+}
+}

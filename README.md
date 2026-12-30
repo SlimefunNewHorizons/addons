@@ -29,6 +29,8 @@ channel `Release`, Minecraft 26.2.
 - `starter.json`: the small set recommended in the server guide. The build fails if one of them did not pass the clean start test.
 - `clean-boot.json`: result of starting each addon alone on a clean Purpur server with Slimefun 6 and its declared dependencies.
 
+The islands map draws one scene per addon from `docs/static/world-scenes.js`; `docs/static/world.js` is the engine. When an addon is added, add its scene there (the build prints the names that are missing) and run `scripts/build_islands.py`, which needs Pillow, to refresh the item icons in `docs/static/islands.webp` and `data/islands.json`.
+
 The home page island (`docs/static/scene.js`) uses a vendored copy of three.js r170 (MIT). Sounds are generated in the browser.
 The pages themselves are generated and not committed. The workflow refreshes the data and rebuilds the site every three hours.
 
