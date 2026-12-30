@@ -120,7 +120,7 @@ nav = {"index": "Home", "guide": "Build a server", "addons": "Addons", "drakescr
 urls = []
 
 JACK = {"@type": "Person", "@id": SITE + "#jackstar", "name": "JackStar6677-1", "url": "https://github.com/JackStar6677-1"}
-ORG = {"@type": "Organization", "@id": SITE + "#org", "name": "DrakesCraft Labs", "url": "https://web.drakescraft.cl/", "sameAs": ["https://github.com/SlimefunNewHorizons", "https://discord.gg/rv3vtXZTk7"], "founder": JACK, "sponsor": {"@id": JACK["@id"]}}
+ORG = {"@type": "Organization", "@id": SITE + "#org", "name": "DrakesCraft Labs", "url": "https://web.drakescraft.cl/", "sameAs": ["https://github.com/SlimefunNewHorizons", "https://discord.gg/rv3vtXZTk7", "https://discord.gg/BfV4ve3ZNY"], "founder": JACK, "sponsor": {"@id": JACK["@id"]}}
 
 def crumbs(*steps):
     return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": SITE + u} for i, (n, u) in enumerate((("Home", ""),) + steps, 1)]}
@@ -150,13 +150,13 @@ def write(path, title, desc, body, base="", active="", graph=(), changed=None):
 <link rel="manifest" href="{base}site.webmanifest"><link rel="alternate" type="text/plain" title="Summary for AI agents" href="{base}llms.txt"><script type="application/ld+json">{ld}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%2386dc55' d='M0 0h8v8H0z'/%3E%3Cpath fill='%2317301f' d='M1 2h2v2H1zM5 2h2v2H5zM4 5h1v1H4z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="{base}static/site.css"></head><body><canvas id="grid" aria-hidden="true"></canvas>
-<header><div class="wrap"><a class="brand" href="{base}index.html"><i></i>Slimefun 6</a><nav aria-label="Main">{menu}<a href="https://discord.gg/rv3vtXZTk7">Discord</a><button id="sound" type="button">Sound on</button></nav></div></header>
+<header><div class="wrap"><a class="brand" href="{base}index.html"><i></i>Slimefun 6</a><nav aria-label="Main">{menu}<a href="{base}index.html#discord">Discord</a><button id="sound" type="button">Sound on</button></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap"><div class="credits">
 <div class="who"><a href="https://github.com/JackStar6677-1"><img src="{base}static/jackstar.webp" alt="JackStar6677-1 on GitHub" width="56" height="56" loading="lazy"></a><p><b>Sponsored by <a href="https://github.com/JackStar6677-1">JackStar6677-1</a></b><br>Founder and maintainer</p></div>
 <div class="who"><a href="https://web.drakescraft.cl/"><img src="{base}static/drakescraft.webp" alt="DrakesCraft website" width="56" height="56" loading="lazy"></a><p><b>Built around <a href="https://web.drakescraft.cl/">DrakesCraft</a></b><br>The server that uses this set daily</p></div>
 <div class="who"><i class="star" aria-hidden="true"></i><p><b>Runs on Star</b><br>The server that builds and serves the plugin files</p></div></div>
-<p class="links"><a href="https://github.com/JackStar6677-1">JackStar6677-1 on GitHub</a><a href="https://github.com/SlimefunNewHorizons">SlimefunNewHorizons on GitHub</a><a href="https://discord.gg/rv3vtXZTk7">Discord</a><a href="https://web.drakescraft.cl/index-en.html">DrakesCraft website</a><a href="https://github.com/SlimefunNewHorizons/Slimefun6">Slimefun 6 source</a><a href="https://maven.drakescraft.cl">Maven for developers</a></p>
+<p class="links"><a href="https://github.com/JackStar6677-1">JackStar6677-1 on GitHub</a><a href="https://github.com/SlimefunNewHorizons">SlimefunNewHorizons on GitHub</a><a href="https://discord.gg/BfV4ve3ZNY">Slimefun: New Horizons Discord (help and addons)</a><a href="https://discord.gg/rv3vtXZTk7">DrakesCraft Discord (our server)</a><a href="https://web.drakescraft.cl/index-en.html">DrakesCraft website</a><a href="https://github.com/SlimefunNewHorizons/Slimefun6">Slimefun 6 source</a><a href="https://maven.drakescraft.cl">Maven for developers</a></p>
 <p>Independent community project by DrakesCraft Labs, not affiliated with Mojang or the original Slimefun team. Addons keep their original authors and licenses. Wrong credit? <a href="https://github.com/SlimefunNewHorizons/addons/issues">Tell us</a> and we will fix it.</p></div></footer><script src="{base}static/site.js"></script>{scene}</body></html>
 """
     (root / "docs" / path).write_text(out, encoding="utf-8", newline="\n")
@@ -201,6 +201,8 @@ put("llms.txt", f"""# Slimefun 6
 - [Catalog as JSON]({SITE}catalog.json): every addon with its latest file, SHA-256, dependencies and test result.
 - [DrakesCraft]({SITE}drakescraft.html): the Java and Bedrock server that runs this set, at mc.drakescraft.cl.
 - [Slimefun 6 source](https://github.com/SlimefunNewHorizons/Slimefun6)
+- [Slimefun: New Horizons Discord](https://discord.gg/BfV4ve3ZNY): help with Slimefun, addons, servers and development, in English and Spanish.
+- [DrakesCraft Discord](https://discord.gg/rv3vtXZTk7): community of the DrakesCraft server.
 
 ## Addons
 {groups}""")
