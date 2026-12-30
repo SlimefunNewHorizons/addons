@@ -8,7 +8,7 @@
 
 Catalog of every addon DrakesCraft Labs maintains and runs on Minecraft 26.2 together with [Slimefun 6](https://github.com/SlimefunNewHorizons/Slimefun6).
 
-- **All addons on one page:** https://slimefunnewhorizons.github.io/addons/
+- **Website (guide and catalog):** https://slimefunnewhorizons.github.io/addons/
 - **Mirror with ABI gate and history:** https://pack.drakescraft.cl/builds/
 - **Maven dependencies:** https://maven.drakescraft.cl
 - **Upload API (per-user tokens):** [docs/API.md](docs/API.md)
@@ -16,6 +16,21 @@ Catalog of every addon DrakesCraft Labs maintains and runs on Minecraft 26.2 tog
 `addons.json` is the single source of truth. Each entry points to the addon's own repository, which stays independent
 (history, issues and original authorship are kept). Builds are published to a Blob Builds project, one project per addon,
 channel `Release`, Minecraft 26.2.
+
+## Website
+
+`scripts/build_page.py` writes the pages in `docs/` from `site/*.html`, `addons.json` and the files in `data/`:
+
+- `mirror.json` and `licenses.json`: run `scripts/refresh_data.py` to update them.
+- `extra.json`: the core and server plugins listed besides the addons.
+- `drakescraft.json`: game modes, pages and repositories on the DrakesCraft page.
+- `starter.json`: the small set recommended in the server guide. The build fails if one of them did not pass the clean start test.
+- `clean-boot.json`: result of starting each addon alone on a clean Purpur server with Slimefun 6 and its declared dependencies.
+
+The home page island (`docs/static/scene.js`) uses a vendored copy of three.js r170 (MIT). Sounds are generated in the browser.
+The pages themselves are generated and not committed. The workflow refreshes the data and rebuilds the site every day.
+
+Preview with `python3 -m http.server -d docs`.
 
 ## Publishing from an addon repository
 

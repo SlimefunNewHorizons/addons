@@ -1,0 +1,13 @@
+{
+ "Slimefun6": ["Libraries & Core", "The core plugin that every Slimefun addon needs. For Minecraft 1.21 up to 26.2.", "TheBusyBiscuit and the Slimefun community"],
+ "Galactifun2": ["Machines & Energy", "Space exploration for Slimefun: rockets, planets and orbital travel.", ""],
+ "BentoBox": ["Server plugins", "The base plugin for island game modes such as BSkyBlock, AOneBlock and OneChunk.", "tastybento, Poslovitch"],
+ "BSkyBlock": ["Server plugins", "The classic SkyBlock game mode for BentoBox.", "tastybento"],
+ "AOneBlock": ["Server plugins", "OneBlock for BentoBox: start from a single block that keeps changing.", "tastybento"],
+ "OneChunk": ["Server plugins", "A BentoBox game mode where you begin with one chunk.", "tastybento"],
+ "InvSwitcher": ["Server plugins", "Gives every BentoBox game mode its own inventory.", "tastybento"],
+ "ProtectionStones": ["Server plugins", "Players protect their land by placing a block.", "EspiDev"],
+ "S-PlayerWarps": ["Server plugins", "Warps that players create and manage themselves.", "Losterixx"],
+ "sBank": ["Server plugins", "Bank accounts for players, on top of Vault.", ""],
+ "Odysseia": ["Server plugins", "DrakesCraft server suite: shop, kits, events and administration.", "JackStar6677-1"]
+}

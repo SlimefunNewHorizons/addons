@@ -1,0 +1,28 @@
+{
+ "modes": [
+  ["Slimefun", "The main survival mode, with machines, magic and bosses."],
+  ["Classic", "Survival closer to the normal game, with homes and land protection."],
+  ["SkyBlock", "Start on a small island in the sky and grow it."],
+  ["OneBlock", "One block that keeps changing as you mine it."],
+  ["OneChunk", "Begin with a single chunk of land."],
+  ["Towny", "Found a town, claim land and join a nation."]
+ ],
+ "pages": [
+  ["Slimefun player guide", "How to start and which machines to build first.", "https://web.drakescraft.cl/guia-slimefun-en.html"],
+  ["Slimefun wiki", "Search items and recipes from the server.", "https://web.drakescraft.cl/wiki-slimefun-en.html"],
+  ["Commands", "Every player command, by game mode.", "https://web.drakescraft.cl/guia-comandos-en.html"],
+  ["News", "What changed on the server.", "https://web.drakescraft.cl/novedades-en.html"],
+  ["Rules", "Read them before your first session.", "https://web.drakescraft.cl/rules-en.html"],
+  ["Store", "Ranks that help pay for the server.", "https://web.drakescraft.cl/store-en.html"]
+ ],
+ "repos": [
+  ["Slimefun6", "The core plugin, for Minecraft 1.21 to 26.2."],
+  ["Drakes-Suites", "Dozens of addons packed into nine files, each part switchable."],
+  ["DrakesPurpur", "The server software DrakesCraft runs, based on Purpur."],
+  ["DrakeStar-Launcher", "The DrakesCraft game launcher."],
+  ["Slimefun-Texture-Drake", "Resource pack for Slimefun and its addons."],
+  ["Slimefun-Rust", "Native code that speeds up heavy work."],
+  ["maven-repo", "Libraries for people who write addons."],
+  ["addons", "This website and the list behind it."]
+ ]
+}

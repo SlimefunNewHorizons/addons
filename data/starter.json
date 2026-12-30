@@ -1,0 +1,9 @@
+{
+ "Slimefun6": ["core plugin", "The core plugin. Every addon needs it."],
+ "SlimeHUD": ["names blocks", "Shows the name and status of the Slimefun block you are looking at."],
+ "SFCalc": ["adds up costs", "Adds /sfcalc, which lists the raw materials an item takes."],
+ "FluffyMachines": ["automation", "Automatic crafting machines, sprinklers and backpack loaders."],
+ "ExtraTools": ["handy tools", "A few extra tools for everyday work."],
+ "SimpleUtils": ["small helpers", "Simple utility items."],
+ "InfinityExpansion": ["late game", "Late-game generators, quarries and storage."]
+}

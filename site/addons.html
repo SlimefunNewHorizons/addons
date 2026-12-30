@@ -1,0 +1,8 @@
+<h1 class="top">Slimefun addons for {{mc}}</h1>
+<p>{{total}} addons plus the core and a few server plugins, with downloads, authors and licenses. “Starts on its own” means it loaded without errors on a clean server with Slimefun 6 and the addons listed under “Needs”.</p>
+<div class="tools"><label class="grow">Search<input type="search" id="q" placeholder="Name, author or description"></label>
+<label>Category<select id="c"><option value="">All categories</option>{{options}}</select></label>
+<label class="check"><input type="checkbox" id="s"> Starts on its own</label></div>
+<p class="meta" id="n" role="status">{{all}} results</p>
+<div class="grid">{{cards}}</div><p id="none" hidden>No addons match. Try a shorter word or another category.</p>
+<script>const cs=[...document.querySelectorAll('.card')];function f(){const v=q.value.trim().toLowerCase();let k=0;for(const e of cs){const m=e.dataset.q.includes(v)&&(!c.value||e.dataset.c===c.value)&&(!s.checked||e.dataset.s==='1');e.hidden=!m;k+=m}n.textContent=k+(k===1?' result':' results');none.hidden=k>0}q.oninput=c.onchange=s.onchange=f;f()</script>

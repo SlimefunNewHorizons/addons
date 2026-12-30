@@ -1,0 +1,1027 @@
+{
+ ".github": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "AdvancedTech-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "AlchimiaVitae-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "AllSlimeCustomAddons": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "ArcanaDrakes": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "AxGraves-Drakes": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "BentoBox-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "EPL-2.0"
+ },
+ "Better-Nuclear-Generator-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "BreweryMenu": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "BreweryX-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Bump": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Bump-Igdrassil": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "ChestTerminal-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "ColoredEnderChests-drake": {
+  "archived": true,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "CompressionCraft-drake": {
+  "archived": true,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Coronalis-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "CrazyAuctions": {
+  "archived": false,
+  "issues": false,
+  "license": "MIT"
+ },
+ "Cringle-Bosses": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "CrystamaeHistoria-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Cultivation": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "CustomItemGenerators-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "DankTech2-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "DemonicExpansion": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Denizen-Drake": {
+  "archived": false,
+  "issues": false,
+  "license": "MIT"
+ },
+ "DiosesDrakes": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakeInfinityLib": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "DrakeStar-Launcher": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "Drakes-Suites": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "DrakesBosses": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesCore": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesCrates": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesLabPresence-drake": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesMotd": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesNanotech": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "DrakesPurpur": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "DrakesRanks": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesRankup": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesSlimeMarket": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "DrakesTab": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesTech": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesTranslate": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesVIPPlusPlus": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesVotes": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "DrakesWorlds": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "Drugfun": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "DyeBench-drake": {
+  "archived": true,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "DyedBackpacks-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "DynaTech-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "E4MC-Offline": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "EMCTech-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "EcoPower-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "ElectricSpawners-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Element-Manipulation-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "EliteMobs": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "EnderCarryOn": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "EnderCore": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "EquivalencyTech": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "EssentialsX-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "ExcellentEnchants-Drake": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "ExoticGarden-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "ExtraGear-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "ExtraHeads-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "ExtraTools-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "ExtraUtils-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "FN-FAL-s-Amplifications-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "FabricRust": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "FastMachines-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "FlowerPower-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "FluffyMachines-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "FoxyMachines-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Galactifun2-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "Apache-2.0"
+ },
+ "Galaxyfun-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Gastronomicon-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "GeneticChickengineering-Reborn-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Geyser-Slimefun-Heads-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "GlobalWarming": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "GlobiaMachines": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "GuizhanLib": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "HardcoreSlimefun": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "HeadLimiter-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "HotbarPets-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "IDreamOfEasy": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "IP-Detector": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "ImageFrame": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "InfernalExpansion": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "InfinityExpansion-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "InfinityLib-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "InteractiveChat-DiscordSRV-Addon": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "InvSwitcher-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "EPL-2.0"
+ },
+ "Inventory-Rollback-Plus": {
+  "archived": false,
+  "issues": false,
+  "license": ""
+ },
+ "JustEnoughGuide-Igdrassil": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "KinematicCore-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "LevelledMobs-Drake": {
+  "archived": false,
+  "issues": false,
+  "license": "AGPL-3.0"
+ },
+ "Liquid-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "LGPL-3.0"
+ },
+ "LiteXpansion-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Magic-8-Ball-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "MagicXpansion": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Mantle-Unofficial": {
+  "archived": false,
+  "issues": false,
+  "license": "MIT"
+ },
+ "MapJammers-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Military-Arsenal": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "MinecraftFoundFootage": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "MiniBlocks-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "MissileWarfare-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "MobCapturer-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "MoreResearches-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "MultiverseCreatures": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "MultiverseGambling": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "MultiverseNets": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "MultiverseProgramming": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "MultiverseTinker": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "MusicMP3-Downloader": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Netheopoiesis": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Networks---Better-Compatibility-Unofficial-": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "NetworksExpansion": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "NetworksExpansion-Igdrassil": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "NetworksV6-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Nexcavate": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "NotEnoughAddons": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "Obsidian-Armor": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "ObsidianExpansion": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Odysseia": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Odysseia-Rust": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "OneChunk-drake": {
+  "archived": false,
+  "issues": false,
+  "license": "EPL-2.0"
+ },
+ "PlayerVaultZ-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "PotionExpansion-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "PrivateStorage": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "ProtectionStones-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "PureForgeRust": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Pylon-Drake": {
+  "archived": false,
+  "issues": false,
+  "license": "LGPL-3.0"
+ },
+ "Quaptics-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "RandomExpansion": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "RealisticVillagers": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "Rebar-Drake": {
+  "archived": false,
+  "issues": false,
+  "license": "LGPL-3.0"
+ },
+ "RelicsOfCthonia-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "RykenSlimeCustomizer-EN-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "S-PlayerWarps-Drake": {
+  "archived": false,
+  "issues": false,
+  "license": "MIT"
+ },
+ "SFCalc-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SFMobDrops-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "SFPortalGuns-Extension": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SMG-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SaneCrafting-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "SefiLib": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SensibleToolbox-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SfBetterChests-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SfChunkInfo-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Simple-Storage-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SimpleUtils-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SlimeChem-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "LGPL-3.0"
+ },
+ "SlimeCustomizer": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SlimeFrame-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SlimeHUD-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SlimeTinker": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "SlimeTinker-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Slimefun-Disc-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Slimefun-Rust": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "Slimefun-Texture-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Slimefun4-1.20.6-Port": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Slimefun4-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Slimefun4-Igdrassil": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "Slimefun6": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SlimefunAdvancements": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SlimefunAdvancements-Igdrassil": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "SlimefunEssentials": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "SlimefunNukes": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "SlimefunOreChunks": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "SlimefunTranslation-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SlimefunWarfare-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SlimyBees": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SlimyRepair-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SlimyTreeTaps-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SmallSpace-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SoulJars-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SoundMuffler-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "SpiritsUnchained-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Supreme-Drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "TerraLense-Drake": {
+  "archived": false,
+  "issues": false,
+  "license": "MIT"
+ },
+ "TinkersConstruct": {
+  "archived": false,
+  "issues": false,
+  "license": "MIT"
+ },
+ "TranscEndence-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "UltimateGenerators2-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "AGPL-3.0"
+ },
+ "VanillaPatPat": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "VillagerTrade-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "VillagerUtil-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "Wildernether-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "WorldEditSlimefun-drake": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "WorldwideChat": {
+  "archived": false,
+  "issues": false,
+  "license": ""
+ },
+ "YoutubeMusicMachine": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "addons": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "commons-lang-drake-patched": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "community": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "dough-core": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "drakes-labs-autoupdate": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "drakes-log-audit": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "drakes-slimefun-labs": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "drakescraft-datapack": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "drakescraft-texture-pack": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "drakestar-fused": {
+  "archived": false,
+  "issues": true,
+  "license": "MIT"
+ },
+ "iroh-java": {
+  "archived": false,
+  "issues": false,
+  "license": "MIT"
+ },
+ "java-chat-ai": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "javaai-core": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "luckyblocks-sf-drake": {
+  "archived": true,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "maven-repo": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "saori-tactical": {
+  "archived": false,
+  "issues": true,
+  "license": ""
+ },
+ "sbank": {
+  "archived": false,
+  "issues": false,
+  "license": "GPL-3.0"
+ },
+ "slimefun-porting-tools": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ },
+ "voice-java-ai": {
+  "archived": false,
+  "issues": true,
+  "license": "GPL-3.0"
+ }
+}

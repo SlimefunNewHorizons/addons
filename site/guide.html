@@ -1,0 +1,33 @@
+<div class="guide top"><h1>Build a Slimefun server</h1>
+<p>You need a computer or host where you can choose the Java version and upload plugin files. We ran this exact set with 3 GB of memory and no players; plan for more once people join and build machines.</p>
+<h2>1. Install Java 25</h2>
+<p>Many of the addon files are compiled for Java 25 and will not load on anything older. Get it from <a href="https://adoptium.net/temurin/releases/?version=25">Adoptium</a>, then check it:</p>
+<pre>java -version</pre>
+<h2>2. Get Purpur {{mc}}</h2>
+<p>Create an empty folder and save <a href="https://api.purpurmc.org/v2/purpur/{{mc}}/latest/download">Purpur {{mc}}</a> in it as <code>purpur.jar</code>.</p>
+<div class="note"><p><b>Pick {{mc}}, not the newest version.</b> Purpur already has later releases, but these addons are built for {{mc}}.</p></div>
+<h2>3. Start it once</h2>
+<pre>java -Xms4G -Xmx4G -jar purpur.jar nogui</pre>
+<p>It stops and leaves a file called <code>eula.txt</code>. Read the <a href="https://aka.ms/MinecraftEULA">Minecraft EULA</a>; if you accept it, change <code>eula=false</code> to <code>eula=true</code>. Start again, wait for <code>Done</code>, then type <code>stop</code>.</p>
+<h2>4. Add Slimefun and a few addons</h2>
+<p>Put these files in the <code>plugins</code> folder. This is a small set that we started together on a clean server.</p>
+<div class="scroll"><table><thead><tr><th>File</th><th>What it does</th><th>Download</th></tr></thead><tbody>{{starter}}</tbody></table></div>
+<p style="margin-top:14px">Keep only one Slimefun file. The old Slimefun 4 and Slimefun 6 cannot run together.</p>
+<h2>5. Start and check</h2>
+<p>Start the server and type these in the console:</p>
+<pre>plugins
+sf versions</pre>
+<p>Every file you added should be listed. If one is missing, search <code>logs/latest.log</code> for <code>Error occurred while enabling</code>.</p>
+<h2>6. Play</h2>
+<p>In the game, <code>/sf guide</code> gives you the book with every item and recipe. A good first build is the Enhanced Crafting Table: a crafting table placed on top of a dispenser. The basic tools and parts start there.</p>
+<h2>Adding more addons</h2>
+<ul><li>Add one at a time and restart. If something breaks, you know which one did it.</li><li>Look at the “Needs” line in the <a href="addons.html">catalog</a> and install those files too.</li><li>Always restart the server. <code>/reload</code> can break Slimefun.</li><li>Removing an addon leaves its items and machines in the world without a function.</li></ul>
+<h2>Backups and updates</h2>
+<p>Stop the server and copy the whole folder. Slimefun keeps machine data outside the world folder, in <code>data-storage</code>, so a copy of the world alone is not enough. Do this before every update, then replace the old file with the new one.</p>
+<h2>Common errors</h2>
+<div class="scroll"><table><thead><tr><th>In the log</th><th>What to do</th></tr></thead><tbody>
+<tr><td><code>UnsupportedClassVersionError</code></td><td>The server is running an older Java. Switch it to Java 25.</td></tr>
+<tr><td><code>Unknown/missing dependency plugins</code></td><td>The addon needs another plugin. The log names it.</td></tr>
+<tr><td><code>NoClassDefFoundError</code></td><td>The addon expects code that is not on your server. Check its note in the catalog and report it if there is none.</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">For the core, <a href="https://github.com/SlimefunNewHorizons/Slimefun6/issues">open an issue</a>. For an addon, use its source link. You can also ask on <a href="https://discord.gg/rv3vtXZTk7">Discord</a>.</p></div>

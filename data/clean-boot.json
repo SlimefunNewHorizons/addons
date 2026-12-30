@@ -1,0 +1,846 @@
+{
+ "date": "30 December 2026",
+ "results": {
+  "AdvancedTech": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling AdvancedTech v1.0.0 (Is it up to date?)",
+    "java.lang.NoClassDefFoundError: com/github/drakescraft_labs/labupdate/DrakesLabsReleaseUpdate"
+   ]
+  },
+  "AlchimiaVitae": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "AxGraves": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "BetterChests": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "BetterReactor": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling BetterReactor v1.3.0 (Is it up to date?)",
+    "java.lang.NoClassDefFoundError: com/github/drakescraft_labs/labupdate/DrakesLabsReleaseUpdate"
+   ]
+  },
+  "BreweryX": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "Bump": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Could not load plugin 'Bump.jar' in folder 'plugins'",
+    "java.lang.NoClassDefFoundError: net/guizhanss/guizhanlib/slimefun/addon/AbstractAddon"
+   ]
+  },
+  "ChestTerminal": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling ChestTerminal v1.21-Drake-SNAPSHOT (Is it up to date?)",
+    "java.lang.NoSuchMethodError: 'void com.github.drakescraft_labs.chestterminal.bstats.bukkit.Metrics.<init>(org.bukkit.plugin.java.JavaPlugin, int)'"
+   ]
+  },
+  "Coronalis": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling Coronalis vUNOFFICIAL (Is it up to date?)",
+    "java.lang.NoClassDefFoundError: com/github/drakescraft_labs/labupdate/DrakesLabsReleaseUpdate"
+   ]
+  },
+  "CrystamaeHistoria": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "InfinityExpansion"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "Cultivation": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "DankTech2": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "DemonicExpansion": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "DiosesDrakes": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling DiosesDrakes v0.6.0 (Is it up to date?)",
+    "java.lang.NoClassDefFoundError: net/milkbowl/vault/economy/Economy"
+   ]
+  },
+  "DrakesArcana": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "DrakesBio": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "DrakesCore"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "DrakesBosses": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "DrakesChatBridge": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling DrakesChatBridge v1.0.0 (Is it up to date?)",
+    "java.lang.NoClassDefFoundError: net/luckperms/api/LuckPerms"
+   ]
+  },
+  "DrakesCombat": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "DrakesCore"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "DrakesCore": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "DrakesCrates": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "DrakesGenerators": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "DrakesCore"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "DrakesMagic": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "DrakesCore"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "DrakesMultiverse": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "DrakesCore"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "DrakesRankup": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling DrakesRankup v1.0.0 (Is it up to date?)",
+    "java.lang.NoClassDefFoundError: net/luckperms/api/node/Node"
+   ]
+  },
+  "DrakesServer": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "DrakesCore"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "DrakesSlimeMarket": {
+   "ok": null,
+   "external": [
+    "Vault"
+   ]
+  },
+  "DrakesTech": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "DrakesCore"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "DrakesTranslate": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "DrakesUtility": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "DrakesCore"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "DrakesVIPPlusPlus": {
+   "ok": null,
+   "external": [
+    "LuckPerms"
+   ]
+  },
+  "DrakesVotes": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "Drugfun": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "DyedBackpacks": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "DynaTech": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "EcoPower": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "ElectricSpawners": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "ElementManipulation": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "EMCTech": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "EquivalencyTech": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "ExoticGarden": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling ExoticGarden v1.3-UNIVERSAL-26x-SNAPSHOT (Is it up to date?)",
+    "java.lang.NoClassDefFoundError: io/papermc/lib/PaperLib"
+   ]
+  },
+  "ExtraGear": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "ExtraHeads": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "ExtraTools": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "FastMachines": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Could not load plugin 'FastMachines.jar' in folder 'plugins'",
+    "java.lang.NoClassDefFoundError: net/guizhanss/guizhanlib/slimefun/addon/AbstractAddon"
+   ]
+  },
+  "FlowerPower": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "FluffyMachines": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "FNAmplifications": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling FNAmplifications vUnoffical-4.2.4 (Is it up to date?)"
+   ]
+  },
+  "FoxyMachines": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "Galaxyfun": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Could not load plugin 'Galaxyfun.jar' in folder 'plugins'",
+    "java.lang.NoClassDefFoundError: dev/drake/infinitylib/core/AbstractAddon"
+   ]
+  },
+  "Gastronomicon": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "GeneticChickengineering": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "GeyserHeads": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "GlobiaMachines": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "HeadLimiter": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "HotbarPets": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "IDreamOfEasy": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "InfernalExpansion": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "InfinityExpansion": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "Liquid": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "LiteXpansion": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "Magic8Ball": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling Magic8Ball vUNOFFICIAL (Is it up to date?)",
+    "java.lang.NoClassDefFoundError: com/github/drakescraft_labs/labupdate/DrakesLabsReleaseUpdate"
+   ]
+  },
+  "MagicXpansion": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "FoxyMachines"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "MiniBlocks": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "MobCapturer": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "MoreResearches": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Could not load plugin 'MoreResearches.jar' in folder 'plugins'",
+    "java.lang.NoClassDefFoundError: io/github/thebusybiscuit/slimefun4/api/SlimefunAddon"
+   ]
+  },
+  "MultiverseCreatures": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "MultiverseGambling": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "MultiverseNets": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "MultiverseProgramming": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "MultiverseTinker": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "Netheopoiesis": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "NetworksV6-Drake": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "NotEnoughAddons": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "Obsidian-Armor": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "ObsidianExpansion": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "PotionExpansion": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "PrivateStorage": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "Quaptics": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "RandomExpansion": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "RelicsOfCthonia": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "RykenSlimeCustomizer": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SaneCrafting": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SensibleToolbox": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SFCalc": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SfChunkInfo": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SFMobDrops": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SFPortalGunsExtension": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SimpleMaterialGenerators": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SimpleStorage": {
+   "ok": true,
+   "done": true,
+   "with": [
+    "InfinityExpansion"
+   ],
+   "loaded": 3,
+   "errors": []
+  },
+  "SimpleUtils": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SlimeChem": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SlimeFrame": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "Slimefun-Disc": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SlimefunAdvancements": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SlimefunOreChunks": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SlimefunTranslation": {
+   "ok": null,
+   "external": [
+    "PlaceholderAPI",
+    "ProtocolLib"
+   ]
+  },
+  "SlimefunWarfare": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SlimeHUD": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SlimeTinker": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SlimyBees": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SlimyRepair": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SlimyTreeTaps": {
+   "ok": false,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": [
+    "Error occurred while enabling SlimyTreeTaps v11.0-Universal-26.x-SNAPSHOT (Is it up to date?)",
+    "java.lang.NoClassDefFoundError: com/github/drakescraft_labs/labupdate/DrakesLabsReleaseUpdate"
+   ]
+  },
+  "SmallSpace": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SoulJars": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "SpiritsUnchained": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "Supreme": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "TranscEndence": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "VillagerTrade": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "VillagerUtil": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  },
+  "WorldEditSlimefun": {
+   "ok": true,
+   "done": true,
+   "with": [],
+   "loaded": 2,
+   "errors": []
+  }
+ }
+}
