@@ -119,7 +119,8 @@ TODAY = max(b["date"] for m in mirror.values() for b in m["builds"])
 nav = {"index": "Home", "guide": "Build a server", "addons": "Addons", "drakescraft": "DrakesCraft"}
 urls = []
 
-ORG = {"@type": "Organization", "@id": SITE + "#org", "name": "DrakesCraft Labs", "url": "https://web.drakescraft.cl/", "sameAs": ["https://github.com/SlimefunNewHorizons", "https://discord.gg/rv3vtXZTk7"]}
+JACK = {"@type": "Person", "@id": SITE + "#jackstar", "name": "JackStar6677-1", "url": "https://github.com/JackStar6677-1"}
+ORG = {"@type": "Organization", "@id": SITE + "#org", "name": "DrakesCraft Labs", "url": "https://web.drakescraft.cl/", "sameAs": ["https://github.com/SlimefunNewHorizons", "https://discord.gg/rv3vtXZTk7"], "founder": JACK, "sponsor": {"@id": JACK["@id"]}}
 
 def crumbs(*steps):
     return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": SITE + u} for i, (n, u) in enumerate((("Home", ""),) + steps, 1)]}
@@ -151,9 +152,12 @@ def write(path, title, desc, body, base="", active="", graph=(), changed=None):
 <link rel="stylesheet" href="{base}static/site.css"></head><body><canvas id="grid" aria-hidden="true"></canvas>
 <header><div class="wrap"><a class="brand" href="{base}index.html"><i></i>Slimefun 6</a><nav aria-label="Main">{menu}<a href="https://discord.gg/rv3vtXZTk7">Discord</a><button id="sound" type="button">Sound on</button></nav></div></header>
 <main class="wrap">{body}</main>
-<footer><div class="wrap"><p>Independent community project, not affiliated with Mojang or the original Slimefun team. Made by <a href="https://github.com/SlimefunNewHorizons">DrakesCraft Labs</a>.</p>
-<p class="links"><a href="https://web.drakescraft.cl/index-en.html">DrakesCraft website</a><a href="https://discord.gg/rv3vtXZTk7">Discord</a><a href="https://github.com/SlimefunNewHorizons">GitHub</a><a href="https://github.com/SlimefunNewHorizons/Slimefun6">Slimefun 6 source</a><a href="https://maven.drakescraft.cl">Maven for developers</a></p>
-<p>Wrong credit or license? <a href="https://github.com/SlimefunNewHorizons/addons/issues">Tell us</a> and we will fix it.</p></div></footer><script src="{base}static/site.js"></script>{scene}</body></html>
+<footer><div class="wrap"><div class="credits">
+<div class="who"><a href="https://github.com/JackStar6677-1"><img src="{base}static/jackstar.webp" alt="JackStar6677-1 on GitHub" width="56" height="56" loading="lazy"></a><p><b>Sponsored by <a href="https://github.com/JackStar6677-1">JackStar6677-1</a></b><br>Founder and maintainer</p></div>
+<div class="who"><a href="https://web.drakescraft.cl/"><img src="{base}static/drakescraft.webp" alt="DrakesCraft website" width="56" height="56" loading="lazy"></a><p><b>Built around <a href="https://web.drakescraft.cl/">DrakesCraft</a></b><br>The server that uses this set daily</p></div>
+<div class="who"><i class="star" aria-hidden="true"></i><p><b>Runs on Star</b><br>The server that builds and serves the plugin files</p></div></div>
+<p class="links"><a href="https://github.com/JackStar6677-1">JackStar6677-1 on GitHub</a><a href="https://github.com/SlimefunNewHorizons">SlimefunNewHorizons on GitHub</a><a href="https://discord.gg/rv3vtXZTk7">Discord</a><a href="https://web.drakescraft.cl/index-en.html">DrakesCraft website</a><a href="https://github.com/SlimefunNewHorizons/Slimefun6">Slimefun 6 source</a><a href="https://maven.drakescraft.cl">Maven for developers</a></p>
+<p>Independent community project by DrakesCraft Labs, not affiliated with Mojang or the original Slimefun team. Addons keep their original authors and licenses. Wrong credit? <a href="https://github.com/SlimefunNewHorizons/addons/issues">Tell us</a> and we will fix it.</p></div></footer><script src="{base}static/site.js"></script>{scene}</body></html>
 """
     (root / "docs" / path).write_text(out, encoding="utf-8", newline="\n")
 
@@ -188,6 +192,7 @@ put("llms.txt", f"""# Slimefun 6
 - Slimefun 6 is an independent continuation of Slimefun 4 by DrakesCraft Labs, under GPL-3.0. It is not affiliated with the original team.
 - Tested on {boot["date"]}: {ok} of {len(states)} addons start on a clean server, {outside} need a common plugin such as Vault or LuckPerms, {len(states) - ok - outside} fail. This checks startup only.
 - Each addon keeps its original author and license.
+- Sponsored and maintained by [JackStar6677-1](https://github.com/JackStar6677-1), built around the DrakesCraft server. Star, the project server, builds and serves the plugin files.
 
 ## Main pages
 
