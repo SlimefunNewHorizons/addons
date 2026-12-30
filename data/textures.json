@@ -29,14 +29,14 @@
  },
  "items": 12298,
  "all": 20458,
- "covered": 9274,
+ "covered": 11729,
  "by_pack": {
   "texture": 2179,
-  "server": 7095,
-  "stand_in": 3024
+  "server": 9550,
+  "stand_in": 569
  },
  "date": "2026-12-28",
- "sheets": 25,
+ "sheets": 23,
  "addons": [
   {
    "n": "Slimefun",
@@ -44,7 +44,7 @@
    "p": "slimefun6",
    "items": 677,
    "texture": 529,
-   "server": 53
+   "server": 113
   },
   {
    "n": "AdvancedTech",
@@ -52,7 +52,7 @@
    "p": "advancedtech",
    "items": 9,
    "texture": 0,
-   "server": 5
+   "server": 9
   },
   {
    "n": "AlchimiaVitae",
@@ -60,7 +60,7 @@
    "p": "alchimiavitae",
    "items": 33,
    "texture": 0,
-   "server": 32
+   "server": 33
   },
   {
    "n": "BetterChests",
@@ -76,7 +76,7 @@
    "p": "betterreactor",
    "items": 13,
    "texture": 0,
-   "server": 11
+   "server": 13
   },
   {
    "n": "Bump",
@@ -84,7 +84,7 @@
    "p": "bump",
    "items": 38,
    "texture": 32,
-   "server": 5
+   "server": 6
   },
   {
    "n": "ChestTerminal",
@@ -92,7 +92,7 @@
    "p": "chestterminal",
    "items": 9,
    "texture": 0,
-   "server": 5
+   "server": 9
   },
   {
    "n": "ColoredEnderChests",
@@ -116,7 +116,7 @@
    "p": "coronalis",
    "items": 9,
    "texture": 0,
-   "server": 2
+   "server": 9
   },
   {
    "n": "CrystamaeHistoria",
@@ -124,7 +124,7 @@
    "p": "crystamaehistoria",
    "items": 319,
    "texture": 0,
-   "server": 179
+   "server": 319
   },
   {
    "n": "Cultivation",
@@ -132,7 +132,7 @@
    "p": "cultivation",
    "items": 1401,
    "texture": 97,
-   "server": 1077
+   "server": 1304
   },
   {
    "n": "DankTech2",
@@ -140,7 +140,7 @@
    "p": "danktech2",
    "items": 29,
    "texture": 0,
-   "server": 2
+   "server": 29
   },
   {
    "n": "DemonicExpansion",
@@ -148,7 +148,7 @@
    "p": "demonicexpansion",
    "items": 9,
    "texture": 0,
-   "server": 8
+   "server": 9
   },
   {
    "n": "Drakes Nanotech",
@@ -156,7 +156,7 @@
    "p": "",
    "items": 158,
    "texture": 0,
-   "server": 143
+   "server": 158
   },
   {
    "n": "Drugfun",
@@ -188,7 +188,7 @@
    "p": "dynatech",
    "items": 122,
    "texture": 0,
-   "server": 103
+   "server": 122
   },
   {
    "n": "EcoPower",
@@ -196,7 +196,7 @@
    "p": "ecopower",
    "items": 12,
    "texture": 0,
-   "server": 1
+   "server": 12
   },
   {
    "n": "ElectricSpawners",
@@ -228,7 +228,7 @@
    "p": "equivalencytech",
    "items": 8,
    "texture": 0,
-   "server": 2
+   "server": 8
   },
   {
    "n": "ExoticGarden",
@@ -236,7 +236,7 @@
    "p": "exoticgarden",
    "items": 263,
    "texture": 260,
-   "server": 0
+   "server": 3
   },
   {
    "n": "ExtraGear",
@@ -252,7 +252,7 @@
    "p": "extraheads",
    "items": 56,
    "texture": 0,
-   "server": 0
+   "server": 56
   },
   {
    "n": "ExtraTools",
@@ -276,7 +276,7 @@
    "p": "flowerpower",
    "items": 22,
    "texture": 0,
-   "server": 21
+   "server": 22
   },
   {
    "n": "FluffyMachines",
@@ -284,7 +284,7 @@
    "p": "fluffymachines",
    "items": 49,
    "texture": 32,
-   "server": 16
+   "server": 17
   },
   {
    "n": "FNAmplifications",
@@ -292,7 +292,7 @@
    "p": "fnamplifications",
    "items": 186,
    "texture": 0,
-   "server": 130
+   "server": 186
   },
   {
    "n": "FoxyMachines",
@@ -300,7 +300,7 @@
    "p": "foxymachines",
    "items": 461,
    "texture": 2,
-   "server": 72
+   "server": 74
   },
   {
    "n": "Galaxyfun",
@@ -308,7 +308,7 @@
    "p": "galaxyfun",
    "items": 99,
    "texture": 0,
-   "server": 75
+   "server": 99
   },
   {
    "n": "Gastronomicon",
@@ -316,7 +316,7 @@
    "p": "gastronomicon",
    "items": 417,
    "texture": 143,
-   "server": 38
+   "server": 274
   },
   {
    "n": "GeneticChickengineering",
@@ -324,7 +324,7 @@
    "p": "geneticchickengineering",
    "items": 104,
    "texture": 0,
-   "server": 98
+   "server": 104
   },
   {
    "n": "GlobiaMachines",
@@ -340,7 +340,7 @@
    "p": "hotbarpets",
    "items": 31,
    "texture": 0,
-   "server": 4
+   "server": 31
   },
   {
    "n": "IDreamOfEasy",
@@ -348,7 +348,7 @@
    "p": "idreamofeasy",
    "items": 49,
    "texture": 0,
-   "server": 36
+   "server": 49
   },
   {
    "n": "InfernalExpansion",
@@ -364,7 +364,7 @@
    "p": "infinityexpansion",
    "items": 156,
    "texture": 98,
-   "server": 53
+   "server": 58
   },
   {
    "n": "Liquid",
@@ -380,7 +380,7 @@
    "p": "litexpansion",
    "items": 61,
    "texture": 0,
-   "server": 59
+   "server": 61
   },
   {
    "n": "Magic8Ball",
@@ -388,7 +388,7 @@
    "p": "magic8ball",
    "items": 2,
    "texture": 0,
-   "server": 1
+   "server": 2
   },
   {
    "n": "MagicXpansion",
@@ -396,7 +396,7 @@
    "p": "magicxpansion",
    "items": 29,
    "texture": 0,
-   "server": 19
+   "server": 29
   },
   {
    "n": "MiniBlocks",
@@ -404,7 +404,7 @@
    "p": "miniblocks",
    "items": 153,
    "texture": 0,
-   "server": 3
+   "server": 4
   },
   {
    "n": "MobCapturer",
@@ -412,7 +412,7 @@
    "p": "mobcapturer",
    "items": 78,
    "texture": 0,
-   "server": 1
+   "server": 78
   },
   {
    "n": "Netheopoiesis",
@@ -420,7 +420,7 @@
    "p": "netheopoiesis",
    "items": 268,
    "texture": 0,
-   "server": 195
+   "server": 268
   },
   {
    "n": "NetworksV6-Drake",
@@ -428,7 +428,7 @@
    "p": "networksv6-drake",
    "items": 76,
    "texture": 0,
-   "server": 75
+   "server": 76
   },
   {
    "n": "Nexcavate",
@@ -444,7 +444,7 @@
    "p": "notenoughaddons",
    "items": 12,
    "texture": 0,
-   "server": 11
+   "server": 12
   },
   {
    "n": "Obsidian-Armor",
@@ -476,7 +476,7 @@
    "p": "privatestorage",
    "items": 24,
    "texture": 0,
-   "server": 0
+   "server": 24
   },
   {
    "n": "Quaptics",
@@ -500,7 +500,7 @@
    "p": "relicsofcthonia",
    "items": 38,
    "texture": 0,
-   "server": 0
+   "server": 38
   },
   {
    "n": "SensibleToolbox",
@@ -532,7 +532,7 @@
    "p": "simplestorage",
    "items": 50,
    "texture": 0,
-   "server": 36
+   "server": 50
   },
   {
    "n": "SimpleUtils",
@@ -548,7 +548,7 @@
    "p": "slimechem",
    "items": 3131,
    "texture": 0,
-   "server": 3129
+   "server": 3131
   },
   {
    "n": "SlimeFrame",
@@ -556,7 +556,7 @@
    "p": "slimeframe",
    "items": 177,
    "texture": 0,
-   "server": 112
+   "server": 177
   },
   {
    "n": "Slimefun-Disc",
@@ -572,7 +572,7 @@
    "p": "",
    "items": 4,
    "texture": 0,
-   "server": 0
+   "server": 4
   },
   {
    "n": "SlimefunOreChunks",
@@ -580,7 +580,7 @@
    "p": "slimefunorechunks",
    "items": 11,
    "texture": 0,
-   "server": 0
+   "server": 11
   },
   {
    "n": "SlimefunWarfare",
@@ -588,7 +588,7 @@
    "p": "slimefunwarfare",
    "items": 97,
    "texture": 41,
-   "server": 34
+   "server": 56
   },
   {
    "n": "SlimeTinker",
@@ -596,7 +596,7 @@
    "p": "slimetinker",
    "items": 1361,
    "texture": 500,
-   "server": 99
+   "server": 861
   },
   {
    "n": "SlimyBees",
@@ -604,7 +604,7 @@
    "p": "slimybees",
    "items": 82,
    "texture": 0,
-   "server": 30
+   "server": 82
   },
   {
    "n": "SlimyRepair",
@@ -620,7 +620,7 @@
    "p": "slimytreetaps",
    "items": 14,
    "texture": 7,
-   "server": 6
+   "server": 7
   },
   {
    "n": "SmallSpace",
@@ -628,7 +628,7 @@
    "p": "smallspace",
    "items": 10,
    "texture": 0,
-   "server": 9
+   "server": 10
   },
   {
    "n": "SoulJars",
@@ -636,7 +636,7 @@
    "p": "souljars",
    "items": 130,
    "texture": 0,
-   "server": 43
+   "server": 130
   },
   {
    "n": "SpiritsUnchained",
@@ -652,7 +652,7 @@
    "p": "supreme",
    "items": 507,
    "texture": 210,
-   "server": 66
+   "server": 297
   },
   {
    "n": "TranscEndence",
@@ -660,7 +660,7 @@
    "p": "transcendence",
    "items": 33,
    "texture": 0,
-   "server": 14
+   "server": 33
   },
   {
    "n": "VillagerUtil",
@@ -668,7 +668,7 @@
    "p": "villagerutil",
    "items": 7,
    "texture": 0,
-   "server": 6
+   "server": 7
   },
   {
    "n": "WorldEditSlimefun",
