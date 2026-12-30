@@ -1,0 +1,14 @@
+<div class="top"><h1>What we are working on</h1>
+<p>The latest commits and branches of {{actrepos}} public projects, straight from GitHub. Commit messages are shown as their authors wrote them, in English or Spanish.</p>
+<p class="meta" id="live" role="status" data-checked="{{actiso}}">Checked on {{actchecked}}. This list updates every three hours.</p></div>
+<section style="margin-top:34px"><h2>Active projects</h2><div class="grid">{{actcards}}</div></section>
+<section><h2>Latest commits</h2>
+<div class="tools"><label class="grow">Search<input type="search" id="q" placeholder="Word, project or author"></label>
+<label>Project<select id="pr"><option value="">All projects</option>{{actoptions}}</select></label>
+<label>Author<select id="au"><option value="">Everyone</option>{{actauthors}}</select></label>
+<label class="check"><input type="checkbox" id="up"> Show upkeep</label></div>
+<p class="meta">Upkeep means builds, documentation, tests and automatic updates. <span id="n" role="status"></span></p>
+<div class="log" id="log">{{actlog}}</div><p id="none" hidden>No commits match. Try another word or turn on upkeep.</p></section>
+<section><h2>Every branch</h2><p>Branches with changes in the last 60 days. Players and servers should use the files on the <a href="addons.html">addons page</a>, because a branch can be unfinished.</p>
+<details class="panel"><summary>Show {{actbranches}} branches</summary><div class="scroll"><table><thead><tr><th>Project</th><th>Branches, newest first</th><th>Latest release</th></tr></thead><tbody>{{acttable}}</tbody></table></div></details></section>
+<script src="static/updates.js"></script>

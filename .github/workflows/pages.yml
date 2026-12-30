@@ -5,7 +5,7 @@ on:
     paths: [addons.json, data/**, site/**, docs/static/**, docs/wiki/**, scripts/**, .github/workflows/pages.yml]
   workflow_dispatch:
   schedule:
-    - cron: '40 6 * * *'
+    - cron: '40 */3 * * *'
 permissions:
   contents: read
   actions: read
@@ -20,7 +20,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Refresh versions and licenses, or keep the committed copy
-        run: python3 scripts/refresh_data.py || git checkout -- data
+        run: python3 scripts/refresh_data.py || git checkout -- data/mirror.json data/licenses.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Refresh commits and branches, or keep the committed copy
+        run: python3 scripts/refresh_activity.py || git checkout -- data/activity.json
         env:
           GH_TOKEN: ${{ github.token }}
       - run: python3 scripts/build_page.py

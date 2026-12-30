@@ -92,7 +92,7 @@ def detail(a):
     return (f'<div class="top"><p><a href="../addons.html">All addons</a></p><div class="title">{cube(a["category"])}<h1>{esc(a["name"])}</h1></div><p style="font-size:1.15rem;margin-top:16px">{esc(a["text"])}</p>'
             f'<div class="btns"><a class="btn" href="{file_url(b)}">Download {b["size"] / 1048576:.1f} MB</a></div>{warning}<div class="split"><div><h2>Versions</h2><div class="scroll"><table><thead><tr><th>Version</th><th>What changed</th><th>File</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p class="meta" style="margin-top:14px">SHA-256 of the newest file: <code>{b["sha256"]}</code></p></div>'
-            f'<aside class="panel"><dl>{"".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts)}</dl><div class="links" style="margin-top:14px">{links}</div></aside></div>{in_addon(a)}</div>')
+            f'<aside class="panel"><dl>{"".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts)}</dl><div class="links" style="margin-top:14px">{links}</div></aside></div>{in_addon(a)}{latest(a)}</div>')
 
 # ---- item list, how to play and textures (docs/wiki comes from build_items.py) ----
 wiki, tex, blocks = load("docs/wiki/index.json"), load("data/textures.json"), load("data/multiblocks.json")
@@ -141,6 +141,49 @@ def wall():
 link = lambda n, u: f'<a href="{esc(u.strip())}">{esc(n)}</a>' if u.strip().startswith("https://") else f"<span>{esc(n)}</span>"
 pct = lambda n: f'{n / tex["items"] * 100:.0f}'
 
+# ---- commits and branches (data/activity.json comes from refresh_activity.py) ----
+act = load("data/activity.json")
+GH = "https://github.com/SlimefunNewHorizons/"
+KINDS = {"feat": ("New", "new"), "fix": ("Fix", "fix"), "perf": ("Faster", "new")}
+by_repo = {}
+for a in items: by_repo.setdefault(a["repo"].lower(), a)
+def date(t, year=False):
+    d = datetime.date.fromisoformat(t[:10])
+    return f"{d.day} {d:%B}" + (f" {d.year}" if year else "")
+def commit_row(c, repo="", base=""):
+    head = re.sub(r"\s*\[skip ci\]", "", c["msg"], flags=re.I)
+    m = re.match(r"([a-zA-Z]+)(?:\([^)]*\))?!?:\s*(.+)$", head)
+    kind = KINDS.get(m[1].lower()) if m else ("Change", "")
+    upkeep = not kind or c["by"].endswith("[bot]") or head.lower().startswith("merge ")
+    text = m[2][0].upper() + m[2][1:] if m else head
+    where = f'<a href="?project={esc(repo)}">{esc(repo)}</a>, ' if repo and not base else ""
+    return upkeep, (f'<article class="commit" data-id="{c["id"]}" data-up="{int(upkeep)}" data-p="{esc(repo)}" data-a="{esc(c["by"])}"><b class="kind {"" if upkeep else kind[1]}">{"Upkeep" if upkeep else kind[0]}</b><div><a class="msg" href="{GH}{esc(repo)}/commit/{c["id"]}">{esc(text)}</a>'
+                    f'<span class="meta">{where}{esc(c["in"])}, by {esc(c["by"])}</span></div><time class="meta" datetime="{c["at"]}">{date(c["at"]) if base else c["at"][11:16] + " UTC"}</time></article>')
+def branches(r, some=8):
+    return '<div class="tags">' + "".join(f'<a class="tag{" main" if b["n"] == r["main"] else ""}" href="{GH}{esc(r["name"])}/tree/{esc(b["n"])}">{esc(b["n"])}</a>' for b in r["branches"][:some]) + (f'<a class="tag" href="{GH}{esc(r["name"])}/branches">{r["total"] - min(some, len(r["branches"]))} more</a>' if r["total"] > min(some, len(r["branches"])) else "") + "</div>"
+tracked = [r for r in act["repos"] if r["name"] != ".github"]
+def real(r):
+    return next((c for c in r["commits"] if not commit_row(c)[0]), None)
+hot = sorted((r for r in tracked if real(r)), key=lambda r: real(r)["at"], reverse=True)[:12]
+def act_card(r):
+    a, c = by_repo.get(r["name"].lower()), real(r)
+    title = f'<a href="addon/{slug(a)}.html">{esc(a["name"])}</a>' if a else f'<a href="{GH}{esc(r["name"])}">{esc(r["name"])}</a>'
+    text = re.sub(r"^[a-zA-Z]+(\([^)]*\))?!?:\s*|\s*\[skip ci\]", "", c["msg"], flags=re.I)
+    rel = f'<br>Latest release: {esc(r["release"]["tag"])}, {date(r["release"]["at"], True)}' if r["release"] else ""
+    return (f'<article class="card panel"><div class="name">{cube(a["category"]) if a else cube(None, "#5f9b3d")}<h3>{title}</h3></div><p>{esc(text[0].upper() + text[1:])}</p><div class="meta">{date(c["at"])}, by {esc(c["by"])}{rel}</div>{branches(r, 3)}'
+            f'<div class="links"><a href="?project={esc(r["name"])}">All commits</a><a href="{GH}{esc(r["name"])}">GitHub</a></div></article>')
+def act_log():
+    days = {}
+    for r in tracked:
+        for c in r["commits"]: days.setdefault(c["at"][:10], []).append((c["at"], commit_row(c, r["name"])[1]))
+    return "".join(f'<div><h3>{date(d, True)}</h3>{"".join(x for _, x in sorted(l, key=lambda t: t[0], reverse=True))}</div>' for d, l in sorted(days.items(), reverse=True))
+def latest(a):
+    r = next((r for r in tracked if r["name"].lower() == a["repo"].lower()), None)
+    if not r or not r["commits"]:
+        return ""
+    rows = "".join(commit_row(c, r["name"], "../")[1] for c in r["commits"][:5])
+    return f'<section><h2>Latest commits</h2><p>Work on the source code. It may not be in a download yet.</p>{rows}<div style="margin-top:14px">{branches(r)}</div><p style="margin-top:14px"><a href="../updates.html?project={esc(r["name"])}">Follow this project</a></p></section>'
+
 starter = load("data/starter.json")
 bad = [n for n in starter if n != "Slimefun6" and not results.get(n.lower(), {}).get("ok")]
 assert not bad, f"starter addons must pass the clean start test: {bad}"
@@ -160,6 +203,9 @@ values = {
     "builds": str(sum(len(mirror[a["key"]]["builds"]) for a in items)), "testdate": boot["date"], "bench": bench,
     "starter": "".join(f'<tr><td><b>{n.replace("Slimefun6", "Slimefun 6")}</b></td><td>{esc(t[1])}</td><td><a href="{file_url(mirror[by_name[n.lower()]]["builds"][0])}">Download</a></td></tr>' for n, t in starter.items()),
     "options": "".join(f"<option>{esc(c)}</option>" for c in sorted({a["category"] for a in items})), "cards": "".join(map(card, items)),
+    "actrepos": str(len(tracked)), "actiso": act["checked"], "actchecked": date(act["checked"], True) + " at " + act["checked"][11:16] + " UTC", "actcards": "".join(map(act_card, hot)), "actlog": act_log(),
+    "actoptions": "".join(f"<option>{esc(r['name'])}</option>" for r in sorted(tracked, key=lambda r: r["name"].lower()) if r["commits"]), "actauthors": "".join(f"<option>{esc(n)}</option>" for n in sorted({c["by"] for r in tracked for c in r["commits"]}, key=str.lower)),
+    "actbranches": str(sum(len(r["branches"]) for r in tracked)), "acttable": "".join(f'<tr><td><a href="{GH}{esc(r["name"])}">{esc(r["name"])}</a></td><td>{branches(r)}</td><td>{esc(r["release"]["tag"]) + "<br><span class=meta>" + date(r["release"]["at"], True) + "</span>" if r["release"] else "None"}</td></tr>' for r in sorted(tracked, key=lambda r: r["name"].lower())),
     "itemcount": f'{tex["items"]:,}', "itemaddons": str(sum(a["n"] != "Slimefun" for a in wiki["A"])), "itemdate": wiki["gen"], "chests": f'{tex["all"] - tex["items"] + 32:,}', "builds": "".join(map(build, blocks)),
     "dustpicks": "".join(map(pick, ("IRON_DUST", "GOLD_DUST", "COPPER_DUST", "TIN_DUST", "ZINC_DUST", "ALUMINUM_DUST", "MAGNESIUM_DUST", "LEAD_DUST", "SILVER_DUST", "SIFTED_ORE", "GOLD_PAN"))),
     "path": "".join(f'<a href="items.html#{i}">{pic(wiki["t"][item_at[i]])}<div><b>{esc(n)}</b><span>{esc(x)}</span></div></a>' for n, x, i in PATH), "wall": wall(), "door1": "".join(pic(wiki["t"][item_at[i]]) for i in ("ELECTRIC_MOTOR", "GILDED_IRON", "POWER_CRYSTAL", "HEATING_COIL")), "door3": "".join(pic(wiki["t"][item_at[i]]) for i in ("STAFF_WIND", "ANCIENT_RUNE_FIRE", "EXPLOSIVE_PICKAXE", "REINFORCED_ALLOY_INGOT")),
@@ -169,7 +215,7 @@ values = {
 }
 fill = lambda p: re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], (root / f"site/{p}.html").read_text(encoding="utf-8"))
 TODAY = max(b["date"] for m in mirror.values() for b in m["builds"])
-nav = {"index": "Home", "guide": "Build a server", "addons": "Addons", "items": "Items", "learn": "How to play", "textures": "Textures", "drakescraft": "DrakesCraft"}
+nav = {"index": "Home", "guide": "Build a server", "addons": "Addons", "items": "Items", "learn": "How to play", "textures": "Textures", "updates": "Updates", "drakescraft": "DrakesCraft"}
 urls = []
 
 JACK = {"@type": "Person", "@id": SITE + "#jackstar", "name": "JackStar6677-1", "url": "https://github.com/JackStar6677-1"}
@@ -225,6 +271,7 @@ write("drakescraft.html", "DrakesCraft, a Slimefun server for Java and Bedrock",
       graph=[crumbs(("DrakesCraft", "drakescraft.html")), {"@type": "GameServer", "name": "DrakesCraft", "url": "https://web.drakescraft.cl/", "game": {"@type": "VideoGame", "name": "Minecraft"}, "description": "Minecraft survival server for Java and Bedrock with Slimefun and six game modes. Address: mc.drakescraft.cl"}])
 write("items.html", "Slimefun items and recipes", f'Search {tex["items"]:,} Slimefun items from {len(wiki["A"]) - 1} addons: recipe, machine, research cost and what each item is used for.', fill("items"), active="items", graph=[crumbs(("Items", "items.html"))], changed=wiki["gen"])
 write("learn.html", "How to play Slimefun: first machines, dust and power", "Slimefun for beginners: how to build each multiblock machine, get your first metal dust, use the Output Chest and fix a machine that stops.", fill("learn"), active="learn", graph=[crumbs(("How to play", "learn.html"))])
+write("updates.html", "Slimefun 6 and addons: latest commits and branches", f"Follow the development of Slimefun 6, Networks V6, MultiverseNets and {len(tracked)} projects: recent commits, active branches and releases.", fill("updates"), active="updates", graph=[crumbs(("Updates", "updates.html"))], changed=act["checked"][:10])
 write("textures.html", "Slimefun texture pack for Minecraft 1.21.5 to " + MC, f'Free Slimefun resource pack with {tex["pack"]["ids"]:,} items and addons covered. Download, install on your server, coverage by addon and artist credits.', fill("textures"), active="textures",
       graph=[crumbs(("Textures", "textures.html")), {"@type": "SoftwareApplication", "name": "Slimefun Texture, Drake edition", "applicationCategory": "GameApplication", "operatingSystem": f"Minecraft Java 1.21.5 to {MC}", "softwareVersion": tex["pack"]["version"], "downloadUrl": tex["pack"]["url"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}])
 write("404.html", "Page not found", "This page does not exist.", f'<div class="top"><h1>Nothing here</h1><p>That page does not exist or has moved.</p><div class="btns"><a class="btn" href="{SITE}addons.html">Browse addons</a><a class="btn alt" href="{SITE}">Go home</a></div></div>', SITE)
@@ -258,6 +305,7 @@ put("llms.txt", f"""# Slimefun 6
 - [Items and recipes]({SITE}items.html): {tex["items"]:,} items with recipe, machine, research and uses. Data: {SITE}wiki/index.json (names and icons) and {SITE}wiki/d/<addon>.json (recipes). Link to one item with items.html#ITEM_ID.
 - [How to play]({SITE}learn.html): first machines, metal dust, Output Chest, power problems.
 - [Textures]({SITE}textures.html): the resource pack, how to install it and who made the art.
+- [Updates]({SITE}updates.html): recent commits, active branches and releases of every public project.
 - [Catalog as JSON]({SITE}catalog.json): every addon with its latest file, SHA-256, dependencies and test result.
 - [DrakesCraft]({SITE}drakescraft.html): the Java and Bedrock server that runs this set, at mc.drakescraft.cl.
 - [Slimefun 6 source](https://github.com/SlimefunNewHorizons/Slimefun6)

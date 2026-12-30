@@ -22,6 +22,7 @@ channel `Release`, Minecraft 26.2.
 `scripts/build_page.py` writes the pages in `docs/` from `site/*.html`, `addons.json` and the files in `data/`:
 
 - `mirror.json` and `licenses.json`: run `scripts/refresh_data.py` to update them.
+- `activity.json`: commits and branches for the Updates page. Run `scripts/refresh_activity.py` to update it.
 - `extra.json`: the core and server plugins listed besides the addons.
 - `drakescraft.json`: game modes, pages and repositories on the DrakesCraft page.
 - `site.json`: the public address, used by canonical links, `sitemap.xml`, `robots.txt`, `llms.txt`, `catalog.json` and the structured data. Change it when the site moves.
@@ -29,7 +30,7 @@ channel `Release`, Minecraft 26.2.
 - `clean-boot.json`: result of starting each addon alone on a clean Purpur server with Slimefun 6 and its declared dependencies.
 
 The home page island (`docs/static/scene.js`) uses a vendored copy of three.js r170 (MIT). Sounds are generated in the browser.
-The pages themselves are generated and not committed. The workflow refreshes the data and rebuilds the site every day.
+The pages themselves are generated and not committed. The workflow refreshes the data and rebuilds the site every three hours.
 
 Preview with `python3 -m http.server -d docs`.
 

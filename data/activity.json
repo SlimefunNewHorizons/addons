@@ -1,0 +1,7043 @@
+{
+ "checked": "2026-12-30T16:43Z",
+ "days": 30,
+ "repos": [
+  {
+   "name": "addons",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-30T16:36:37Z"
+    },
+    {
+     "n": "dev",
+     "at": "2026-12-30T16:36:37Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "d6be60e41c",
+     "at": "2026-12-30T16:36:37Z",
+     "msg": "feat(site): add the item and recipe list, a how to play page and the textures page",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "53e4ff7ab5",
+     "at": "2026-12-30T15:57:02Z",
+     "msg": "feat(site): link both Discord communities and say what each one is for",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "3dd5748abb",
+     "at": "2026-12-30T15:49:26Z",
+     "msg": "feat(site): credit the sponsor, DrakesCraft and Star in the footer and home page",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "623099de10",
+     "at": "2026-12-30T15:37:33Z",
+     "msg": "feat(site): search and AI discovery files, structured data and share image",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "1e2b816528",
+     "at": "2026-12-30T15:28:44Z",
+     "msg": "feat(site): guide, 3D home page, addon pages with version history and clean server results",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "MultiverseNets",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-30T16:33:40Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v6.3",
+    "at": "2026-11-29T16:57:36Z"
+   },
+   "commits": [
+    {
+     "id": "9e9c23ac78",
+     "at": "2026-12-30T16:33:40Z",
+     "msg": "ci(curseforge): permitir subir el jar ya publicado en Modrinth",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "c9ba5fa284",
+     "at": "2026-12-30T16:33:39Z",
+     "msg": "ci(modrinth): medir todos los commits del push, no solo el último",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "23b9e4d3ce",
+     "at": "2026-12-30T16:23:02Z",
+     "msg": "chore(release): versión 6.4",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "b93c9c0764",
+     "at": "2026-12-30T16:23:02Z",
+     "msg": "test(grabber): una celda suelta se junta con la celda conectada del mismo ítem",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "a9fb33e7ca",
+     "at": "2026-12-30T16:23:01Z",
+     "msg": "fix(crafter): aceptar planos vanilla que comparten ingredientes con Slimefun",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "157ff27ce7",
+     "at": "2026-12-30T16:22:59Z",
+     "msg": "fix(craft): usar los fluidos de la red y devolver los envases vacíos",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "4a213c50ce",
+     "at": "2026-12-30T16:22:57Z",
+     "msg": "feat(cell): botón Keep item when empty en la Quantum Cell",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "dbd8f63821",
+     "at": "2026-12-25T23:15:45Z",
+     "msg": "docs: license the project under GPL-3.0 and link Ko-fi [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "06aa9ade1f",
+     "at": "2026-12-25T20:37:38Z",
+     "msg": "ci: upload new releases to CurseForge [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "656dfc909c",
+     "at": "2026-12-24T17:36:04Z",
+     "msg": "Merge pull request #5 from SlimefunNewHorizons/fix/modrinth-dedup-20261224",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "b3ca4f97b4",
+     "at": "2026-12-24T17:34:38Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "a44989308d",
+     "at": "2026-12-02T13:33:43Z",
+     "msg": "fix(cell): keep registered item on quantum cells when emptied",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "DrakesVotes",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-30T13:38:13Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "95a0160232",
+     "at": "2026-12-30T13:38:13Z",
+     "msg": "fix(config): leave margin in the daily vote cooldown",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "296b559905",
+     "at": "2026-12-29T19:10:08Z",
+     "msg": "ci: build against the sBank dev branch",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "8bc04e3fd1",
+     "at": "2026-12-29T19:07:49Z",
+     "msg": "docs: add README, banner and license; build: add CI and release workflows",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "a8334b88a6",
+     "at": "2026-12-29T19:02:39Z",
+     "msg": "fix(votes): defer item/key vote commands to pending outside Slimefun modalities",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "87d85d4338",
+     "at": "2026-12-29T18:56:29Z",
+     "msg": "feat: DrakesVotes 1.0.0",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "DrakesCrates",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-30T13:37:40Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-12-01T01:35:41Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v2.0",
+    "at": "2026-11-21T17:07:05Z"
+   },
+   "commits": [
+    {
+     "id": "25e0ad16ce",
+     "at": "2026-12-30T13:37:40Z",
+     "msg": "fix(crates): keep the Oracle preview read-only and charge keys before opening",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "70b477665c",
+     "at": "2026-12-29T19:02:39Z",
+     "msg": "feat(oracle): verify plugin boss markers, block outside Slimefun, and add atomic key exchange",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "2cf5300ae4",
+     "at": "2026-12-24T19:10:05Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "cabf0be092",
+     "at": "2026-12-02T21:29:58Z",
+     "msg": "docs: sync credits block and upstream attribution from main",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "062701ab90",
+     "at": "2026-12-01T01:35:41Z",
+     "msg": "chore: bump org.xerial:sqlite-jdbc from 3.53.4.0 to 3.54.1.0 in the maven-prod group (#12)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Odysseia",
+   "main": "main",
+   "branches": [
+    {
+     "n": "feat/discord-via-discordsrv",
+     "at": "2026-12-30T12:03:57Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-12-29T19:48:31Z"
+    },
+    {
+     "n": "dev",
+     "at": "2026-12-17T04:25:33Z"
+    }
+   ],
+   "total": 3,
+   "release": {
+    "tag": "v1.1.3",
+    "at": "2026-10-13T23:34:41Z"
+   },
+   "commits": [
+    {
+     "id": "73346a337f",
+     "at": "2026-12-30T12:03:57Z",
+     "msg": "feat(discord): route Odysseia Discord notices through DiscordSRV bot channels",
+     "by": "JackStar6677-1",
+     "in": "feat/discord-via-discordsrv"
+    },
+    {
+     "id": "ec616fb8a0",
+     "at": "2026-12-29T19:48:31Z",
+     "msg": "docs: main is the production branch (#16)",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "8bef75f3ef",
+     "at": "2026-12-29T19:23:53Z",
+     "msg": "fix(clasico): allow legacy Papa de mar items too",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "997cce345d",
+     "at": "2026-12-29T19:02:39Z",
+     "msg": "fix(clasico): allow eating Papa de mar without custom effects in Clasico",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "4fffcb4c03",
+     "at": "2026-12-29T15:10:59Z",
+     "msg": "feat(kits): scale kits to Classic and Towny [skip ci]",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "8f7597d52d",
+     "at": "2026-12-29T14:51:59Z",
+     "msg": "fix(modes): keep tournament prizes and sale quotas inside each mode [skip ci]",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "62d67007fc",
+     "at": "2026-12-28T00:24:52Z",
+     "msg": "Merge pull request #15 from SlimefunNewHorizons/feat/weekly-events-sell-cap",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "f2f66dc039",
+     "at": "2026-12-27T19:56:36Z",
+     "msg": "fix(rewards): pay the 30-day streak prize once every 30 days",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "cb6071a564",
+     "at": "2026-12-27T19:35:21Z",
+     "msg": "feat(store): lower the cash of the top VIP packages",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "b474fdd567",
+     "at": "2026-12-27T19:32:09Z",
+     "msg": "feat(events): add weekly tournaments and an hourly sale cap",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "d0d99df212",
+     "at": "2026-12-24T19:04:40Z",
+     "msg": "Merge pull request #14 from SlimefunNewHorizons/fix/vector-icon-png-20261224",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "dbac5f8f3a",
+     "at": "2026-12-24T18:46:14Z",
+     "msg": "fix(assets): regenerate docs/icon.png from pure vector docs/icon.svg",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "cb6d96c7a8",
+     "at": "2026-12-24T18:36:41Z",
+     "msg": "Merge pull request #13 from SlimefunNewHorizons/fix/modrinth-dedup-20261224",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "47b6d98d59",
+     "at": "2026-12-24T18:32:43Z",
+     "msg": "docs(readme): convert long subheader to bold text for Modrinth accessibility",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "4bc08aa51f",
+     "at": "2026-12-24T18:31:43Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "2508ef780d",
+     "at": "2026-12-23T13:06:12Z",
+     "msg": "Merge pull request #12 from SlimefunNewHorizons/ci/smoke-vault",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "fa8470305b",
+     "at": "2026-12-23T13:01:44Z",
+     "msg": "ci: load Vault in the server compatibility test",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "df074617a6",
+     "at": "2026-12-23T12:52:35Z",
+     "msg": "ci: load the runtime dependency in the server compatibility test",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "a201ef69dc",
+     "at": "2026-12-22T15:21:23Z",
+     "msg": "Merge pull request #11 from SlimefunNewHorizons/feat/modality-id-placeholder",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "908f26e957",
+     "at": "2026-12-22T14:57:54Z",
+     "msg": "feat(placeholders): expose the modality id",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "7878262891",
+     "at": "2026-12-22T11:19:06Z",
+     "msg": "Merge pull request #10 from SlimefunNewHorizons/feat/discord-modality-channels-20261221",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "fb3b0040b7",
+     "at": "2026-12-21T20:22:21Z",
+     "msg": "feat(modalities): route each modality to its own Discord channel",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "57f19c0e86",
+     "at": "2026-12-21T12:20:07Z",
+     "msg": "Merge pull request #9 from SlimefunNewHorizons/feat/lobby-global-chat-tags-20261221",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "75d20ae621",
+     "at": "2026-12-21T12:13:36Z",
+     "msg": "feat(modalities): tag Lobby/spy chat relays with modality and prefix !global with [Global] [MOD]",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "bf23538a3d",
+     "at": "2026-12-21T11:50:47Z",
+     "msg": "Merge pull request #8 from SlimefunNewHorizons/feat/bloodmoon-newbie-grace-20261221",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "b14b3b5c7b",
+     "at": "2026-12-21T11:44:38Z",
+     "msg": "feat(modalities): allow Lobby players to see all modality chats (lobby-ve-todo)",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "55912c95ad",
+     "at": "2026-12-17T04:25:33Z",
+     "msg": "feat(modalidades): replace heads with items and swap laboratorio for towny",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "b9a04cfdef",
+     "at": "2026-12-16T12:10:59Z",
+     "msg": "Merge pull request #5 from SlimefunNewHorizons/fix/pureza-never-remove-items-20261214",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "94de51aff7",
+     "at": "2026-12-14T06:25:14Z",
+     "msg": "fix(clasico-pureza): never remove dropped Item entities; log each removal",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "a14ce8f399",
+     "at": "2026-12-02T11:42:46Z",
+     "msg": "Merge pull request #4 from SlimefunNewHorizons/test/tiendas-modalidades-20261112",
+     "by": "saorisre[bot]",
+     "in": "dev"
+    }
+   ]
+  },
+  {
+   "name": "InteractiveChat-DiscordSRV-Addon",
+   "main": "master",
+   "branches": [
+    {
+     "n": "dev",
+     "at": "2026-12-24T19:04:32Z"
+    },
+    {
+     "n": "fix/vector-icon-png-20261224",
+     "at": "2026-12-24T18:46:06Z"
+    },
+    {
+     "n": "26.x",
+     "at": "2026-12-04T19:42:54Z"
+    },
+    {
+     "n": "master",
+     "at": "2026-11-24T20:38:24Z"
+    }
+   ],
+   "total": 4,
+   "release": null,
+   "commits": [
+    {
+     "id": "786882df20",
+     "at": "2026-12-24T19:04:32Z",
+     "msg": "Merge pull request #2 from SlimefunNewHorizons/fix/vector-icon-png-20261224",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "bb328eeeb7",
+     "at": "2026-12-24T18:46:06Z",
+     "msg": "fix(assets): regenerate docs/icon.png from pure vector docs/icon.svg",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "6b46dc9ef7",
+     "at": "2026-12-22T14:57:51Z",
+     "msg": "feat(discord): list only the players of the channel's game mode",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "792e738683",
+     "at": "2026-12-04T19:42:54Z",
+     "msg": "build(maven): declare shared repositories in parent pom",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    }
+   ]
+  },
+  {
+   "name": "DrakesRankup",
+   "main": "main",
+   "branches": [
+    {
+     "n": "dev",
+     "at": "2026-12-29T14:52:01Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-30T16:16:49Z"
+    },
+    {
+     "n": "fix/herobrine-botin-reservado-20261112",
+     "at": "2026-11-29T21:07:51Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T13:13:36Z"
+    },
+    {
+     "n": "fix/clasico-command-gate-20261113",
+     "at": "2026-11-14T02:42:54Z"
+    }
+   ],
+   "total": 6,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-10-13T19:35:33Z"
+   },
+   "commits": [
+    {
+     "id": "c1c43d1d92",
+     "at": "2026-12-29T14:52:01Z",
+     "msg": "fix(modes): apply rank bonuses only where ranks work",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "7b0bc97240",
+     "at": "2026-12-27T22:32:05Z",
+     "msg": "feat(i18n): translate every player message to English",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "de43db67ca",
+     "at": "2026-12-27T18:52:48Z",
+     "msg": "feat!: rebalance the ladder to 30 ranks below the first VIP",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "53b0f392d8",
+     "at": "2026-12-27T16:25:41Z",
+     "msg": "fix(transform): only charge equipped techniques on sneak",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "56b2652d6b",
+     "at": "2026-12-24T19:10:00Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "e9572e0eb1",
+     "at": "2026-12-16T17:48:17Z",
+     "msg": "Add per-mode ModeScope fail-closed gate and chained rankup inheritance",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    }
+   ]
+  },
+  {
+   "name": "DrakesPurpur",
+   "main": "feat/slimefun-native-engine",
+   "branches": [
+    {
+     "n": "docs/production-state-20261218",
+     "at": "2026-12-29T19:42:52Z"
+    },
+    {
+     "n": "feat/async-structure-locator",
+     "at": "2026-12-29T19:42:52Z"
+    },
+    {
+     "n": "drakes-rust-mods",
+     "at": "2026-12-17T23:47:25Z"
+    },
+    {
+     "n": "experimental/horizon-rust-hybrid-engine",
+     "at": "2026-12-01T18:46:14Z"
+    },
+    {
+     "n": "ver/26.2",
+     "at": "2026-12-01T01:48:54Z"
+    },
+    {
+     "n": "feat/slimefun-native-engine",
+     "at": "2026-12-01T01:48:49Z"
+    }
+   ],
+   "total": 6,
+   "release": {
+    "tag": "26.2-drakes.141",
+    "at": "2026-11-24T04:07:09Z"
+   },
+   "commits": [
+    {
+     "id": "041ca6cef7",
+     "at": "2026-12-29T19:42:52Z",
+     "msg": "docs: add production section and live metrics snapshot (2026-12-19)",
+     "by": "JackStar6677-1",
+     "in": "docs/production-state-20261218"
+    },
+    {
+     "id": "b8afc74691",
+     "at": "2026-12-29T19:42:52Z",
+     "msg": "fix(build): emit numeric 26.2.0 version string instead of 26.2.local-SNAPSHOT",
+     "by": "JackStar6677-1",
+     "in": "feat/async-structure-locator"
+    },
+    {
+     "id": "3000755713",
+     "at": "2026-12-29T19:42:52Z",
+     "msg": "perf: offload ExplorationMapFunction and /locate structure lookups to async pool",
+     "by": "JackStar6677-1",
+     "in": "feat/async-structure-locator"
+    },
+    {
+     "id": "a0e560bd15",
+     "at": "2026-12-18T11:52:13Z",
+     "msg": "docs: record which commit and jar run in production",
+     "by": "JackStar6677-1",
+     "in": "docs/production-state-20261218"
+    },
+    {
+     "id": "d1df6c0441",
+     "at": "2026-12-17T23:47:25Z",
+     "msg": "feat: add Rust off-heap chunk cache, resource optimizations, and multi-engine launcher",
+     "by": "Chagui68",
+     "in": "drakes-rust-mods"
+    },
+    {
+     "id": "63a9dbe21d",
+     "at": "2026-12-01T18:46:14Z",
+     "msg": "Merge pull request #4 from SlimefunNewHorizons/drakes-rust-mods",
+     "by": "JackStar6677-1",
+     "in": "experimental/horizon-rust-hybrid-engine"
+    },
+    {
+     "id": "dbc09e6f1f",
+     "at": "2026-12-01T01:48:54Z",
+     "msg": "Merge pull request #3 from SlimefunNewHorizons/fix/datapack-tps-26.2",
+     "by": "JackStar6677-1",
+     "in": "ver/26.2"
+    },
+    {
+     "id": "7f4069e121",
+     "at": "2026-12-01T01:48:49Z",
+     "msg": "Merge pull request #2 from SlimefunNewHorizons/fix/datapack-tps-monolith",
+     "by": "JackStar6677-1",
+     "in": "feat/slimefun-native-engine"
+    },
+    {
+     "id": "400a4087db",
+     "at": "2026-11-30T23:53:46Z",
+     "msg": "feat(mods): contrapciones del hito 7 (rodamiento, molino de viento, pistón y chasis), host compartido con create-rs (recorrido, levantar y soltar, sonda de tiempos) y explosiones que ya no fallan con ",
+     "by": "Chagui68",
+     "in": "drakes-rust-mods"
+    },
+    {
+     "id": "ce24d8bb63",
+     "at": "2026-11-30T21:26:21Z",
+     "msg": "perf: index entity selectors and pace datapack functions under load",
+     "by": "JackStar6677-1",
+     "in": "ver/26.2"
+    },
+    {
+     "id": "49ecf67bfb",
+     "at": "2026-11-30T20:48:43Z",
+     "msg": "perf: index entity selectors and pace datapack functions under load",
+     "by": "JackStar6677-1",
+     "in": "feat/slimefun-native-engine"
+    }
+   ]
+  },
+  {
+   "name": ".github",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-29T19:13:48Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "e6dce57288",
+     "at": "2026-12-29T19:13:48Z",
+     "msg": "docs(profile): refresh launcher version, private repos, game modes and upstream status",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "bad736e09a",
+     "at": "2026-12-23T13:05:52Z",
+     "msg": "Merge pull request #11 from SlimefunNewHorizons/dev",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "ea4eea8626",
+     "at": "2026-12-23T12:59:04Z",
+     "msg": "ci: retry refused dependency downloads and compile Kotlin in one process for CodeQL",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "069b28aedb",
+     "at": "2026-12-23T12:52:20Z",
+     "msg": "fix(security): skip CodeQL on private repos and give Kotlin extraction enough heap",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "e96cfbc728",
+     "at": "2026-12-02T11:49:07Z",
+     "msg": "ci(security): skip CodeQL autobuild when .github/ci-skip is present",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "eb28fc657b",
+     "at": "2026-12-01T12:02:50Z",
+     "msg": "fix(verificar): leave Paper API copies out of the plugin jar artifact (#10)",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "EliteMobs",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-29T14:52:06Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "d41136b453",
+     "at": "2026-12-29T14:52:06Z",
+     "msg": "build: bump to 10.9.30-drake.4 [skip ci]",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "5d0014c481",
+     "at": "2026-12-29T12:52:30Z",
+     "msg": "Merge pull request #1 from SlimefunNewHorizons/feat/sync-10.9-drakes-26x",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "af03e3ac4d",
+     "at": "2026-12-29T12:47:09Z",
+     "msg": "Merge pull request #2 from SlimefunNewHorizons/fix/christmas-arena-wave-28",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "678904d3e3",
+     "at": "2026-12-29T12:41:42Z",
+     "msg": "Merge pull request #3 from SlimefunNewHorizons/fix/arena-block-damage",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "ebc97eea94",
+     "at": "2026-12-24T04:52:10Z",
+     "msg": "Protect active arena blocks from mob changes, explosions, and permanent scripts",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "213d8c4da8",
+     "at": "2026-12-23T13:05:45Z",
+     "msg": "Merge branch 'feat/sync-10.9-drakes-26x' into fix/christmas-arena-wave-28",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "7166a9c4f6",
+     "at": "2026-12-23T13:05:41Z",
+     "msg": "fix(shapes): count ray samples with the same type as their limit",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "9928105360",
+     "at": "2026-12-23T12:58:46Z",
+     "msg": "Merge branch 'feat/sync-10.9-drakes-26x' into fix/christmas-arena-wave-28",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "b27062ab34",
+     "at": "2026-12-23T12:58:42Z",
+     "msg": "fix(security): use SHA-256 for the resource pack change checksums",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "4ec6c65ffe",
+     "at": "2026-12-23T12:52:16Z",
+     "msg": "fix(combat): credit player kills so elites drop experience for ranged, magic and Thorns hits",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "53222ea045",
+     "at": "2026-12-23T12:46:08Z",
+     "msg": "fix(ci): keep the no-skipped-tests rule strict off Windows and resolve CodeQL findings",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "87db6f1d5a",
+     "at": "2026-12-23T12:46:08Z",
+     "msg": "Merge branch 'feat/sync-10.9-drakes-26x' into fix/christmas-arena-wave-28",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "ec40899766",
+     "at": "2026-12-23T05:11:13Z",
+     "msg": "Keep arena mobs inside bounds and prevent wave stalls",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "76cf6ee452",
+     "at": "2026-12-21T14:08:28Z",
+     "msg": "fix(drakes): make zone opt-in work and close economy command leaks",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "243b061432",
+     "at": "2026-12-21T13:28:31Z",
+     "msg": "feat(drakes): add player zone opt-in GUI, Towny/island opt-in, and balanced Slimefun loot",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "25997bbe63",
+     "at": "2026-12-21T13:20:07Z",
+     "msg": "feat(drakes): sync to EliteMobs 10.9.30 (MC 26.2) with modality filter and 21 custom boss templates",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Drakes-Suites",
+   "main": "main",
+   "branches": [
+    {
+     "n": "dev",
+     "at": "2026-12-29T14:52:03Z"
+    },
+    {
+     "n": "feat/devolucion-irp-json-20261220",
+     "at": "2026-12-27T00:14:07Z"
+    },
+    {
+     "n": "feat/devolucion-irp-backups-20261220",
+     "at": "2026-12-20T16:02:25Z"
+    },
+    {
+     "n": "26.x",
+     "at": "2026-12-01T18:50:54Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:15:04Z"
+    }
+   ],
+   "total": 5,
+   "release": null,
+   "commits": [
+    {
+     "id": "733c7ba480",
+     "at": "2026-12-29T14:52:03Z",
+     "msg": "fix(economy): keep /pay inside the payer's mode",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "3891e7cc46",
+     "at": "2026-12-27T00:14:07Z",
+     "msg": "docs(readme): remove internal tooling badge from public README",
+     "by": "JackStar6677-1",
+     "in": "feat/devolucion-irp-json-20261220"
+    },
+    {
+     "id": "e741b69f51",
+     "at": "2026-12-20T22:14:55Z",
+     "msg": "feat(server): add --json structured output to /devolucion irp ver|dar",
+     "by": "JackStar6677-1",
+     "in": "feat/devolucion-irp-json-20261220"
+    },
+    {
+     "id": "a16f562c53",
+     "at": "2026-12-20T16:02:25Z",
+     "msg": "feat(server): add /devolucion irp ver|dar selective backup recovery",
+     "by": "JackStar6677-1",
+     "in": "feat/devolucion-irp-backups-20261220"
+    },
+    {
+     "id": "9cee4e65f5",
+     "at": "2026-12-18T12:28:30Z",
+     "msg": "fix(core): block custom Survival PDC items and combat/consume/craft/hopper leaks in disabled worlds",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "83110c520c",
+     "at": "2026-12-18T11:47:03Z",
+     "msg": "Merge pull request #5 from SlimefunNewHorizons/chore/remove-laboratorio-modality-20261218",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "fa5121fbf9",
+     "at": "2026-12-18T11:36:19Z",
+     "msg": "chore: retire the Laboratorio modality (ModeResolver, command gate, ender chests, display, InvSwitcher module) and gate Towny",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "02d8c1b9c7",
+     "at": "2026-12-16T20:01:12Z",
+     "msg": "fix(core): map mvgam_casino to survival modality in ModeResolver",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "3b9c2287fb",
+     "at": "2026-12-16T19:07:34Z",
+     "msg": "fix(core): harden SlimefunWorldRestrictionListener against pickup and inventory moves",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "6393e54af4",
+     "at": "2026-12-16T18:29:04Z",
+     "msg": "feat(core): add Towny modality routing and TownyRecipeGate listener",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "1618685167",
+     "at": "2026-12-16T18:18:06Z",
+     "msg": "Remove unrequested Towny branch and keep OneChunk modality isolation",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "2a35e912fe",
+     "at": "2026-12-16T18:10:49Z",
+     "msg": "Add ModeResolver, TownyRecipeGate, and QuickShop/Towny modality readiness",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "5ab8321650",
+     "at": "2026-12-01T18:50:54Z",
+     "msg": "Merge pull request #2 from SlimefunNewHorizons/fix/carried-entity-nbt-884",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    },
+    {
+     "id": "2b906298ae",
+     "at": "2026-12-01T18:46:57Z",
+     "msg": "Merge remote-tracking branch 'origin/26.x' into fix/carried-entity-nbt-884",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    }
+   ]
+  },
+  {
+   "name": "MinecraftFoundFootage",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-12-28T01:07:01Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "V0",
+    "at": "2026-06-04T19:36:06Z"
+   },
+   "commits": [
+    {
+     "id": "089bf5a925",
+     "at": "2026-12-28T01:07:01Z",
+     "msg": "chore(release): set the version to 2.5.BETA [skip ci]",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "41b5855541",
+     "at": "2026-12-28T01:07:01Z",
+     "msg": "docs(readme): Level 404, its Watcher and the places to hide",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "97e80f8d5b",
+     "at": "2026-12-28T01:07:00Z",
+     "msg": "feat(level404): see oneself hide, be dragged away and get up",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "3faf66c57b",
+     "at": "2026-12-28T01:07:00Z",
+     "msg": "feat(level404): The Watcher Archive",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "76fcbf42ce",
+     "at": "2026-12-28T01:06:58Z",
+     "msg": "feat(level404): what a closed clinic is made of",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "bdf44a669a",
+     "at": "2026-12-28T01:06:28Z",
+     "msg": "feat(fun): a Partygoer that dances before the grab",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "c330fd047a",
+     "at": "2026-12-27T17:30:56Z",
+     "msg": "chore(release): set the version to 2.4.BETA [skip ci]",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "1de5bfc4c5",
+     "at": "2026-12-27T17:27:06Z",
+     "msg": "docs(readme): describe what is new",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "348bb7f04a",
+     "at": "2026-12-27T17:27:06Z",
+     "msg": "feat(partygoer): one for each player, that runs and gets through doors like something alive",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "cbed4e8bdb",
+     "at": "2026-12-27T17:27:05Z",
+     "msg": "feat(fun): a maze one can find the way in",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "9a11573f38",
+     "at": "2026-12-27T17:27:04Z",
+     "msg": "feat(fun): cupcakes that feed, and a bottle of water",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "f480920a28",
+     "at": "2026-12-27T17:27:02Z",
+     "msg": "feat(levels): two stacks of food for whoever enters the Backrooms",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "accf947346",
+     "at": "2026-12-27T17:27:01Z",
+     "msg": "feat(skinwalker): go after the other player in their skin",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "6743e813de",
+     "at": "2026-12-27T17:27:00Z",
+     "msg": "feat(terms): explain the mod first, and ask again in every version",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "28b9240c92",
+     "at": "2026-12-27T17:26:57Z",
+     "msg": "feat(voice): voice chat works by itself in a private world",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "aa65ddd470",
+     "at": "2026-12-27T17:26:56Z",
+     "msg": "feat(levels): Level 0, 1 and 2 in a row, and exits one can find",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "5168041356",
+     "at": "2026-12-27T17:26:56Z",
+     "msg": "feat(level94): sculpted houses, mansions, a dinner and a tower",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "ccc138d960",
+     "at": "2026-12-27T17:26:53Z",
+     "msg": "feat(poolrooms): lamps that turn red at night",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "27a3d327b9",
+     "at": "2026-12-27T17:26:52Z",
+     "msg": "fix(levels): arrive at a level standing, on ground that is there",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "89820ddc4c",
+     "at": "2026-12-27T17:26:51Z",
+     "msg": "fix(models): light and hide the faces of sculpted blocks properly",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "77fcb1a42d",
+     "at": "2026-12-27T17:26:50Z",
+     "msg": "fix(sodium): repeat the big textures as they are without it",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "fefb1494ec",
+     "at": "2026-12-25T23:49:36Z",
+     "msg": "ci: upload the Modrinth version to CurseForge and link Ko-fi [skip ci]",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "f5ed24d42e",
+     "at": "2026-12-25T21:43:37Z",
+     "msg": "chore(release): set the version to 2.3.BETA [skip ci]",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "21e0a46d28",
+     "at": "2026-12-25T21:40:47Z",
+     "msg": "docs(readme): describe the glass slides",
+     "by": "Chagui68",
+     "in": "master"
+    },
+    {
+     "id": "b19e53bb8d",
+     "at": "2026-12-25T21:40:46Z",
+     "msg": "feat(slide): puddles on the floor of Level 1",
+     "by": "Chagui68",
+     "in": "master"
+    }
+   ]
+  },
+  {
+   "name": "Slimefun6",
+   "main": "main",
+   "branches": [
+    {
+     "n": "26.x",
+     "at": "2026-12-28T00:24:46Z"
+    },
+    {
+     "n": "fix/shutdown-config-save",
+     "at": "2026-12-27T23:13:24Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-12-25T23:39:29Z"
+    },
+    {
+     "n": "renovate/org.sonarsource.scanner.maven-sonar-maven-plugin-5.x",
+     "at": "2026-11-16T12:12:16Z"
+    },
+    {
+     "n": "renovate/org.apache.maven.plugins-maven-surefire-plugin-3.x",
+     "at": "2026-11-07T19:36:10Z"
+    },
+    {
+     "n": "renovate/org.jacoco-jacoco-maven-plugin-0.x",
+     "at": "2026-11-07T19:35:44Z"
+    }
+   ],
+   "total": 34,
+   "release": null,
+   "commits": [
+    {
+     "id": "ee37c18cc5",
+     "at": "2026-12-28T00:24:46Z",
+     "msg": "Merge pull request #3 from SlimefunNewHorizons/fix/shutdown-config-save",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    },
+    {
+     "id": "d5f2b040f2",
+     "at": "2026-12-27T23:13:24Z",
+     "msg": "fix(shutdown): keep config files edited while the server was running",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    },
+    {
+     "id": "3f66cfc608",
+     "at": "2026-12-25T23:39:29Z",
+     "msg": "ci: upload tested builds to CurseForge and link Ko-fi [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "4207699223",
+     "at": "2026-12-21T19:02:06Z",
+     "msg": "feat(radiation): add Lead-Lined Chest and radioactive containers, fix suit detection delay",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    },
+    {
+     "id": "7327225322",
+     "at": "2026-12-03T17:35:02Z",
+     "msg": "docs: align README_ES and pom description with Java 25 Universal 26.x contract",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    },
+    {
+     "id": "50c08f2290",
+     "at": "2026-12-03T08:31:32Z",
+     "msg": "build: use repo.codemc.io in vendored build-parent",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    },
+    {
+     "id": "fc2d7867af",
+     "at": "2026-12-03T07:28:18Z",
+     "msg": "fix(hazmat): extend SCUBA_HELMET night vision to 600 ticks to prevent <10s flicker",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    },
+    {
+     "id": "df253d532b",
+     "at": "2026-12-03T05:36:26Z",
+     "msg": "fix(geo): fix scanner pagination divisor and generate all resources on scan",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    },
+    {
+     "id": "98fee1a2df",
+     "at": "2026-12-02T18:28:58Z",
+     "msg": "docs(readme): reflect Java 25 bytecode and Universal 26.x runtime contract",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    },
+    {
+     "id": "73f1047b00",
+     "at": "2026-12-02T16:35:58Z",
+     "msg": "fix(storage): back BlockInfoConfig with ConcurrentHashMap to prevent serializeBlockInfo CME",
+     "by": "JackStar6677-1",
+     "in": "26.x"
+    },
+    {
+     "id": "fa62bf6af8",
+     "at": "2026-12-01T15:19:43Z",
+     "msg": "Merge pull request #2 from SlimefunNewHorizons/docs/modrinth-page",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "ab3633ed58",
+     "at": "2026-12-01T01:56:33Z",
+     "msg": "ci: keep the sources jar out of the end to end test",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "c2313c591e",
+     "at": "2026-11-30T20:18:19Z",
+     "msg": "feat(modrinth): Slimefun 6 page, logo and banner for Modrinth",
+     "by": "Chagui68",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "DrakesBosses",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-27T23:13:10Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-26T07:28:45Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-10-13T20:17:53Z"
+   },
+   "commits": [
+    {
+     "id": "dfbd168364",
+     "at": "2026-12-27T23:13:10Z",
+     "msg": "fix(arena): create the arena world unless create-missing-world is off",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "bf47773ef5",
+     "at": "2026-12-27T22:31:32Z",
+     "msg": "fix(bosses): shield new players from roaming boss helpers and clean the helpers up",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "9ce9159884",
+     "at": "2026-12-27T22:03:49Z",
+     "msg": "fix(bosses): protect new players from roaming bosses and load the arena world",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "41881bbcbf",
+     "at": "2026-12-24T20:55:11Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "bbe9b3f3e4",
+     "at": "2026-12-02T20:33:56Z",
+     "msg": "fix(altar): ignore Slimefun blocks and custom items in BossAltarManager",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "4d3db19410",
+     "at": "2026-12-02T12:32:22Z",
+     "msg": "docs: sync credits block and upstream attribution from main",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "EnderCore",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-27T22:23:54Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v0.2.0",
+    "at": "2026-04-20T15:44:33Z"
+   },
+   "commits": [
+    {
+     "id": "afd7dc58b1",
+     "at": "2026-12-27T22:23:54Z",
+     "msg": "ci(modrinth): read the version and jar from the Gradle build",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "c86417f597",
+     "at": "2026-12-24T19:04:24Z",
+     "msg": "Merge pull request #9 from SlimefunNewHorizons/fix/vector-icon-png-20261224",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "cfecd72a53",
+     "at": "2026-12-24T18:45:58Z",
+     "msg": "fix(assets): regenerate docs/icon.png from pure vector docs/icon.svg",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "6db5b75955",
+     "at": "2026-12-01T03:35:48Z",
+     "msg": "chore: bump the actions-all group with 3 updates (#8)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Element-Manipulation-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-27T22:23:52Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-02T23:29:15Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "1b53b92307",
+     "at": "2026-12-27T22:23:52Z",
+     "msg": "ci: remove the broken upstream workflows covered by org-ci",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "2f59a8458c",
+     "at": "2026-12-02T23:29:15Z",
+     "msg": "build: migrate deprecated repo.codemc.org URL to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "DrakesCore",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-27T22:23:49Z"
+    },
+    {
+     "n": "fix/vector-icon-png-20261224",
+     "at": "2026-12-24T19:10:07Z"
+    }
+   ],
+   "total": 3,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-02-21T06:23:33Z"
+   },
+   "commits": [
+    {
+     "id": "38b369a381",
+     "at": "2026-12-27T22:23:49Z",
+     "msg": "ci(modrinth): add the missing review script",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "2cdb48f99d",
+     "at": "2026-12-24T19:11:13Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "b01111fbae",
+     "at": "2026-12-24T19:10:07Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "fix/vector-icon-png-20261224"
+    },
+    {
+     "id": "a14eb686a5",
+     "at": "2026-12-24T19:04:20Z",
+     "msg": "Merge pull request #12 from SlimefunNewHorizons/fix/vector-icon-png-20261224",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "c46bc577a7",
+     "at": "2026-12-24T18:45:54Z",
+     "msg": "fix(assets): regenerate docs/icon.png from pure vector docs/icon.svg",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "a05e4f53fe",
+     "at": "2026-12-01T04:15:43Z",
+     "msg": "chore: bump org.junit.jupiter:junit-jupiter from 5.10.2 to 6.1.3 (#11)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "ProtectionStones-Drake",
+   "main": "drake",
+   "branches": [
+    {
+     "n": "dev",
+     "at": "2026-12-27T19:22:33Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T07:29:05Z"
+    },
+    {
+     "n": "drake",
+     "at": "2026-11-30T16:15:54Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": [
+    {
+     "id": "721d924c92",
+     "at": "2026-12-27T19:22:33Z",
+     "msg": "fix(claim-panel): use the spacing characters the resource pack defines",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "95fb6a6cf4",
+     "at": "2026-12-16T17:48:14Z",
+     "msg": "Enforce per-mode claim quotas and style non-Classic ClaimPanel GUI",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "9835c37115",
+     "at": "2026-12-03T07:29:05Z",
+     "msg": "build: use repo.codemc.io because repo.codemc.org no longer resolves",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    }
+   ]
+  },
+  {
+   "name": "drakescraft-texture-pack",
+   "main": "main",
+   "branches": [
+    {
+     "n": "feat/elitemobs-assets-20261221",
+     "at": "2026-12-27T19:17:38Z"
+    },
+    {
+     "n": "dev",
+     "at": "2026-12-16T19:31:22Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T16:16:25Z"
+    },
+    {
+     "n": "fix/crop-sticks-model",
+     "at": "2026-11-25T12:12:22Z"
+    },
+    {
+     "n": "fix/t2-referencias-overlay-20261114",
+     "at": "2026-11-14T00:23:18Z"
+    },
+    {
+     "n": "fix/t2-padres-overlay-20261113",
+     "at": "2026-11-13T23:50:41Z"
+    },
+    {
+     "n": "fix/t2-ciclos-parent-20261113",
+     "at": "2026-11-13T16:15:23Z"
+    },
+    {
+     "n": "fix/t2-modelos-usados-20261113",
+     "at": "2026-11-13T06:21:41Z"
+    }
+   ],
+   "total": 12,
+   "release": null,
+   "commits": [
+    {
+     "id": "b185d987a5",
+     "at": "2026-12-27T19:17:38Z",
+     "msg": "fix(gui): align the claim menu panel and its title bar",
+     "by": "JackStar6677-1",
+     "in": "feat/elitemobs-assets-20261221"
+    },
+    {
+     "id": "9d8912ec0d",
+     "at": "2026-12-27T18:53:03Z",
+     "msg": "feat(scripts): restore vanilla block sounds and repair 26.2 bed items",
+     "by": "JackStar6677-1",
+     "in": "feat/elitemobs-assets-20261221"
+    },
+    {
+     "id": "8f37796668",
+     "at": "2026-12-22T11:50:22Z",
+     "msg": "fix(scripts): keep EliteMobs menu images out of the block atlas",
+     "by": "JackStar6677-1",
+     "in": "feat/elitemobs-assets-20261221"
+    },
+    {
+     "id": "50ed4f9c37",
+     "at": "2026-12-22T11:29:11Z",
+     "msg": "feat(scripts): merge EliteMobs and FreeMinecraftModels packs into the client pack",
+     "by": "JackStar6677-1",
+     "in": "feat/elitemobs-assets-20261221"
+    },
+    {
+     "id": "c8ddbcdc7b",
+     "at": "2026-12-21T14:09:01Z",
+     "msg": "chore(scripts): merge FreeMinecraftModels output without touching vanilla overrides",
+     "by": "JackStar6677-1",
+     "in": "feat/elitemobs-assets-20261221"
+    },
+    {
+     "id": "2f805ffaa9",
+     "at": "2026-12-21T13:28:49Z",
+     "msg": "feat(elitemobs): add elitemobs namespace assets without touching vanilla overrides",
+     "by": "JackStar6677-1",
+     "in": "feat/elitemobs-assets-20261221"
+    },
+    {
+     "id": "ce4a88f64c",
+     "at": "2026-12-16T19:31:22Z",
+     "msg": "fix(font): restore missing space/textures/font/splitter.png",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "553cd55360",
+     "at": "2026-12-16T17:51:22Z",
+     "msg": "Add pixel-art panel_bank and panel_votes GUI panels",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "4696727cd7",
+     "at": "2026-12-16T17:48:23Z",
+     "msg": "Restore vanilla gear, add original pixel-art GUI/container pack, TTF font, 3D auras, and missing rank glyphs",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    }
+   ]
+  },
+  {
+   "name": "MultiverseProgramming",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-27T00:14:04Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "27b44fcb55",
+     "at": "2026-12-27T00:14:04Z",
+     "msg": "docs(readme): remove redundant Modrinth AI disclosure boilerplate",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "e6f3c1ecc3",
+     "at": "2026-12-24T19:05:07Z",
+     "msg": "chore(license): adopt GPL-3.0-only keeping Chagui68 authorship",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "21cae81a16",
+     "at": "2026-12-24T17:35:57Z",
+     "msg": "Merge pull request #8 from SlimefunNewHorizons/fix/modrinth-dedup-20261224",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "0ce0a72f62",
+     "at": "2026-12-24T17:34:33Z",
+     "msg": "ci(modrinth): skip duplicate version uploads and audit full org",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "d1a0a564c8",
+     "at": "2026-12-24T17:07:31Z",
+     "msg": "Merge pull request #7 from SlimefunNewHorizons/fix/modrinth-compliance-20261224",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "f6081c66dd",
+     "at": "2026-12-24T17:02:13Z",
+     "msg": "fix(modrinth): resolve license mismatch, add AI disclosure and read-only audit workflow",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "PureForgeRust",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-26T20:56:40Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "2e364a6cec",
+     "at": "2026-12-26T20:56:40Z",
+     "msg": "Leave the Modrinth AI disclosure to the author [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "839a6f7481",
+     "at": "2026-12-26T20:54:00Z",
+     "msg": "Take the automatic AI disclosure off Modrinth, once [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "438b767ed7",
+     "at": "2026-12-25T04:38:01Z",
+     "msg": "Version 1.1, with the measurements and modpack tests of the final build [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "6a68d401a1",
+     "at": "2026-12-25T03:40:15Z",
+     "msg": "Take the macOS library from the last green build when its cache is gone [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "72b6f8b6e9",
+     "at": "2026-12-25T03:06:19Z",
+     "msg": "Free the model loader that Balm and Porting Lib keep, and the recipes that KubeJS keeps",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "0fbac85585",
+     "at": "2026-12-25T02:07:17Z",
+     "msg": "Make the caches that CIT Resewn adds to every item when an item is drawn",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "efbe0dd4ed",
+     "at": "2026-12-24T23:51:44Z",
+     "msg": "Keep what WorldEdit knows about its block states once",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "a04c1c8f43",
+     "at": "2026-12-24T23:25:08Z",
+     "msg": "Keep the ZGC limit high while a world opens in bursts",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "7c502e0736",
+     "at": "2026-12-24T22:20:26Z",
+     "msg": "Open worlds without the delay that two optimizations added",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "af98e6aebf",
+     "at": "2026-12-24T21:41:06Z",
+     "msg": "Find the models of block states without a list of their names",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "71c31a669f",
+     "at": "2026-12-24T21:12:19Z",
+     "msg": "Test the memory of the small map without looking at the whole heap",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "5c86badae4",
+     "at": "2026-12-24T20:59:01Z",
+     "msg": "Give the memory test of the small map room for other threads",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "ed30702bd1",
+     "at": "2026-12-24T20:50:01Z",
+     "msg": "Let the 26.4.1 test game draw without a graphics card",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "62e313ec6e",
+     "at": "2026-12-24T20:46:43Z",
+     "msg": "Let Continuity read the block state from the name of a model",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "9243b89afc",
+     "at": "2026-12-24T20:46:42Z",
+     "msg": "Find the section configuration by its packaged name on Forge too",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "2b0ecaa385",
+     "at": "2026-12-24T20:28:00Z",
+     "msg": "Support Minecraft 26.4.1",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "744b4748cd",
+     "at": "2026-12-24T20:28:00Z",
+     "msg": "Keep NBT, empty chunk sections and mod names in less memory",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "7ab19fca35",
+     "at": "2026-12-24T18:43:04Z",
+     "msg": "Upload the logo as the icon of the Modrinth project",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "ef656e6f8f",
+     "at": "2026-12-24T18:15:58Z",
+     "msg": "Update the README with the measurements of the final build",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "c62f84c6f9",
+     "at": "2026-12-24T16:35:08Z",
+     "msg": "Publish to CurseForge too, and pin the publishing action by commit",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "b0abaf566e",
+     "at": "2026-12-24T16:10:50Z",
+     "msg": "Return unused heap also when the first round only cleaned up",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "15e151a540",
+     "at": "2026-12-24T04:39:11Z",
+     "msg": "Unpack a structure once while the game goes through it chunk by chunk",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "b854a76ec5",
+     "at": "2026-12-24T03:24:43Z",
+     "msg": "Correct the loading times in the README: one pair was left out and the cause is unknown [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "a034eb8626",
+     "at": "2026-12-24T03:23:03Z",
+     "msg": "Loading is as fast as before since the heap waits for it [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "9402db75de",
+     "at": "2026-12-24T02:57:32Z",
+     "msg": "Add the README with the modpack tests [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "FabricRust",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-26T20:56:38Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "b4dd75fbfc",
+     "at": "2026-12-26T20:56:38Z",
+     "msg": "Leave the Modrinth AI disclosure to the author [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "d34d5196ea",
+     "at": "2026-12-26T20:53:59Z",
+     "msg": "Take the automatic AI disclosure off Modrinth, once [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "47074a5b26",
+     "at": "2026-12-25T03:56:07Z",
+     "msg": "Take the macOS library from the last green build when its cache is gone [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "e59fcc9357",
+     "at": "2026-12-25T03:49:54Z",
+     "msg": "Version 1.1, with the measurements and modpack tests of the final build [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "d41ddfe373",
+     "at": "2026-12-25T03:06:18Z",
+     "msg": "Free the model loader that Balm and Porting Lib keep, and the recipes that KubeJS keeps",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "01d8c89ca2",
+     "at": "2026-12-25T02:07:16Z",
+     "msg": "Make the caches that CIT Resewn adds to every item when an item is drawn",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "5d30801e31",
+     "at": "2026-12-24T23:51:43Z",
+     "msg": "Start with Fabric Loader 0.16 to 0.19.3 too [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "8581aa1ca7",
+     "at": "2026-12-24T23:51:43Z",
+     "msg": "Keep what WorldEdit knows about its block states once",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "d238dac93b",
+     "at": "2026-12-24T23:25:07Z",
+     "msg": "Keep the ZGC limit high while a world opens in bursts",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "b5a7b29e1f",
+     "at": "2026-12-24T22:49:07Z",
+     "msg": "Skip a game that does not start instead of ending the measurement [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "c4fb95018f",
+     "at": "2026-12-24T22:20:25Z",
+     "msg": "Open worlds without the delay that two optimizations added",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "4ce6c62bb8",
+     "at": "2026-12-24T21:41:06Z",
+     "msg": "Find the models of block states without a list of their names",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "81e27be9a7",
+     "at": "2026-12-24T21:12:19Z",
+     "msg": "Test the memory of the small map without looking at the whole heap",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "9837bdb3f9",
+     "at": "2026-12-24T20:59:00Z",
+     "msg": "Give the memory test of the small map room for other threads",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "c9061ec203",
+     "at": "2026-12-24T20:50:01Z",
+     "msg": "Let the 26.4.1 test game draw without a graphics card",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "6b93b6c072",
+     "at": "2026-12-24T20:46:42Z",
+     "msg": "Let Continuity read the block state from the name of a model",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "caf51182de",
+     "at": "2026-12-24T20:46:41Z",
+     "msg": "Find the section configuration by its packaged name on Forge too",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "9ac8e5ed8c",
+     "at": "2026-12-24T20:27:58Z",
+     "msg": "Measure what each optimization adds to the time to open a world",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "2d6c0eafaf",
+     "at": "2026-12-24T20:27:57Z",
+     "msg": "Support Minecraft 26.4.1",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "044d18af9e",
+     "at": "2026-12-24T20:27:56Z",
+     "msg": "Keep NBT, empty chunk sections and mod names in less memory",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "74e57276cf",
+     "at": "2026-12-24T18:43:04Z",
+     "msg": "Upload the logo as the icon of the Modrinth project",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "67b05392c8",
+     "at": "2026-12-24T18:15:58Z",
+     "msg": "Update the README with the measurements of the final build",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "97e809f589",
+     "at": "2026-12-24T16:35:08Z",
+     "msg": "Publish to CurseForge too, and pin the publishing action by commit",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "802e117281",
+     "at": "2026-12-24T16:10:42Z",
+     "msg": "Return unused heap also when the first round only cleaned up",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "d8a5467830",
+     "at": "2026-12-24T15:38:16Z",
+     "msg": "Keep the garbage collector's log of every measured game [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "NetworksV6-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-26T00:23:51Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-12-25T23:15:46Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "build-20261201-0b13e1f",
+    "at": "2026-12-01T15:05:55Z"
+   },
+   "commits": [
+    {
+     "id": "fbec5f4edd",
+     "at": "2026-12-26T00:23:51Z",
+     "msg": "ci(curseforge): accept CI runs started by hand [skip ci]",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "e7182427f4",
+     "at": "2026-12-26T00:09:09Z",
+     "msg": "ci(curseforge): upload the port-26x builds for Slimefun6 by hand [skip ci]",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "a8d2f5057b",
+     "at": "2026-12-25T23:15:46Z",
+     "msg": "docs: link Ko-fi at the end of the README [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "a16a67247c",
+     "at": "2026-12-25T20:34:40Z",
+     "msg": "ci: upload new releases to CurseForge [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "e47aca5554",
+     "at": "2026-12-06T00:12:32Z",
+     "msg": "fix(encoder): avoid CraftItemStack ClassCastException when matching recipe candidates",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "7d05611d5d",
+     "at": "2026-12-03T06:35:11Z",
+     "msg": "fix(transport): scope miss throttling per item to prevent multi-slot pusher starvation",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "e63f226e01",
+     "at": "2026-12-02T20:33:16Z",
+     "msg": "fix(transport): respect empty slot rejection from item-aware presets",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "511e522b2e",
+     "at": "2026-12-01T21:12:49Z",
+     "msg": "fix(cell): fill matching partial stacks before empty slots (#25)",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "0b13e1fcad",
+     "at": "2026-12-01T15:02:46Z",
+     "msg": "chore(deps-dev): bump the maven-dev group with 5 updates (#24)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Cultivation",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-26T00:23:51Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-12-25T23:15:46Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v3.3",
+    "at": "2026-12-01T18:48:58Z"
+   },
+   "commits": [
+    {
+     "id": "c92836ba72",
+     "at": "2026-12-26T00:23:51Z",
+     "msg": "ci(curseforge): accept CI runs started by hand [skip ci]",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "9c811ae150",
+     "at": "2026-12-26T00:09:09Z",
+     "msg": "ci(curseforge): upload the port-26x builds for Slimefun6 by hand [skip ci]",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "e6ee4a2082",
+     "at": "2026-12-25T23:15:46Z",
+     "msg": "docs: link Ko-fi at the end of the README [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "56eada6f71",
+     "at": "2026-12-25T20:34:40Z",
+     "msg": "ci: upload new releases to CurseForge [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "2409c0450d",
+     "at": "2026-12-02T14:35:29Z",
+     "msg": "fix(display): require cultivation:display-entity child before removing stray SefiLib groups",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "927cf0fce6",
+     "at": "2026-12-01T19:23:55Z",
+     "msg": "chore(deps): bump the actions-all group with 3 updates (#18)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "ff741c3c6f",
+     "at": "2026-12-01T19:23:47Z",
+     "msg": "chore(deps-dev): bump org.junit.jupiter:junit-jupiter from 5.11.4 to 6.1.3 (#19)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "6e1371145a",
+     "at": "2026-12-01T18:46:02Z",
+     "msg": "Merge pull request #13 from SlimefunNewHorizons/fix/sefilib-displaygroup",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "04273c3b7f",
+     "at": "2026-12-01T16:21:04Z",
+     "msg": "perf(display): bound Cultivation display viewRange to 0.25f to reduce client FPS load",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "de4df20a25",
+     "at": "2026-12-01T15:19:50Z",
+     "msg": "Merge pull request #17 from SlimefunNewHorizons/fix/orphan-display-sweep-26x",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "86346492bf",
+     "at": "2026-12-01T15:12:32Z",
+     "msg": "fix(display): crop sticks en su sitio en Paper 26.x y sin listener de fisica",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "6023942da3",
+     "at": "2026-12-01T01:48:38Z",
+     "msg": "Merge pull request #16 from SlimefunNewHorizons/fix/orphan-display-sweep-26x",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "2d4b35ffbe",
+     "at": "2026-12-01T01:22:57Z",
+     "msg": "merge: bring the entity loading guard into the orphan display sweep",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "dcd30c6445",
+     "at": "2026-11-30T22:43:04Z",
+     "msg": "fix(data): guarda exp y codex en cada autoguardado y de forma atomica",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "7f5ed99b27",
+     "at": "2026-11-30T22:43:01Z",
+     "msg": "fix(display): revalida cada bloque y deja solo los grupos que registra",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "ce5849a98c",
+     "at": "2026-11-30T22:02:17Z",
+     "msg": "fix(display): keep edge displays until the parent chunk has loaded",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "8148c2199a",
+     "at": "2026-11-30T21:26:59Z",
+     "msg": "fix(display): borra los Displays de plantas que ya no existen",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "bff4ef33c5",
+     "at": "2026-11-30T20:09:21Z",
+     "msg": "fix(display): exclude bundled dough skins and never stack plant displays while entities load",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "b520b8741c",
+     "at": "2026-11-30T20:08:36Z",
+     "msg": "fix(display): never stack plant displays while entities are loading",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "ddae3ee8d8",
+     "at": "2026-11-30T20:08:08Z",
+     "msg": "fix(display): use SefiLib 0.3.2 so DisplayGroups stop growing (#14)",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "9961334e4d",
+     "at": "2026-11-30T19:18:47Z",
+     "msg": "fix(display): usa SefiLib 0.3.1 para que los DisplayGroup no crezcan sin limite",
+     "by": "Chagui68",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "sbank",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-25T23:15:47Z"
+    },
+    {
+     "n": "dev",
+     "at": "2026-12-24T19:04:53Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T16:16:27Z"
+    }
+   ],
+   "total": 3,
+   "release": {
+    "tag": "v1.5.0",
+    "at": "2026-12-25T20:50:38Z"
+   },
+   "commits": [
+    {
+     "id": "6d9601e61e",
+     "at": "2026-12-25T23:15:47Z",
+     "msg": "docs: link Ko-fi at the end of the README [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "0c640a24fa",
+     "at": "2026-12-25T20:53:07Z",
+     "msg": "ci: upload new releases to CurseForge [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "cbd18e7362",
+     "at": "2026-12-24T19:04:53Z",
+     "msg": "Merge pull request #1 from SlimefunNewHorizons/fix/vector-icon-png-20261224",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "c40e5dd106",
+     "at": "2026-12-24T18:46:26Z",
+     "msg": "fix(assets): regenerate docs/icon.png from pure vector docs/icon.svg",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "e486b600ae",
+     "at": "2026-12-16T18:29:09Z",
+     "msg": "feat(modality): map towny* worlds to towny modality",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "ae7ea1dd0d",
+     "at": "2026-12-16T18:18:12Z",
+     "msg": "Remove unrequested Towny branch and keep OneChunk modality isolation",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "feb9ab73b6",
+     "at": "2026-12-16T18:10:55Z",
+     "msg": "Add towny modality mapping to sBank Modality",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    }
+   ]
+  },
+  {
+   "name": "Slimefun4-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-25T23:15:47Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T12:31:00Z"
+    },
+    {
+     "n": "fix/camuflaje-no-es-fantasma",
+     "at": "2026-11-30T01:25:12Z"
+    },
+    {
+     "n": "feat/guide-progression-t2",
+     "at": "2026-11-10T17:06:09Z"
+    }
+   ],
+   "total": 4,
+   "release": null,
+   "commits": [
+    {
+     "id": "b445a1d958",
+     "at": "2026-12-25T23:15:47Z",
+     "msg": "docs: link Ko-fi at the end of the README [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "3c3c63a649",
+     "at": "2026-12-25T20:34:40Z",
+     "msg": "ci: upload new releases to CurseForge [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "7124c7ecad",
+     "at": "2026-12-03T13:29:18Z",
+     "msg": "build: use repo.codemc.io in vendored build-parent",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "a0545d5669",
+     "at": "2026-12-03T12:31:00Z",
+     "msg": "chore(build): migrate bstats-repo URL from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "b1dc8e11ca",
+     "at": "2026-12-03T05:36:23Z",
+     "msg": "fix(geo): fix scanner pagination divisor and generate all resources on scan",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "9381b67c52",
+     "at": "2026-12-02T16:35:55Z",
+     "msg": "fix(storage): back BlockInfoConfig with ConcurrentHashMap to prevent serializeBlockInfo CME",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "884db2ced8",
+     "at": "2026-12-01T21:28:53Z",
+     "msg": "fix(hazmat): extend SCUBA_HELMET night vision to 600 ticks to prevent <10s flicker",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "6542f6316d",
+     "at": "2026-12-01T21:18:56Z",
+     "msg": "fix(hazmat): extend SCUBA_HELMET night vision to 600 ticks to prevent <10s flicker",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Military-Arsenal",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-25T23:15:46Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v1.1.3",
+    "at": "2026-08-17T02:18:26Z"
+   },
+   "commits": [
+    {
+     "id": "7d5e8e8b56",
+     "at": "2026-12-25T23:15:46Z",
+     "msg": "docs: link Ko-fi at the end of the README [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "6d7f15dab1",
+     "at": "2026-12-25T20:34:40Z",
+     "msg": "ci: upload new releases to CurseForge [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "MultiverseCreatures",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-25T23:15:45Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-24T16:39:09Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v5.1-RELEASE",
+    "at": "2026-11-15T00:38:50Z"
+   },
+   "commits": [
+    {
+     "id": "54ad8fdc8f",
+     "at": "2026-12-25T23:15:45Z",
+     "msg": "docs: license the project under GPL-3.0 and link Ko-fi [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "3d74f0eba4",
+     "at": "2026-12-25T20:34:40Z",
+     "msg": "ci: upload new releases to CurseForge [skip ci]",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "720d1414da",
+     "at": "2026-12-24T17:36:01Z",
+     "msg": "Merge pull request #33 from SlimefunNewHorizons/fix/modrinth-dedup-20261224",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "b90f01ce4a",
+     "at": "2026-12-24T17:34:36Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "c4495e2e02",
+     "at": "2026-12-18T11:46:58Z",
+     "msg": "Merge pull request #32 from SlimefunNewHorizons/feat/no-spawns-in-protections-20261218",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "49857d4c72",
+     "at": "2026-12-18T11:22:30Z",
+     "msg": "fix(towny): report swallowed lookup errors through MscLog (SourceGuardsTest)",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "a5808d46ce",
+     "at": "2026-12-18T11:21:22Z",
+     "msg": "feat(towny): MSC never operates in Towny worlds and treats Towny claims as protected",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "a4ab72909b",
+     "at": "2026-12-18T10:58:05Z",
+     "msg": "feat(spawns): keep autonomous MSC spawns out of ProtectionStones/WorldGuard regions",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "4e3902c7b6",
+     "at": "2026-12-02T20:57:34Z",
+     "msg": "fix(bosses): limitar el altar de Jack a la Boss Dimension",
+     "by": "Chagui68",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Gastronomicon-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-24T20:55:15Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-26T08:25:29Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "e8c2bd534a",
+     "at": "2026-12-24T20:55:15Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "DrakesSlimeMarket",
+   "main": "main",
+   "branches": [
+    {
+     "n": "dev",
+     "at": "2026-12-24T20:55:13Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-02T21:30:01Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-26T07:29:09Z"
+    }
+   ],
+   "total": 3,
+   "release": {
+    "tag": "v1.2.0",
+    "at": "2026-11-21T17:08:36Z"
+   },
+   "commits": [
+    {
+     "id": "34903afd11",
+     "at": "2026-12-24T20:55:13Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "34c07e4448",
+     "at": "2026-12-16T17:48:11Z",
+     "msg": "Enforce per-mode market isolation, stale-menu revalidation, and daily rotation",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "4a5ccdf619",
+     "at": "2026-12-02T21:30:01Z",
+     "msg": "docs: sync credits block and upstream attribution from main",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    }
+   ]
+  },
+  {
+   "name": "DrakesTech",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-24T19:10:03Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v1.0.1",
+    "at": "2026-02-21T21:02:24Z"
+   },
+   "commits": [
+    {
+     "id": "edd241e61f",
+     "at": "2026-12-24T19:10:03Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "87d2ce6e7f",
+     "at": "2026-12-01T20:14:04Z",
+     "msg": "chore(deps): bump the actions-all group with 3 updates (#9)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "ArcanaDrakes",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-24T19:09:58Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v0.1.0",
+    "at": "2026-11-09T11:42:56Z"
+   },
+   "commits": [
+    {
+     "id": "0a1aee8860",
+     "at": "2026-12-24T19:09:58Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SlimeTinker-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-24T19:09:55Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-26T08:27:40Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "3e3b346c26",
+     "at": "2026-12-24T19:09:55Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "79fb2521b1",
+     "at": "2026-12-01T02:35:41Z",
+     "msg": "chore: bump the actions-all group with 3 updates (#17)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "EquivalencyTech",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-24T19:09:53Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T20:15:45Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "d85829e0e4",
+     "at": "2026-12-24T19:09:53Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "e8e8dcc7d1",
+     "at": "2026-12-01T00:56:37Z",
+     "msg": "fix(gui): keep vanilla items apart from Slimefun items with the same id",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "SensibleToolbox-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-24T19:09:51Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-12-01T10:57:17Z"
+    },
+    {
+     "n": "fix/recetas-stb-tras-recarga",
+     "at": "2026-11-25T11:39:12Z"
+    }
+   ],
+   "total": 3,
+   "release": {
+    "tag": "build-20261201-5d5a6db",
+    "at": "2026-12-01T11:44:11Z"
+   },
+   "commits": [
+    {
+     "id": "5e81543f26",
+     "at": "2026-12-24T19:09:51Z",
+     "msg": "ci(modrinth): skip duplicate version uploads",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "5733fa4934",
+     "at": "2026-12-03T02:32:43Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "5d5a6db591",
+     "at": "2026-12-01T10:57:17Z",
+     "msg": "chore(deps): bump the actions-all group with 3 updates (#30)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "5d7fd8250a",
+     "at": "2026-12-01T10:57:11Z",
+     "msg": "chore(deps): bump org.mockito:mockito-core from 5.24.0 to 5.25.0 in the gradle-all group (#31)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "a52afdf26c",
+     "at": "2026-12-01T10:57:02Z",
+     "msg": "chore(deps): bump the maven-prod group with 8 updates (#32)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SlimefunEssentials",
+   "main": "1.20.4",
+   "branches": [
+    {
+     "n": "1.20.4",
+     "at": "2026-12-24T19:04:48Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "bcc986c363",
+     "at": "2026-12-24T19:04:48Z",
+     "msg": "Merge pull request #1 from SlimefunNewHorizons/fix/vector-icon-png-20261224",
+     "by": "JackStar6677-1",
+     "in": "1.20.4"
+    },
+    {
+     "id": "f6d36e5766",
+     "at": "2026-12-24T18:46:22Z",
+     "msg": "fix(assets): regenerate docs/icon.png from pure vector docs/icon.svg",
+     "by": "JackStar6677-1",
+     "in": "1.20.4"
+    }
+   ]
+  },
+  {
+   "name": "Slimefun-Rust",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-24T19:04:44Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "a3daacde33",
+     "at": "2026-12-24T19:04:44Z",
+     "msg": "Merge pull request #1 from SlimefunNewHorizons/fix/vector-icon-png-20261224",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "eb94cf781e",
+     "at": "2026-12-24T18:46:19Z",
+     "msg": "fix(assets): regenerate docs/icon.png from pure vector docs/icon.svg",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "MobCapturer-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-24T19:04:36Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T18:43:44Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "build-20261014-c1eb3f1",
+    "at": "2026-10-14T04:37:37Z"
+   },
+   "commits": [
+    {
+     "id": "6b43be95a7",
+     "at": "2026-12-24T19:04:36Z",
+     "msg": "Merge pull request #6 from SlimefunNewHorizons/fix/vector-icon-png-20261224",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "fd94faf354",
+     "at": "2026-12-24T18:46:10Z",
+     "msg": "fix(assets): regenerate docs/icon.png from pure vector docs/icon.svg",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "01a0410b5f",
+     "at": "2026-12-03T01:34:55Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "ExtraGear-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-24T19:04:28Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T20:17:58Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "ae7e0b556d",
+     "at": "2026-12-24T19:04:28Z",
+     "msg": "Merge pull request #1 from SlimefunNewHorizons/fix/vector-icon-png-20261224",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "1e34bd3533",
+     "at": "2026-12-24T18:46:02Z",
+     "msg": "fix(assets): regenerate docs/icon.png from pure vector docs/icon.svg",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "DrakeStar-Launcher",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-23T15:15:13Z"
+    },
+    {
+     "n": "dev",
+     "at": "2026-12-23T15:10:51Z"
+    },
+    {
+     "n": "chore/crates-heredados",
+     "at": "2026-12-01T18:42:23Z"
+    },
+    {
+     "n": "fix/starling-persistencia-20261114",
+     "at": "2026-11-26T17:39:14Z"
+    },
+    {
+     "n": "feat/catalogo-diagnostico-ely",
+     "at": "2026-11-23T17:59:34Z"
+    },
+    {
+     "n": "test/release-linux-780",
+     "at": "2026-11-17T19:08:11Z"
+    },
+    {
+     "n": "test/import-metadata-785",
+     "at": "2026-11-13T16:12:27Z"
+    },
+    {
+     "n": "test/catalog-review-788",
+     "at": "2026-11-13T07:13:20Z"
+    }
+   ],
+   "total": 9,
+   "release": {
+    "tag": "horizon-c666da0",
+    "at": "2026-12-23T15:08:07Z"
+   },
+   "commits": [
+    {
+     "id": "09e793c8cd",
+     "at": "2026-12-23T15:15:13Z",
+     "msg": "Merge pull request #31 from SlimefunNewHorizons/dev",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "4b56338f41",
+     "at": "2026-12-23T15:10:51Z",
+     "msg": "feat(horizon): serve the engine from the organization and keep the installed copy verified",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "cc1533151c",
+     "at": "2026-12-22T13:45:10Z",
+     "msg": "feat(horizon): bundle verified native engine packages in installers",
+     "by": "DrgX89",
+     "in": "main"
+    },
+    {
+     "id": "719b7e1898",
+     "at": "2026-12-02T11:42:55Z",
+     "msg": "Merge pull request #17 from SlimefunNewHorizons/chore/crates-heredados",
+     "by": "saorisre[bot]",
+     "in": "main"
+    },
+    {
+     "id": "c48f82972f",
+     "at": "2026-12-01T21:13:00Z",
+     "msg": "fix(mc): clean up Rust mods loader when disabled and handle Horizon 404 (#29)",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "8a0b57a995",
+     "at": "2026-12-01T18:42:23Z",
+     "msg": "chore: merge main into chore/crates-heredados and resolve conflicts",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "7515df2be2",
+     "at": "2026-12-01T18:39:34Z",
+     "msg": "Merge pull request #8 from SlimefunNewHorizons/test/release-linux-780",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "562fea07c9",
+     "at": "2026-12-01T01:48:43Z",
+     "msg": "Merge pull request #28 from SlimefunNewHorizons/rust-mods",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "9e9c92ca04",
+     "at": "2026-12-01T01:20:34Z",
+     "msg": "test: count the create-rust preset when the catalog file is created",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "3d886793ff",
+     "at": "2026-12-01T00:56:39Z",
+     "msg": "test: los conteos de presets suman create-rust (4 presets)",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "184fbfceeb",
+     "at": "2026-12-01T00:50:37Z",
+     "msg": "fix: el preset create-rust lleva loader_version (campo nuevo de main)",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "3dd5e029a1",
+     "at": "2026-12-01T00:49:37Z",
+     "msg": "Merge remote-tracking branch 'origin/main' into rust-mods",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "943a4f334e",
+     "at": "2026-12-01T00:38:28Z",
+     "msg": "ci: run tauri build so release build failures show before tagging",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "7c8fb4aab0",
+     "at": "2026-12-01T00:22:30Z",
+     "msg": "docs(changelog): restore LF line endings",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "113d88635f",
+     "at": "2026-12-01T00:22:30Z",
+     "msg": "fix(release): add the root build script that Tauri runs",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "2bf68c8bbe",
+     "at": "2026-12-01T00:13:48Z",
+     "msg": "merge: main en rust-mods; 'Mods en Rust' queda integrado al launcher oficial (nombre, identificador, versión y auto-actualización de main; sin servidor embebido de Fused con mods Rust)",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "3ad13529b1",
+     "at": "2026-11-30T23:56:16Z",
+     "msg": "feat: el cliente de 'Mods en Rust' usa Fabric 26.2 con el Drakes Rust Loader (copia el loader a mods/ y los mods Rust a rustmods/)",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "3543c2df2c",
+     "at": "2026-11-30T21:43:03Z",
+     "msg": "Motor nativo (Horizon/DrakesRust) en Windows, pruebas multiplataforma y release por CI",
+     "by": "DrgX89",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "MultiverseGambling",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-23T13:21:13Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "4549a8c4b8",
+     "at": "2026-12-23T13:21:13Z",
+     "msg": "Merge pull request #3 from SlimefunNewHorizons/dev",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "d1384cbc13",
+     "at": "2026-12-23T13:18:00Z",
+     "msg": "ci: use the organization's shared build and security checks",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "714a46b7a4",
+     "at": "2026-12-23T13:06:33Z",
+     "msg": "Merge pull request #2 from SlimefunNewHorizons/dev",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "56a426fde3",
+     "at": "2026-12-21T14:12:03Z",
+     "msg": "chore(i18n): rename the casino to Game Hall in player texts",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "6c34846917",
+     "at": "2026-12-05T22:46:03Z",
+     "msg": "fix(games): lock horse race and colour roulette picks once started",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "d158a1d71c",
+     "at": "2026-11-30T21:51:22Z",
+     "msg": "fix(games): drop the \"against the house\" button from solo games",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "a27acb6d79",
+     "at": "2026-11-30T17:58:25Z",
+     "msg": "ci(modrinth): icon, Modrinth-only description and real review submission",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "9181276156",
+     "at": "2026-11-30T17:44:12Z",
+     "msg": "ci(modrinth): publish every pom version Modrinth lacks, release 1.0.0",
+     "by": "Chagui68",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "DrakeInfinityLib",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-23T13:14:55Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "3cc4841893",
+     "at": "2026-12-23T13:14:55Z",
+     "msg": "Merge pull request #1 from SlimefunNewHorizons/dev",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "09d66730bf",
+     "at": "2026-12-23T13:00:00Z",
+     "msg": "ci: use the organization's shared build and security checks",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "S-PlayerWarps-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "dev",
+     "at": "2026-12-16T17:48:03Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-24T20:37:47Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.1",
+    "at": "2026-11-05T01:28:46Z"
+   },
+   "commits": [
+    {
+     "id": "d7d8fb28f0",
+     "at": "2026-12-16T17:48:03Z",
+     "msg": "Enforce fail-closed modality isolation and exclude spawnwarps from survival",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    }
+   ]
+  },
+  {
+   "name": "EnderCarryOn",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-23T12:52:43Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "vdevelopment",
+    "at": "2026-12-01T18:47:48Z"
+   },
+   "commits": [
+    {
+     "id": "ecb98e9928",
+     "at": "2026-12-23T12:52:43Z",
+     "msg": "ci: load the runtime dependency in the server compatibility test",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "e1cdfaf6e9",
+     "at": "2026-12-01T18:45:10Z",
+     "msg": "Merge pull request #6 from SlimefunNewHorizons/fix/carried-entity-nbt-884",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "33d92b8370",
+     "at": "2026-12-01T07:26:13Z",
+     "msg": "chore: bump the actions-all group with 3 updates (#7)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "ElectricSpawners-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-23T12:52:53Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:44:52Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "6da76aa860",
+     "at": "2026-12-23T12:52:53Z",
+     "msg": "ci: use a valid Dependabot file with version updates off",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "dfcf9927c0",
+     "at": "2026-12-03T23:35:25Z",
+     "msg": "ci: standardize org ci.yml and dependabot.yml on port-26x",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "2824cd00f6",
+     "at": "2026-12-02T23:29:13Z",
+     "msg": "build: migrate deprecated repo.codemc.org URL to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "AdvancedTech-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-23T12:52:50Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-12-21T23:09:53Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-10-14T04:36:47Z"
+   },
+   "commits": [
+    {
+     "id": "fec27b4209",
+     "at": "2026-12-23T12:52:50Z",
+     "msg": "ci: use a valid Dependabot file with version updates off",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "65d5d44a6d",
+     "at": "2026-12-21T23:09:53Z",
+     "msg": "chore(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "247771d66d",
+     "at": "2026-12-03T03:41:34Z",
+     "msg": "ci: sincronizar workflows reutilizables y dependabot desde main en port-26x",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "4c04d99fc4",
+     "at": "2026-12-02T23:29:05Z",
+     "msg": "build: migrate deprecated repo.codemc.org URL to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "a033ead64c",
+     "at": "2026-12-02T11:25:14Z",
+     "msg": "docs: sync credits block and upstream attribution from main",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "InvSwitcher-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "dev",
+     "at": "2026-12-22T11:19:01Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-30T16:36:35Z"
+    }
+   ],
+   "total": 3,
+   "release": {
+    "tag": "build-20261122-8f0733c",
+    "at": "2026-11-22T03:17:31Z"
+   },
+   "commits": [
+    {
+     "id": "1672534bde",
+     "at": "2026-12-22T11:19:01Z",
+     "msg": "Merge pull request #2 from SlimefunNewHorizons/feat/inherit-world-groups",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "8ca3626a75",
+     "at": "2026-12-22T01:31:10Z",
+     "msg": "feat: add @inherit world-groups for cross-modality worlds",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "f24576431e",
+     "at": "2026-12-16T17:48:08Z",
+     "msg": "Add fail-closed unknown-world option to InvEconomy",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    }
+   ]
+  },
+  {
+   "name": "Better-Nuclear-Generator-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T23:09:58Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-02T23:29:07Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "0552b2bd6e",
+     "at": "2026-12-21T23:09:58Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "2bc77f6cab",
+     "at": "2026-12-02T23:29:07Z",
+     "msg": "build: migrate deprecated repo.codemc.org URL to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "Coronalis-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T23:09:47Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-02T23:29:10Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "vUNOFFICIAL",
+    "at": "2026-10-14T04:35:22Z"
+   },
+   "commits": [
+    {
+     "id": "5cdcaab343",
+     "at": "2026-12-21T23:09:47Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "19de6a2185",
+     "at": "2026-12-02T23:29:10Z",
+     "msg": "build: migrate deprecated repo.codemc.org URL to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "RykenSlimeCustomizer-EN-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T23:09:42Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T04:28:56Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "bc9278d98d",
+     "at": "2026-12-21T23:09:42Z",
+     "msg": "chore(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#7)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "05b9935b85",
+     "at": "2026-12-03T04:28:56Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "FN-FAL-s-Amplifications-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T23:09:37Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "040fc198e2",
+     "at": "2026-12-21T23:09:37Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "427fb5aff7",
+     "at": "2026-12-03T10:28:29Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "1e1faf356b",
+     "at": "2026-12-02T17:37:28Z",
+     "msg": "docs: add standard DrakesCraft community banner to README",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "a3e88f3234",
+     "at": "2026-12-02T03:05:13Z",
+     "msg": "build(deps): bump com.google.guava:guava from 33.6.0-jre to 33.7.2-jre (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "ExtraTools-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T23:09:31Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T01:34:45Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.2",
+    "at": "2026-10-14T04:35:35Z"
+   },
+   "commits": [
+    {
+     "id": "bfd28a4d88",
+     "at": "2026-12-21T23:09:31Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "7bab962749",
+     "at": "2026-12-03T01:34:45Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "1bf33e4996",
+     "at": "2026-12-02T03:35:17Z",
+     "msg": "build(deps): bump com.google.guava:guava from 33.6.0-jre to 33.7.2-jre (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SMG-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T23:09:24Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T02:32:18Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-10-14T04:38:28Z"
+   },
+   "commits": [
+    {
+     "id": "559ae06c9d",
+     "at": "2026-12-21T23:09:24Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#7)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "469357e3c4",
+     "at": "2026-12-03T02:32:18Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "276720816c",
+     "at": "2026-12-02T03:45:16Z",
+     "msg": "build(deps): bump com.google.guava:guava from 33.6.0-jre to 33.7.2-jre (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SlimeChem-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T02:34:40Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:36:48Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.21-Drake-v7",
+    "at": "2026-10-14T04:36:48Z"
+   },
+   "commits": [
+    {
+     "id": "f1298735af",
+     "at": "2026-12-03T02:34:40Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "SimpleUtils-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T23:09:14Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T02:32:49Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "vMODIFIED",
+    "at": "2026-10-14T04:37:31Z"
+   },
+   "commits": [
+    {
+     "id": "1558659fe3",
+     "at": "2026-12-21T23:09:14Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "d63590a081",
+     "at": "2026-12-03T02:32:49Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "8ccf35728a",
+     "at": "2026-12-02T03:25:27Z",
+     "msg": "build(deps): bump com.google.guava:guava from 33.6.0-jre to 33.7.2-jre (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "LiteXpansion-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T23:09:08Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T20:36:26Z"
+    },
+    {
+     "n": "ci/publish-blob",
+     "at": "2026-11-24T13:25:27Z"
+    }
+   ],
+   "total": 4,
+   "release": {
+    "tag": "v1.21-Drake-v2",
+    "at": "2026-10-14T04:37:55Z"
+   },
+   "commits": [
+    {
+     "id": "04e3675977",
+     "at": "2026-12-21T23:09:08Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#7)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "6b1691658b",
+     "at": "2026-12-03T20:36:26Z",
+     "msg": "fix(machines): persist MassFabricator and Recycler progress in BlockStorage and refund scrap on break",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "29187c79d4",
+     "at": "2026-12-03T07:31:10Z",
+     "msg": "build: use repo.codemc.io because repo.codemc.org no longer resolves",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "FlowerPower-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T23:09:03Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T01:34:48Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-10-14T04:37:32Z"
+   },
+   "commits": [
+    {
+     "id": "3837d93be9",
+     "at": "2026-12-21T23:09:03Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "07c7f42d01",
+     "at": "2026-12-03T01:34:48Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "a53afd9132",
+     "at": "2026-12-02T03:25:20Z",
+     "msg": "build(deps): bump com.google.guava:guava from 33.6.0-jre to 33.7.2-jre (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "WorldEditSlimefun-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T22:59:58Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T04:31:00Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "10",
+    "at": "2026-11-22T11:19:25Z"
+   },
+   "commits": [
+    {
+     "id": "c8f15a495e",
+     "at": "2026-12-21T22:59:58Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "79ffec952d",
+     "at": "2026-12-03T04:31:00Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "6f85734386",
+     "at": "2026-12-02T03:15:19Z",
+     "msg": "build(deps): bump com.google.guava:guava from 33.6.0-jre to 33.7.2-jre (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SmallSpace-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T22:59:51Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T04:29:36Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "vMODED",
+    "at": "2026-10-14T04:34:13Z"
+   },
+   "commits": [
+    {
+     "id": "283a194512",
+     "at": "2026-12-21T22:59:51Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "593b5a8bee",
+     "at": "2026-12-03T04:29:36Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "SlimeHUD-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T22:59:45Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T02:35:51Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.3.1",
+    "at": "2026-10-14T04:36:53Z"
+   },
+   "commits": [
+    {
+     "id": "dcc81a95e3",
+     "at": "2026-12-21T22:59:45Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "2361dba3a2",
+     "at": "2026-12-03T02:35:51Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "Geyser-Slimefun-Heads-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T22:59:38Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T01:34:50Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.2",
+    "at": "2026-10-14T04:37:12Z"
+   },
+   "commits": [
+    {
+     "id": "1e1336fc65",
+     "at": "2026-12-21T22:59:38Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "d592dc6961",
+     "at": "2026-12-03T01:34:50Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "59af3090c1",
+     "at": "2026-12-02T03:55:27Z",
+     "msg": "build(deps): bump com.google.guava:guava from 33.6.0-jre to 33.7.2-jre (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Liquid-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T22:59:31Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "vUNOFFICIAL",
+    "at": "2026-10-14T04:35:40Z"
+   },
+   "commits": [
+    {
+     "id": "cdd55b0855",
+     "at": "2026-12-21T22:59:31Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#7)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "68a7860d15",
+     "at": "2026-12-03T10:30:22Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Slimefun-Disc-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T22:59:21Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T04:29:06Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.5.DEV",
+    "at": "2026-10-14T04:38:23Z"
+   },
+   "commits": [
+    {
+     "id": "dda307f2e5",
+     "at": "2026-12-21T22:59:21Z",
+     "msg": "chore(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "f3c1c07d9c",
+     "at": "2026-12-03T04:29:06Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "b9bb75d96f",
+     "at": "2026-12-02T03:55:20Z",
+     "msg": "chore(deps): bump com.google.guava:guava from 33.6.0-jre to 33.7.2-jre (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "TranscEndence-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T22:59:16Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T04:30:43Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "9fcd83d95b",
+     "at": "2026-12-21T22:59:16Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#6)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "698034f12e",
+     "at": "2026-12-03T04:30:43Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "b486558746",
+     "at": "2026-12-02T03:45:22Z",
+     "msg": "build(deps): bump com.google.guava:guava from 33.6.0-jre to 33.7.2-jre (#5)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SlimeFrame-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T22:59:10Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T02:35:29Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.7.0",
+    "at": "2026-09-26T03:16:12Z"
+   },
+   "commits": [
+    {
+     "id": "f664a033f3",
+     "at": "2026-12-21T22:59:10Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#8)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "6737151410",
+     "at": "2026-12-03T02:35:29Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "d482726fbb",
+     "at": "2026-12-02T03:25:33Z",
+     "msg": "build(deps): bump com.google.guava:guava from 33.6.0-jre to 33.7.2-jre (#7)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Supreme-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-21T22:59:00Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T08:29:49Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.21.11-Drake.1",
+    "at": "2026-10-14T04:39:03Z"
+   },
+   "commits": [
+    {
+     "id": "77950f8763",
+     "at": "2026-12-21T22:59:00Z",
+     "msg": "build(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.3 to 5.6.4 (#9)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "a83c8ffcb9",
+     "at": "2026-12-03T08:29:49Z",
+     "msg": "build: use repo.codemc.io in vendored build-parent",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "39c0c4daf7",
+     "at": "2026-12-03T04:30:25Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "9a896139ba",
+     "at": "2026-12-01T20:26:13Z",
+     "msg": "fix(core-fabricator): refund aborted materials into their own slots (#7)",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "4f24040114",
+     "at": "2026-12-01T20:26:08Z",
+     "msg": "fix(core-fabricator): refund aborted materials into their own slots (#8)",
+     "by": "Chagui68",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "CrazyAuctions",
+   "main": "main",
+   "branches": [
+    {
+     "n": "dev",
+     "at": "2026-12-16T19:06:48Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T20:15:41Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "c0959e3bce",
+     "at": "2026-12-16T19:06:48Z",
+     "msg": "feat(markets): add onechunk, towny, clasico worlds and denied-worlds",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    }
+   ]
+  },
+  {
+   "name": "EssentialsX-Drake",
+   "main": "fix/chat-processing-cache-race",
+   "branches": [
+    {
+     "n": "dev",
+     "at": "2026-12-16T18:29:07Z"
+    },
+    {
+     "n": "fix/chat-processing-cache-race",
+     "at": "2026-11-24T20:38:04Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "6d300a3c70",
+     "at": "2026-12-16T18:29:07Z",
+     "msg": "feat(homes): map towny* worlds to towny modality",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "c946ac513c",
+     "at": "2026-12-16T18:18:09Z",
+     "msg": "Remove unrequested Towny branch and keep OneChunk modality isolation",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    },
+    {
+     "id": "ec3ac012b5",
+     "at": "2026-12-16T18:10:52Z",
+     "msg": "Isolate /home, /sethome, /delhome, and /homes per game modality",
+     "by": "JackStar6677-1",
+     "in": "dev"
+    }
+   ]
+  },
+  {
+   "name": "DrakesVIPPlusPlus",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-26T07:28:33Z"
+    },
+    {
+     "n": "dev",
+     "at": "2026-11-26T07:28:33Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-24T16:39:44Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "AxGraves-Drakes",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-16T12:11:08Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-26T07:28:57Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "4af1b3148a",
+     "at": "2026-12-16T12:11:08Z",
+     "msg": "Merge pull request #1 from SlimefunNewHorizons/sync/upstream-1.33.0-20261214",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "31f2899d8e",
+     "at": "2026-12-14T06:13:41Z",
+     "msg": "chore(upstream): sync AxGraves 1.33.0 (clampLocation debug logging), keep void-relocation",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "97e72ddfb7",
+     "at": "2026-12-02T12:32:20Z",
+     "msg": "docs: sync credits block and upstream attribution from main",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "BentoBox-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-16T12:11:04Z"
+    },
+    {
+     "n": "fix/blueprints-race-20261209",
+     "at": "2026-12-09T03:53:41Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:46:39Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": [
+    {
+     "id": "e8b215ce50",
+     "at": "2026-12-16T12:11:04Z",
+     "msg": "Merge pull request #1 from SlimefunNewHorizons/sync/upstream-3.26.0-20261214",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "d093203d94",
+     "at": "2026-12-14T06:25:09Z",
+     "msg": "chore(upstream): merge BentoBox develop (3.26.0) into the 26.2 Drake line",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "e327f8ab84",
+     "at": "2026-12-09T03:53:41Z",
+     "msg": "fix(blueprints): make the blueprint loading tracker thread-safe",
+     "by": "JackStar6677-1",
+     "in": "fix/blueprints-race-20261209"
+    },
+    {
+     "id": "ce9170128b",
+     "at": "2026-12-03T23:36:07Z",
+     "msg": "build: migrate repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "fix/blueprints-race-20261209"
+    }
+   ]
+  },
+  {
+   "name": "saori-tactical",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-07T14:22:18Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "dbdd250fa0",
+     "at": "2026-12-07T14:22:18Z",
+     "msg": "feat(llm): support all 3 local Amazon Ergo weight tiers (MXFP4, MXFP8, BF16)",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "b8261b7b61",
+     "at": "2026-12-07T14:18:42Z",
+     "msg": "feat(llm): add remote Amazon Ergo backend support (Bedrock and OpenAI-compatible API)",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "9a01a85cb9",
+     "at": "2026-12-07T14:13:22Z",
+     "msg": "docs(readme): translate README to English",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Inventory-Rollback-Plus",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-03T15:30:39Z"
+    }
+   ],
+   "total": 4,
+   "release": null,
+   "commits": [
+    {
+     "id": "fa27a36674",
+     "at": "2026-12-03T15:30:39Z",
+     "msg": "build(deps): migrate CodeMC Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "WorldwideChat",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-04T19:10:10Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "5f5c7f4e93",
+     "at": "2026-12-04T19:10:10Z",
+     "msg": "ci: run org-ci on Java 25 and exclude StorageSyncTest",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "7101112f5d",
+     "at": "2026-12-04T19:08:45Z",
+     "msg": "Merge pull request #3 from SlimefunNewHorizons/dev",
+     "by": "saorisre[bot]",
+     "in": "main"
+    },
+    {
+     "id": "ab1cdd916e",
+     "at": "2026-12-03T15:43:47Z",
+     "msg": "build(deps): migrate CodeMC Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "cc56c45bb8",
+     "at": "2026-12-03T09:32:12Z",
+     "msg": "build: use repo.codemc.io because repo.codemc.org no longer resolves",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "27b9aa231a",
+     "at": "2026-12-01T18:48:55Z",
+     "msg": "ci: skip Docker-backed storage suites in org-ci and isolate concurrency group",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "MiniBlocks-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T22:40:07Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:45:02Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": [
+    {
+     "id": "74fbbf0c8a",
+     "at": "2026-12-03T22:40:07Z",
+     "msg": "fix(machines): persist AbstractMachineBlock state and refund consumed inputs on break",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "FoxyMachines-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T21:32:16Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-26T08:25:25Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "32e9bb12a9",
+     "at": "2026-12-03T21:32:16Z",
+     "msg": "fix(machines): persist in-flight recipes to BlockStorage and refund on break",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "14d1d51e5c",
+     "at": "2026-12-02T22:29:09Z",
+     "msg": "build: migrate CodeMC Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "SaneCrafting-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T15:27:40Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-12-03T07:31:45Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v0.1",
+    "at": "2026-10-14T04:37:19Z"
+   },
+   "commits": [
+    {
+     "id": "38c29d9ce0",
+     "at": "2026-12-03T15:27:40Z",
+     "msg": "build(deps): migrate CodeMC Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "530cfc6c34",
+     "at": "2026-12-03T14:33:44Z",
+     "msg": "perf(recipes): time-budget recipe registration and skip existing on startup catch-up pass",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "5843a6578e",
+     "at": "2026-12-03T07:31:45Z",
+     "msg": "build: use repo.codemc.io because repo.codemc.org no longer resolves",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "d451a7f9f5",
+     "at": "2026-12-01T11:07:10Z",
+     "msg": "chore(deps): bump the actions-all group with 3 updates (#21)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "NetworksExpansion-Igdrassil",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-12-03T13:35:59Z"
+    },
+    {
+     "n": "integracion/drake",
+     "at": "2026-11-03T17:16:54Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v2.1.113",
+    "at": "2026-10-13T20:58:37Z"
+   },
+   "commits": [
+    {
+     "id": "9b30b5a414",
+     "at": "2026-12-03T13:35:59Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "master"
+    }
+   ]
+  },
+  {
+   "name": "NetworksExpansion",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-12-03T12:36:10Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v2.1.118",
+    "at": "2026-10-13T20:55:46Z"
+   },
+   "commits": [
+    {
+     "id": "1a56a9668d",
+     "at": "2026-12-03T12:36:10Z",
+     "msg": "chore(build): migrate CodeMC repository URL from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "master"
+    }
+   ]
+  },
+  {
+   "name": "DynaTech-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T12:29:18Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-12-01T12:42:08Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.21-Drake-v7",
+    "at": "2026-10-14T04:34:56Z"
+   },
+   "commits": [
+    {
+     "id": "f36298e928",
+     "at": "2026-12-03T12:29:18Z",
+     "msg": "chore(build): migrate bstats-repo URL from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "5de36b1d59",
+     "at": "2026-12-01T12:42:08Z",
+     "msg": "chore: bump the maven-prod group with 8 updates (#17)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "maven-repo",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-03T12:29:15Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "b8c4ab0326",
+     "at": "2026-12-03T12:29:15Z",
+     "msg": "fix(gastronomicon): align POM SHA-1/MD5 checksums after LF normalization",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "d07843f095",
+     "at": "2026-12-03T12:27:52Z",
+     "msg": "feat(gastronomicon): publish Gastronomicon-drake 1.21.11-Drake.1-UNIVERSAL-26x-SNAPSHOT from port-26x 59a0fce",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "00bd0d8f89",
+     "at": "2026-11-30T20:04:30Z",
+     "msg": "deploy: SefiLib 0.3.1-Drake-1.21.11 and 0.3.2-Universal-26.x-SNAPSHOT (DisplayGroup growth fix)",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SoundMuffler-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T10:57:25Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:39:32Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "7e614bbb7a",
+     "at": "2026-12-03T10:57:25Z",
+     "msg": "ci: use org reusable verificar and seguridad workflows",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "35930b9708",
+     "at": "2026-12-03T04:30:09Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "SlimefunOreChunks",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T10:30:04Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T20:17:03Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "cd479a7c84",
+     "at": "2026-12-03T10:30:04Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "GlobiaMachines",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T10:29:53Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T20:16:07Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "4fae264a03",
+     "at": "2026-12-03T10:29:53Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "GlobalWarming",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-03T10:28:58Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "00a9bcefb0",
+     "at": "2026-12-03T10:28:58Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SoulJars-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-03T10:27:58Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v1.21-Drake-v1",
+    "at": "2026-10-14T04:37:15Z"
+   },
+   "commits": [
+    {
+     "id": "fbee0001a4",
+     "at": "2026-12-03T10:27:58Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SFCalc-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-03T10:27:47Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "dc4b988ad2",
+     "at": "2026-12-03T10:27:47Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "accca7922a",
+     "at": "2026-12-02T11:25:11Z",
+     "msg": "docs: add standard DrakesCraft community banner to README",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "EcoPower-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-03T10:27:23Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "build-20261014-359ce6e",
+    "at": "2026-10-14T04:36:38Z"
+   },
+   "commits": [
+    {
+     "id": "295a04d0eb",
+     "at": "2026-12-03T10:27:23Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "ChestTerminal-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-03T10:27:08Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "build-20261201-3208678",
+    "at": "2026-12-01T14:55:29Z"
+   },
+   "commits": [
+    {
+     "id": "e804ad7c3a",
+     "at": "2026-12-03T10:27:08Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "d07762006d",
+     "at": "2026-12-01T14:52:56Z",
+     "msg": "chore(deps): bump org.mockito:mockito-core from 5.24.0 to 5.25.0 in the gradle-all group (#30)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    },
+    {
+     "id": "3208678479",
+     "at": "2026-12-01T14:52:47Z",
+     "msg": "chore(deps): bump the maven-prod group with 8 updates (#31)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "BreweryX-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T08:35:30Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:17:10Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "1a77f44fe5",
+     "at": "2026-12-03T08:35:30Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "ExoticGarden-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T07:30:48Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-30T02:12:49Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.3",
+    "at": "2026-10-14T04:36:47Z"
+   },
+   "commits": [
+    {
+     "id": "7810be1e37",
+     "at": "2026-12-03T07:30:48Z",
+     "msg": "build: use repo.codemc.io because repo.codemc.org no longer resolves",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "CrystamaeHistoria-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T07:29:39Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-12-01T07:26:19Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.0.1",
+    "at": "2026-10-14T04:36:20Z"
+   },
+   "commits": [
+    {
+     "id": "fb989ee8a4",
+     "at": "2026-12-03T07:29:39Z",
+     "msg": "build: use repo.codemc.io because repo.codemc.org no longer resolves",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "711fce25eb",
+     "at": "2026-12-01T07:26:19Z",
+     "msg": "chore: bump the actions-all group with 3 updates (#14)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SlimefunWarfare-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T04:29:25Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-26T08:27:42Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.0.0-drake",
+    "at": "2026-10-13T20:31:07Z"
+   },
+   "commits": [
+    {
+     "id": "9d6c0265aa",
+     "at": "2026-12-03T04:29:25Z",
+     "msg": "build: use repo.codemc.io instead of deprecated repo.codemc.org",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "SFMobDrops-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T04:27:32Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-26T08:26:08Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "f9d3661a54",
+     "at": "2026-12-03T04:27:32Z",
+     "msg": "build: update MockBukkit to 4.116.3 and use repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "SlimeCustomizer",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T02:34:56Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T20:18:14Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-10-13T20:31:08Z"
+   },
+   "commits": [
+    {
+     "id": "8b12ffe039",
+     "at": "2026-12-03T02:34:56Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "PrivateStorage",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T01:35:00Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:31:14Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "vUNOFFICIAL",
+    "at": "2026-10-13T20:26:39Z"
+   },
+   "commits": [
+    {
+     "id": "76e6c32ab3",
+     "at": "2026-12-03T01:35:00Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "OneChunk-drake",
+   "main": "develop",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T01:34:57Z"
+    },
+    {
+     "n": "develop",
+     "at": "2026-11-25T01:50:41Z"
+    }
+   ],
+   "total": 4,
+   "release": null,
+   "commits": [
+    {
+     "id": "f033a05057",
+     "at": "2026-12-03T01:34:57Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "MissileWarfare-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T01:34:53Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:27:55Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "build-20261102-b20beb8",
+    "at": "2026-11-02T12:05:06Z"
+   },
+   "commits": [
+    {
+     "id": "77613c5270",
+     "at": "2026-12-03T01:34:53Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "HotbarPets-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-03T01:34:52Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:44:58Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": [
+    {
+     "id": "12ac652288",
+     "at": "2026-12-03T01:34:52Z",
+     "msg": "build: migrate Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "DyedBackpacks-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-02T23:29:12Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:21:19Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "build-20261014-13ee0e5",
+    "at": "2026-10-14T04:32:47Z"
+   },
+   "commits": [
+    {
+     "id": "c318d8b33d",
+     "at": "2026-12-02T23:29:12Z",
+     "msg": "build: migrate deprecated repo.codemc.org URL to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "HeadLimiter-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-02T22:30:10Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:44:56Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "6cf4900569",
+     "at": "2026-12-02T22:30:10Z",
+     "msg": "build: migrate CodeMC Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "ExtraUtils-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-02T22:29:35Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:24:15Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "37df754512",
+     "at": "2026-12-02T22:29:35Z",
+     "msg": "build: migrate CodeMC Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "FluffyMachines-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-02T22:27:39Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T23:44:42Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "10cb5cda43",
+     "at": "2026-12-02T22:27:39Z",
+     "msg": "build: migrate CodeMC Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "d9bd40f13b",
+     "at": "2026-12-01T22:42:27Z",
+     "msg": "fix(barrel): evitar perdida de items por tolvas y salida parcial (#2)",
+     "by": "Chagui68",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "InfinityExpansion-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-02T22:27:12Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:25:57Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "build-20261014-3c010ba",
+    "at": "2026-10-14T04:38:05Z"
+   },
+   "commits": [
+    {
+     "id": "16605c913c",
+     "at": "2026-12-02T22:27:12Z",
+     "msg": "build: migrate CodeMC Maven repository from repo.codemc.org to repo.codemc.io",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "1c300ab3e7",
+     "at": "2026-12-01T21:12:54Z",
+     "msg": "fix(virtual-farm): block hoe and shovel conversion of virtual farms (#3)",
+     "by": "Chagui68",
+     "in": "port-26x"
+    },
+    {
+     "id": "f58cfca8d6",
+     "at": "2026-12-01T20:30:58Z",
+     "msg": "fix(virtual-farm): prevent grass and nylium virtual farms from decaying into dirt",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "AlchimiaVitae-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-12-02T17:37:26Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T20:17:53Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "4d5f8ee180",
+     "at": "2026-12-02T17:37:26Z",
+     "msg": "docs: sync credits block and upstream attribution from main",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "drakescraft-datapack",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-02T15:41:50Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "429b362327",
+     "at": "2026-12-02T15:41:50Z",
+     "msg": "fix(svm-filtro): guard svm_ep:furnace_smelt against non-smeltable and Bukkit items",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "411a70b203",
+     "at": "2026-12-02T11:46:17Z",
+     "msg": "Merge pull request #1 from SlimefunNewHorizons/dev",
+     "by": "saorisre[bot]",
+     "in": "main"
+    },
+    {
+     "id": "b8a98f12dd",
+     "at": "2026-12-02T11:43:58Z",
+     "msg": "Merge remote-tracking branch 'origin/main' into dev",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "drakes-slimefun-labs",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-02T11:57:13Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "resourcepack-20261111-fcb9795",
+    "at": "2026-11-11T16:19:40Z"
+   },
+   "commits": [
+    {
+     "id": "9151a5dfff",
+     "at": "2026-12-02T11:57:13Z",
+     "msg": "ci: remove org-release workflow from legacy archive repo",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "bdaa71d402",
+     "at": "2026-12-02T11:50:55Z",
+     "msg": "Merge pull request #57 from SlimefunNewHorizons/fix/gradle-wrapper",
+     "by": "saorisre[bot]",
+     "in": "main"
+    },
+    {
+     "id": "cc993ebed5",
+     "at": "2026-12-01T18:48:05Z",
+     "msg": "ci(gradle): add no-op testClasses task for CodeQL autobuild",
+     "by": "JackStar6677-1",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "SefiLib",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-02T11:47:11Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-30T20:04:01Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "5b18c49bad",
+     "at": "2026-12-02T11:47:11Z",
+     "msg": "ci: remove Paper plugin publicar workflow from SefiLib library",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "b71011f93f",
+     "at": "2026-11-30T20:04:17Z",
+     "msg": "build: pin surefire so the JUnit 5 tests actually run",
+     "by": "JackStar6677-1",
+     "in": "main"
+    },
+    {
+     "id": "fd1ea3b43f",
+     "at": "2026-11-30T20:04:01Z",
+     "msg": "build: pin surefire so the JUnit 5 tests actually run",
+     "by": "JackStar6677-1",
+     "in": "port-26x"
+    },
+    {
+     "id": "7eec5ab0c7",
+     "at": "2026-11-30T20:03:39Z",
+     "msg": "fix(display): stop DisplayGroup child lists from growing without bound (#1)",
+     "by": "Chagui68",
+     "in": "main"
+    },
+    {
+     "id": "8c71a9cc52",
+     "at": "2026-11-30T20:03:34Z",
+     "msg": "fix(display): stop DisplayGroup child lists from growing without bound (26.x) (#2)",
+     "by": "Chagui68",
+     "in": "port-26x"
+    }
+   ]
+  },
+  {
+   "name": "DrakesNanotech",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-02T11:42:50Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "35f6c36cd5",
+     "at": "2026-12-02T11:42:50Z",
+     "msg": "Merge pull request #1 from SlimefunNewHorizons/port-26x",
+     "by": "saorisre[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "DrakesMotd",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-01T20:04:02Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-02-21T06:23:40Z"
+   },
+   "commits": [
+    {
+     "id": "fdb8e2c899",
+     "at": "2026-12-01T20:04:02Z",
+     "msg": "chore: bump the actions-all group with 3 updates (#7)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "DrakesWorlds",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-01T19:33:57Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": [
+    {
+     "id": "33c0f9f527",
+     "at": "2026-12-01T19:33:57Z",
+     "msg": "chore: bump the actions-all group with 3 updates (#7)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "Galactifun2-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-01T08:06:25Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T10:32:17Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": [
+    {
+     "id": "8f63d627e0",
+     "at": "2026-12-01T08:06:25Z",
+     "msg": "chore(deps): bump the actions-all group with 3 updates (#23)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "DrakesRanks",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-01T07:36:13Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-02-21T06:23:43Z"
+   },
+   "commits": [
+    {
+     "id": "354ce1c1df",
+     "at": "2026-12-01T07:36:13Z",
+     "msg": "chore: bump the actions-all group with 3 updates (#9)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "DrakesTab",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-12-01T03:35:41Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-02-21T06:23:46Z"
+   },
+   "commits": [
+    {
+     "id": "e1657fa08f",
+     "at": "2026-12-01T03:35:41Z",
+     "msg": "chore: bump the actions-all group with 3 updates (#9)",
+     "by": "dependabot[bot]",
+     "in": "main"
+    }
+   ]
+  },
+  {
+   "name": "LevelledMobs-Drake",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-30T16:09:50Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Rebar-Drake",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-30T03:29:22Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Pylon-Drake",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-30T03:29:19Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "SlimefunAdvancements",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-30T03:29:12Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:17:11Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "ExtraHeads-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-30T02:44:35Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:44:54Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "slimefun-porting-tools",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-30T01:12:59Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "DiosesDrakes",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T21:44:34Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v0.6.0",
+    "at": "2026-11-05T04:39:00Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "SpiritsUnchained-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T20:18:10Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:17:09Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "DankTech2-Drake",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-29T20:18:08Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:15:39Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "SlimyTreeTaps-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T20:18:06Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:17:14Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "dough-core",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T20:18:02Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:17:40Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Quaptics-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T20:18:00Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:34Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "SfBetterChests-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T20:17:57Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:44Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "EMCTech-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T20:17:55Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:15:43Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "SlimyRepair-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:17:24Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:45:13Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "ObsidianExpansion",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:17:20Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:29:51Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "vPRIVATE",
+    "at": "2026-10-13T20:31:03Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "commons-lang-drake-patched",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T20:17:18Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "VillagerUtil-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:17:16Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:45:17Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "SlimyBees",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:17:07Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:38:58Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "VillagerTrade-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:17:05Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:45:15Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Simple-Storage-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:59Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:45:10Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Slimefun4-Igdrassil",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-29T20:16:57Z"
+    },
+    {
+     "n": "integracion/drake",
+     "at": "2026-11-03T17:16:54Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Obsidian-Armor",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:42Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:29:48Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "RandomExpansion",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T20:16:38Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-24T16:43:08Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "SfChunkInfo-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:36Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:45:08Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Nexcavate",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:33Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:29:20Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "build-20261013-e9be9f4",
+    "at": "2026-10-13T20:26:52Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "MoreResearches-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:27Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:45:04Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "RealisticVillagers",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-29T20:16:25Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v3.3.6.5",
+    "at": "2026-11-09T04:23:24Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "PotionExpansion-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:23Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:45:06Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "NotEnoughAddons",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:19Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:29:24Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "IDreamOfEasy",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:11Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-26T08:25:37Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Magic-8-Ball-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:09Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-29T19:45:00Z"
+    }
+   ],
+   "total": 3,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "GeneticChickengineering-Reborn-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:05Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:25:11Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.1.DEV",
+    "at": "2026-11-16T13:38:53Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "MagicXpansion",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:16:03Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:27:48Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v0.1.0",
+    "at": "2026-11-05T20:09:33Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "DemonicExpansion",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:15:58Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:19:00Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "GuizhanLib",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T20:15:56Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Bump",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T20:15:53Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "InfernalExpansion",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:15:49Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:25:53Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "BreweryMenu",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T20:15:36Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T01:17:07Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "AllSlimeCustomAddons",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-29T20:15:24Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "FastMachines-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T18:14:19Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "RelicsOfCthonia-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T17:15:38Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-26T08:25:54Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Wildernether-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T16:16:18Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "MapJammers-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T16:15:45Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "KinematicCore-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T16:15:41Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "DrakesLabPresence-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T16:15:23Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "SlimefunAdvancements-Igdrassil",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T14:45:21Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "vMODIFIED",
+    "at": "2026-10-13T20:57:31Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "iroh-java",
+   "main": "meower",
+   "branches": [
+    {
+     "n": "meower",
+     "at": "2026-11-29T13:44:02Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "natives-offline1",
+    "at": "2026-10-24T19:38:35Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "PlayerVaultZ-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "port-26x",
+     "at": "2026-11-29T12:14:39Z"
+    },
+    {
+     "n": "main",
+     "at": "2026-11-25T02:09:23Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Networks---Better-Compatibility-Unofficial-",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T11:17:15Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "UltimateGenerators2-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-29T10:32:19Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Slimefun4-1.20.6-Port",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-26T16:10:30Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v4.9-Drake-1.20.6",
+    "at": "2026-04-20T12:37:39Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "JustEnoughGuide-Igdrassil",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-26T16:10:27Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Bump-Igdrassil",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-26T16:10:24Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "SlimefunTranslation-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-26T08:24:50Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Netheopoiesis",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-26T08:24:42Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "vMODIFIED",
+    "at": "2026-10-27T12:04:11Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "MultiverseTinker",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-26T07:29:35Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "DrakesTranslate",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-26T07:29:25Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "CustomItemGenerators-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-26T07:29:21Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Slimefun-Texture-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-26T07:28:57Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v2.5.0",
+    "at": "2026-10-14T04:20:58Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "Galaxyfun-drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-26T07:28:26Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-24T16:36:06Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "SlimeTinker",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-25T12:38:05Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "drakes-labs-autoupdate",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-25T10:14:27Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "InfinityLib-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-25T01:26:19Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "ExcellentEnchants-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-25T01:21:55Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Drugfun",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-25T01:20:20Z"
+    },
+    {
+     "n": "port-26x",
+     "at": "2026-11-24T16:40:21Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Mantle-Unofficial",
+   "main": "1.21.X",
+   "branches": [
+    {
+     "n": "1.21.X",
+     "at": "2026-11-25T01:15:41Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "voice-java-ai",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-25T01:15:36Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "javaai-core",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-25T01:15:33Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "java-chat-ai",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-25T01:15:29Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "YoutubeMusicMachine",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-25T01:15:19Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "IP-Detector",
+   "main": "master",
+   "branches": [
+    {
+     "n": "master",
+     "at": "2026-11-25T01:15:08Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "V.2",
+    "at": "2026-02-04T13:10:07Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "SlimefunNukes",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-25T01:01:13Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "HardcoreSlimefun",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-25T01:00:25Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v1.0",
+    "at": "2026-10-13T20:26:47Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "Denizen-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:41:50Z"
+    }
+   ],
+   "total": 2,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "E4MC-Offline",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:41:14Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v6.2.8",
+    "at": "2026-10-24T22:44:17Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "ImageFrame",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:40:46Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "MusicMP3-Downloader",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:40:14Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "Odysseia-Rust",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:40:09Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v1.1.0",
+    "at": "2026-10-13T20:47:01Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "community",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:39:28Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "drakes-log-audit",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:39:16Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "TerraLense-Drake",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:38:47Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "TinkersConstruct",
+   "main": "1.21.11",
+   "branches": [
+    {
+     "n": "1.21.11",
+     "at": "2026-11-24T20:37:38Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "VanillaPatPat",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:37:07Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v1.0.0",
+    "at": "2026-04-20T15:30:28Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "drakestar-fused",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:36:47Z"
+    },
+    {
+     "n": "dev",
+     "at": "2026-11-24T09:24:52Z"
+    }
+   ],
+   "total": 2,
+   "release": {
+    "tag": "v1.0.0-alpha.4",
+    "at": "2026-11-24T08:40:32Z"
+   },
+   "commits": []
+  },
+  {
+   "name": "Cringle-Bosses",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:36:27Z"
+    }
+   ],
+   "total": 1,
+   "release": null,
+   "commits": []
+  },
+  {
+   "name": "SFPortalGuns-Extension",
+   "main": "main",
+   "branches": [
+    {
+     "n": "main",
+     "at": "2026-11-24T20:29:37Z"
+    }
+   ],
+   "total": 1,
+   "release": {
+    "tag": "v1.1.0",
+    "at": "2026-11-24T18:56:16Z"
+   },
+   "commits": []
+  }
+ ]
+}
