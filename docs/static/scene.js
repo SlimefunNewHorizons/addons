@@ -1,12 +1,52 @@
 // Interactive island of Slimefun machines. All textures are original pixel art painted below.
-import * as T from './three.min.js';
-const stage = document.querySelector('.stage'), canvas = stage.querySelector('canvas'), out = stage.querySelector('output'), chips = stage.querySelector('.chips');
+const stage = document.querySelector('.stage'), canvas = stage && stage.querySelector('canvas'), out = stage && stage.querySelector('output'), chips = stage && stage.querySelector('.chips');
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-let gl;
-try { gl = new T.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch { stage.classList.add('nogl'); }
-if (gl) start();
 
-function start() {
+function hasHardwareWebGL() {
+  try {
+    const probe = document.createElement('canvas');
+    const ctx = probe.getContext('webgl2', { failIfMajorPerformanceCaveat: true }) || probe.getContext('webgl', { failIfMajorPerformanceCaveat: true });
+    if (!ctx) return false;
+    const dbg = ctx.getExtension('WEBGL_debug_renderer_info');
+    const renderer = dbg ? String(ctx.getParameter(dbg.UNMASKED_RENDERER_WEBGL) || '') : '';
+    ctx.getExtension('WEBGL_lose_context')?.loseContext();
+    return !/swiftshader|llvmpipe|software|mesa offscreen|basic render/i.test(renderer);
+  } catch {
+    return false;
+  }
+}
+
+if (stage && canvas && out && chips) {
+  if (still) {
+    stage.classList.add('nogl');
+    out.textContent = '3D island preview paused (reduced motion).';
+  } else if (!hasHardwareWebGL()) {
+    stage.classList.add('nogl');
+    out.textContent = 'Interactive 3D island available with hardware WebGL.';
+  } else {
+    let inView = false, idleReady = false, booted = false;
+    const boot = () => {
+      if (booted || !inView || !idleReady) return;
+      booted = true;
+      import('./three.min.js').then(T => {
+        let gl;
+        try { gl = new T.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); } catch { stage.classList.add('nogl'); return; }
+        start(T, gl);
+      }).catch(() => stage.classList.add('nogl'));
+    };
+    const io = new IntersectionObserver(es => {
+      if (es.at(-1).isIntersecting) { inView = true; io.disconnect(); boot(); }
+    });
+    io.observe(stage);
+    const arm = () => {
+      const go = () => { idleReady = true; boot(); };
+      if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 1500 }); else setTimeout(go, 250);
+    };
+    if (document.readyState === 'complete') arm(); else addEventListener('load', arm, { once: true });
+  }
+}
+
+function start(T, gl) {
   gl.shadowMap.enabled = true; gl.shadowMap.type = T.PCFSoftShadowMap;
   const scene = new T.Scene(), cam = new T.PerspectiveCamera(28, 1, 1, 80), world = new T.Group(); scene.add(world);
   let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
@@ -133,7 +173,7 @@ function start() {
 
   line([[2.7, -4], [4, -4], [4, -2], [5.4, -2]], [glow('#c9fbff', 1.4)], 4, .2, .15, .98);
   scene.add(new T.HemisphereLight('#dff3ff', '#2f5a3a', 1.7));
-  const sun = new T.DirectionalLight('#ffe6bd', 2.7); sun.position.set(-7, 12, 8); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -.002; Object.assign(sun.shadow.camera, { left: -11, right: 11, top: 11, bottom: -11 }); scene.add(sun);
+  const sun = new T.DirectionalLight('#ffe6bd', 2.7); sun.position.set(-7, 12, 8); sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); sun.shadow.bias = -.002; Object.assign(sun.shadow.camera, { left: -11, right: 11, top: 11, bottom: -11 }); scene.add(sun);
   const heat = new T.PointLight('#a6ff5e', 9, 5); heat.position.set(3, 1.9, 1); world.add(heat);
 
   // Selection
@@ -183,9 +223,21 @@ function start() {
     if (chosen) { scene.updateMatrixWorld(); bounds.setFromObject(chosen); bounds.getCenter(outline.position); bounds.getSize(outline.scale).addScalar(.1); outline.visible = true; }
     gl.render(scene, cam);
   }
-  const fit = () => { const w = canvas.clientWidth, h = canvas.clientHeight; gl.setPixelRatio(Math.min(devicePixelRatio, 2)); gl.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); render(0); };
+  const fit = () => { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return; gl.setPixelRatio(Math.min(devicePixelRatio, 1.5)); gl.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); render(0); };
   new ResizeObserver(fit).observe(canvas);
   if (still) return;
-  let visible = true, prev = 0; new IntersectionObserver(e => visible = e.at(-1).isIntersecting).observe(canvas);
-  const loop = t => { if (visible) render(Math.min((t - prev) / 1000, .25)); prev = t; requestAnimationFrame(loop); }; requestAnimationFrame(loop);
+  let visible = true, prev = performance.now(), raf = 0;
+  const loop = t => {
+    raf = 0;
+    if (!visible || document.hidden) return;
+    if (drag || t - prev >= 32) { render(Math.min((t - prev) / 1000, .25)); prev = t; }
+    raf = requestAnimationFrame(loop);
+  };
+  const sync = () => {
+    if (!visible || document.hidden) { if (raf) { cancelAnimationFrame(raf); raf = 0; } }
+    else if (!raf) { prev = performance.now(); raf = requestAnimationFrame(loop); }
+  };
+  new IntersectionObserver(e => { visible = e.at(-1).isIntersecting; sync(); }).observe(canvas);
+  document.addEventListener('visibilitychange', sync);
+  sync();
 }

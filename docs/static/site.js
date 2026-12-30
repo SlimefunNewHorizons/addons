@@ -64,32 +64,56 @@ if (!still) {
     const el = e.target; seen.unobserve(el); el.style.transitionDelay = Math.min(i++, 6) * 60 + 'ms';
     el.classList.replace('pre', 'in'); setTimeout(() => { el.classList.remove('in'); el.style.transitionDelay = ''; }, 1500);
   } }, { rootMargin: '0px 0px -30px' });
-  for (const el of document.querySelectorAll('[data-fade],.card,.guide>h2')) if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('pre'); seen.observe(el); }
+  const below = [...document.querySelectorAll('[data-fade],.card,.guide>h2')].filter(el => el.getBoundingClientRect().top > innerHeight);
+  for (const el of below) { el.classList.add('pre'); seen.observe(el); }
 }
 
 // Background: a slow drifting grid with power pulses that travel along its lines.
-const c = document.getElementById('grid'), x = c.getContext('2d'), S = 56;
-let w, h, mx = -999, my = -999, last = 0, off = 0;
-const pulses = Array.from({ length: 16 }, (_, i) => ({ v: i % 2, line: Math.random() * 40 | 0, p: Math.random(), s: .05 + Math.random() * .09, copper: i % 5 === 0 }));
-const size = () => { const d = Math.min(devicePixelRatio, 1.5); w = innerWidth; h = innerHeight; c.width = w * d; c.height = h * d; x.setTransform(d, 0, 0, d, 0, 0); draw(0); };
-const draw = dt => {
-  off = (off + dt * 9) % S; x.clearRect(0, 0, w, h);
-  if (mx > 0) { x.fillStyle = 'rgba(134,220,85,.09)'; x.fillRect(Math.floor((mx - off) / S) * S + off, Math.floor((my - off) / S) * S + off, S, S); }
-  x.strokeStyle = 'rgba(160,215,150,.1)'; x.lineWidth = 1; x.beginPath();
-  for (let i = off - S; i < w; i += S) { x.moveTo(i, 0); x.lineTo(i, h); }
-  for (let i = off - S; i < h; i += S) { x.moveTo(0, i); x.lineTo(w, i); }
-  x.stroke();
-  for (const q of pulses) {
-    const len = q.v ? h : w, n = Math.ceil((q.v ? w : h) / S);
-    q.p += q.s * dt; if (q.p > 1.15) { q.p = -.05; q.line = Math.random() * n | 0; }
-    const at = (q.line % n) * S + off, pos = q.p * len, rgb = q.copper ? '238,154,92' : '134,220,85';
-    for (let k = 0; k < 9; k++) { x.fillStyle = `rgba(${rgb},${.34 - k * .037})`; const z = pos - k * 9; q.v ? x.fillRect(at - 2, z, 4, 6) : x.fillRect(z, at - 2, 6, 4); }
+const c = document.getElementById('grid'), x = c && c.getContext('2d'), S = 56, TRAIL = 6, STEP = 42;
+if (x) {
+  let w = 0, h = 0, mx = -999, my = -999, last = 0, off = 0, raf = 0, inView = true, started = false;
+  const greenCols = Array.from({ length: TRAIL }, (_, k) => `rgba(134,220,85,${(.32 - k * .05).toFixed(3)})`);
+  const copperCols = Array.from({ length: TRAIL }, (_, k) => `rgba(238,154,92,${(.32 - k * .05).toFixed(3)})`);
+  const pulses = Array.from({ length: 12 }, (_, i) => ({ v: i % 2, line: Math.random() * 40 | 0, p: Math.random(), s: .05 + Math.random() * .09, copper: i % 5 === 0 }));
+  const draw = dt => {
+    off = (off + dt * 9) % S; x.clearRect(0, 0, w, h);
+    if (mx > 0) { x.fillStyle = 'rgba(134,220,85,.09)'; x.fillRect(Math.floor((mx - off) / S) * S + off, Math.floor((my - off) / S) * S + off, S, S); }
+    x.strokeStyle = 'rgba(160,215,150,.1)'; x.lineWidth = 1; x.beginPath();
+    for (let i = off - S; i < w; i += S) { x.moveTo(i, 0); x.lineTo(i, h); }
+    for (let i = off - S; i < h; i += S) { x.moveTo(0, i); x.lineTo(w, i); }
+    x.stroke();
+    for (const q of pulses) {
+      const len = q.v ? h : w, n = Math.max(1, Math.ceil((q.v ? w : h) / S));
+      q.p += q.s * dt; if (q.p > 1.15) { q.p = -.05; q.line = Math.random() * n | 0; }
+      const at = (q.line % n) * S + off, pos = q.p * len, cols = q.copper ? copperCols : greenCols;
+      for (let k = 0; k < TRAIL; k++) { x.fillStyle = cols[k]; const z = pos - k * 10; q.v ? x.fillRect(at - 2, z, 4, 6) : x.fillRect(z, at - 2, 6, 4); }
+    }
+  };
+  const size = () => {
+    if (innerWidth === w && innerHeight === h) return;
+    w = innerWidth; h = innerHeight; c.width = w; c.height = h; draw(0);
+  };
+  addEventListener('resize', size, { passive: true }); size();
+  if (!still) {
+    addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { mx = e.clientX; my = e.clientY; } }, { passive: true });
+    const loop = t => {
+      raf = 0;
+      if (document.hidden || !inView) return;
+      if (t - last >= STEP) { draw(Math.min((t - last) / 1000, .1)); last = t; }
+      raf = requestAnimationFrame(loop);
+    };
+    const sync = () => {
+      if (!started) return;
+      if (document.hidden || !inView) { if (raf) { cancelAnimationFrame(raf); raf = 0; } }
+      else if (!raf) { last = performance.now(); raf = requestAnimationFrame(loop); }
+    };
+    document.addEventListener('visibilitychange', sync);
+    new IntersectionObserver(es => { inView = es.at(-1).isIntersecting; sync(); }).observe(c);
+    const kick = () => {
+      const go = () => { started = true; sync(); };
+      if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 1500 }); else setTimeout(go, 300);
+    };
+    if (document.readyState === 'complete') kick(); else addEventListener('load', kick, { once: true });
   }
-};
-addEventListener('resize', size); size();
-if (!still) {
-  addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { mx = e.clientX; my = e.clientY; } }, { passive: true });
-  const loop = t => { if (t - last > 30) { draw(Math.min((t - last) / 1000, .1)); last = t; } requestAnimationFrame(loop); };
-  requestAnimationFrame(loop);
 }
 }
