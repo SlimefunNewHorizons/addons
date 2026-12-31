@@ -29,7 +29,7 @@ nav a{background:linear-gradient(var(--slime),var(--slime)) 0 100%/0 3px no-repe
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .btn{display:inline-block;background:var(--slime);color:#0d2110;padding:12px 20px;text-decoration:none;font-weight:700;border:3px solid;border-color:#c4f6a4 #42802a #42802a #c4f6a4;transition:transform .12s,filter .12s}.btn:hover{filter:brightness(1.1);transform:translateY(-2px)}.btn:active{transform:translateY(2px);border-color:#42802a #c4f6a4 #c4f6a4 #42802a}
 .btn.alt{background:#1b3a28;color:var(--text);border-color:#4d7a5a #0b1a11 #0b1a11 #4d7a5a}.panel .btn{color:#0d2110}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px 48px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px}.cols>div:not(.panel){background:rgba(20,46,32,.9);border:3px solid;border-color:#3f6e4e #0b1a11 #0b1a11 #3f6e4e;padding:20px 22px;box-shadow:0 8px 0 -4px #0a1811}.cols>div:not(.panel) h2,.cols>div:not(.panel) h3{margin-top:0;color:var(--slime)}.cols>div:not(.panel) p:last-child{margin-bottom:0}
 .big{font:600 clamp(2.6rem,7vw,4.6rem)/1 Pixelify,monospace;color:var(--slime);margin:0 0 8px}
 .meter{height:20px;background:var(--deep);border:3px solid #3c6549;margin:4px 0 14px}.meter i{display:block;height:100%;background:repeating-linear-gradient(90deg,var(--slime) 0 12px,#6cc13f 12px 16px);transform-origin:left;transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
 .pre .meter i{transform:scaleX(0)}
