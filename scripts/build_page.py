@@ -66,31 +66,44 @@ def credit(a):
 def license_of(a):
     return esc(licenses.get(a["repo"], {}).get("license") or "Own terms, see source")
 
+def fmt_size(n):
+    return f"{n / 1024:.1f} KB" if n < 1048576 else f"{n / 1048576:.2f} MB"
+
 def card(a):
-    (cls, text), need = state(a), needs(a)
+    (cls, text), need, b = state(a), needs(a), mirror[a["key"]]["builds"][0]
     q = esc(" ".join((a["name"], a["text"], a["author"] or "", a["category"])).lower())
     return (f'<article class="card panel" data-q="{q}" data-c="{esc(a["category"])}" data-s="{int(cls == "ok")}"><div class="name">{cube(a["category"])}<h3><a href="addon/{slug(a)}.html">{esc(a["name"])}</a></h3></div>'
             f'<p>{esc(a["text"])}</p><div class="state {cls}">{esc(text)}</div><div class="meta">{credit(a)}<br>License: {license_of(a)}' + (f"<br>Needs: {need}" if need else "") + '</div>'
-            f'<div class="links"><a href="{file_url(mirror[a["key"]]["builds"][0])}">Download</a><a href="addon/{slug(a)}.html">Versions</a><a href="https://github.com/SlimefunNewHorizons/{esc(a["repo"])}">GitHub</a></div></article>')
+            f'<div class="links"><a href="{file_url(b)}" aria-label="Download {esc(a["name"])} {esc(b["version"])}">Download</a><a href="addon/{slug(a)}.html">Versions</a><a href="https://github.com/SlimefunNewHorizons/{esc(a["repo"])}">GitHub</a></div></article>')
 
 def change(b, repo):
     commit = f'<br><a href="{repo}/commit/{esc(b["commit"])}">Commit {esc(b["commit"][:7])}</a>' if re.fullmatch(r"[0-9a-f]{7,40}", b["commit"] or "") else ""
     return (esc(b["note"]) or "No notes for this file") + commit
+
+def build_row(a, x, repo):
+    ref_parts = [f'build #{x["id"]}' if x.get("id") else "", esc(x["channel"]) if x.get("channel") else ""]
+    ref = " · ".join(p for p in ref_parts if p)
+    ref_html = f' <span class="meta">({ref})</span>' if ref else ""
+    sha_html = f'<br><span class="meta">SHA-256: <code title="{esc(x["sha256"])}">{esc(x["sha256"][:12])}</code></span>' if x.get("sha256") else ""
+    return f'<tr><td>{esc(x["version"])}{ref_html}<br><span class="meta">{x["date"]}</span></td><td>{change(x, repo)}{sha_html}</td><td><a href="{file_url(x)}" aria-label="Download {esc(a["name"])} {esc(x["version"])} ({x["date"]})">Download</a><br><span class="meta">{fmt_size(x["size"])}</span></td></tr>'
 
 def detail(a):
     m, (cls, text) = mirror[a["key"]], state(a)
     b, repo, errors = m["builds"][0], "https://github.com/SlimefunNewHorizons/" + esc(a["repo"]), results.get(a["key"].lower(), {}).get("errors", [])
     warning = ""
     if cls == "warn":
-        warning = f'<div class="note"><p><b>This file failed our clean server test on {boot["date"]}.</b> It may work next to other plugins that carry the missing part. The log said:</p><p><code>{esc(errors[-1])}</code></p></div>'
-    rows = "".join(f'<tr><td>{esc(x["version"])}<br><span class="meta">{x["date"]}</span></td><td>{change(x, repo)}</td><td><a href="{file_url(x)}">Download</a><br><span class="meta">{x["size"] / 1048576:.1f} MB</span></td></tr>' for x in m["builds"])
+        err_html = f'<p><code>{esc(errors[-1])}</code></p>' if errors else ""
+        warning = f'<div class="note" role="alert"><p><b>Warning: this addon failed our clean server test on {boot["date"]}.</b> It may work next to other plugins that carry the missing part. The log said:</p>{err_html}</div>'
+    elif cls == "" and text == "Not tested on a clean server":
+        warning = '<div class="note" role="note"><p><b>Untested on a clean server.</b> This addon has not been verified in our automated clean-server startup test yet. Back up your server before installing it.</p></div>'
+    rows = "".join(build_row(a, x, repo) for x in m["builds"])
     facts = [("Works with", f"Minecraft {MC}, Java {b['java']} or newer"), ("Needs", needs(a, "../") or "Nothing else"), ("Clean server test", f'<span class="{cls}">{esc(text)}</span>'),
              ("Author", esc(a["author"]) or "See the source"), ("License", license_of(a))]
     if m["commands"]:
         facts.append(("Commands", " ".join(f"<code>/{esc(c)}</code>" for c in m["commands"][:12])))
     links = f'<a href="{repo}">Source code</a>' + f'<a href="../report.html#addon={slug(a)}">Report a bug</a>' + (f'<a href="https://slimefunnewhorizons.github.io/{esc(a["repo"])}/">Its own website</a>' if licenses.get(a["repo"], {}).get("site") else "")
     return (f'<div class="top"><p><a href="../addons.html">All addons</a></p><div class="title">{cube(a["category"])}<h1>{esc(a["name"])}</h1></div><p style="font-size:1.15rem;margin-top:16px">{esc(a["text"])}</p>'
-            f'<div class="btns"><a class="btn" href="{file_url(b)}">Download {b["size"] / 1048576:.1f} MB</a><a class="btn alt" href="../islands.html#{slug(a)}">Visit its island</a></div>{warning}<div class="split"><div><h2>Versions</h2><div class="scroll"><table><thead><tr><th>Version</th><th>What changed</th><th>File</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'{warning}<div class="btns"><a class="btn" href="{file_url(b)}" aria-label="Download {esc(a["name"])} {esc(b["version"])}">Download {fmt_size(b["size"])}</a><a class="btn alt" href="../islands.html#{slug(a)}">Visit its island</a></div><div class="split"><div><h2>Versions</h2><div class="scroll"><table><thead><tr><th>Version</th><th>What changed</th><th>File</th></tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p class="meta" style="margin-top:14px">SHA-256 of the newest file: <code>{b["sha256"]}</code></p></div>'
             f'<aside class="panel"><dl>{"".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts)}</dl><div class="links" style="margin-top:14px">{links}</div></aside></div>{in_addon(a)}{latest(a)}</div>')
 
@@ -220,7 +233,7 @@ values = {
     "repos": "".join(tile(n, x, "https://github.com/SlimefunNewHorizons/" + n, "#8fa3ad") for n, x in dc["repos"]),
     "mc": MC, "total": str(total), "all": str(len(items)), "tested": str(len(states)), "ok": str(ok), "outside": str(outside), "bad": str(len(states) - ok - outside), "pct": f"{ok / len(states) * 100:.0f}",
     "builds": str(sum(len(mirror[a["key"]]["builds"]) for a in items)), "testdate": boot["date"], "bench": bench,
-    "starter": "".join(f'<tr><td><b>{n.replace("Slimefun6", "Slimefun 6")}</b></td><td>{esc(t[1])}</td><td><a href="{file_url(mirror[by_name[n.lower()]]["builds"][0])}">Download</a></td></tr>' for n, t in starter.items()),
+    "starter": "".join(f'<tr><td><b>{n.replace("Slimefun6", "Slimefun 6")}</b></td><td>{esc(t[1])}</td><td><a href="{file_url(mirror[by_name[n.lower()]]["builds"][0])}" aria-label="Download {esc(n.replace("Slimefun6", "Slimefun 6"))} {esc(mirror[by_name[n.lower()]]["builds"][0]["version"])}">Download</a></td></tr>' for n, t in starter.items()),
     "options": "".join(f"<option>{esc(c)}</option>" for c in sorted({a["category"] for a in items})), "cards": "".join(map(card, items)),
     "reportoptions": reportoptions, "islecount": str(len(items)), "islelist": islelist,
     "actrepos": str(len(tracked)), "actiso": act["checked"], "actchecked": date(act["checked"], True) + " at " + act["checked"][11:16] + " UTC", "actcards": "".join(map(act_card, hot)), "actlog": act_log(),
@@ -268,15 +281,15 @@ def write(path, title, desc, body, base="", active="", graph=(), changed=None):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Slimefun 6"><meta property="og:image" content="{SITE}static/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="{base}site.webmanifest"><link rel="alternate" type="text/plain" title="Summary for AI agents" href="{base}llms.txt"><script type="application/ld+json">{ld}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%2386dc55' d='M0 0h8v8H0z'/%3E%3Cpath fill='%2317301f' d='M1 2h2v2H1zM5 2h2v2H5zM4 5h1v1H4z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="{base}static/site.css"></head><body><canvas id="grid" aria-hidden="true"></canvas>
+<link rel="stylesheet" href="{base}static/site.css"></head><body><canvas id="grid" aria-hidden="true"></canvas><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap"><a class="brand" href="{base}index.html"><i></i>Slimefun 6</a><nav aria-label="Main">{menu}<a href="{base}index.html#discord">Discord</a><button id="sound" type="button">Sound on</button></nav></div></header>
-<main class="wrap">{body}</main>
+<main id="main" class="wrap">{body}</main>
 <footer><div class="wrap"><div class="credits">
 <div class="who"><a href="https://github.com/JackStar6677-1"><img src="{base}static/jackstar.webp" alt="JackStar6677-1 on GitHub" width="56" height="56" loading="lazy"></a><p><b>Sponsored by <a href="https://github.com/JackStar6677-1">JackStar6677-1</a></b><br>Founder and maintainer</p></div>
 <div class="who"><a href="https://web.drakescraft.cl/"><img src="{base}static/drakescraft.webp" alt="DrakesCraft website" width="56" height="56" loading="lazy"></a><p><b>Built around <a href="https://web.drakescraft.cl/">DrakesCraft</a></b><br>The server that uses this set daily</p></div>
 <div class="who"><i class="star" aria-hidden="true"></i><p><b>Runs on Star</b><br>The server that builds and serves the plugin files</p></div></div>
 <p class="links"><a href="https://github.com/JackStar6677-1">JackStar6677-1 on GitHub</a><a href="https://github.com/SlimefunNewHorizons">SlimefunNewHorizons on GitHub</a><a href="https://discord.gg/BfV4ve3ZNY">Slimefun: New Horizons Discord (help and addons)</a><a href="https://discord.gg/rv3vtXZTk7">DrakesCraft Discord (our server)</a><a href="https://web.drakescraft.cl/index-en.html">DrakesCraft website</a><a href="https://github.com/SlimefunNewHorizons/Slimefun6">Slimefun 6 source</a><a href="https://maven.drakescraft.cl">Maven for developers</a></p>
-<p>Independent community project by DrakesCraft Labs, not affiliated with Mojang or the original Slimefun team. Addons keep their original authors and licenses. Wrong credit? <a href="https://github.com/SlimefunNewHorizons/addons/issues">Tell us</a> and we will fix it. Found a bug? <a href="{base}report.html">Report it here</a>.</p></div></footer><script defer src="{base}static/site.js"></script>{scene}</body></html>
+<p>Independent community project by DrakesCraft Labs, not affiliated with Mojang or the original Slimefun team. Addons keep their original authors and licenses. Wrong credit? <a href="https://github.com/SlimefunNewHorizons/addons/issues">Tell us</a> and we will fix it. Found a bug? <a href="{base}report.html">Report an addon bug</a> or <a href="{base}report.html?kind=web">Report a bug on this page</a>.</p></div></footer><script defer src="{base}static/site.js"></script>{scene}</body></html>
 """
     (root / "docs" / path).write_text(out, encoding="utf-8", newline="\n")
 

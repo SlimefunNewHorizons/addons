@@ -1,13 +1,14 @@
 <div class="guide top"><h1>Build a Slimefun server</h1>
-<p>You need a computer or host where you can choose the Java version and upload plugin files. We ran this exact set with 3 GB of memory and no players; plan for more once people join and build machines.</p>
+<p>You need a computer or host where you can choose the Java version and upload plugin files. Memory guide: our empty-server startup test ran this set with 3 GB of Java heap and no players; for a small server with players, give Java 4 GB (<code>-Xms4G -Xmx4G</code> in step 3) on a host with at least 5 GB total RAM so the operating system keeps ~1 GB of headroom. Scale up to 6–8 GB+ as player count, view distance, and Slimefun machine farms grow.</p>
 <h2>1. Install Java 25</h2>
 <p>Many of the addon files are compiled for Java 25 and will not load on anything older. Get it from <a href="https://adoptium.net/temurin/releases/?version=25">Adoptium</a>, then check it:</p>
 <pre>java -version</pre>
 <h2>2. Get Purpur {{mc}}</h2>
-<p>Create an empty folder and save <a href="https://api.purpurmc.org/v2/purpur/{{mc}}/latest/download">Purpur {{mc}}</a> in it as <code>purpur.jar</code>.</p>
+<p>Create an empty folder and save <a href="https://api.purpurmc.org/v2/purpur/{{mc}}/latest/download" aria-label="Download Purpur {{mc}}">Purpur {{mc}}</a> in it as <code>purpur.jar</code>.</p>
 <div class="note"><p><b>Pick {{mc}}, not the newest version.</b> Purpur already has later releases, but these addons are built for {{mc}}.</p></div>
 <h2>3. Start it once</h2>
 <pre>java -Xms4G -Xmx4G -jar purpur.jar nogui</pre>
+<p class="meta">This allocates 4 GB of heap for a small server with players (compared to 3 GB in our empty startup test). Leave ~1 GB free for the OS, and raise both values to <code>6G</code> or <code>8G</code> as more players and machines join.</p>
 <p>It stops and leaves a file called <code>eula.txt</code>. Read the <a href="https://aka.ms/MinecraftEULA">Minecraft EULA</a>; if you accept it, change <code>eula=false</code> to <code>eula=true</code>. Start again, wait for <code>Done</code>, then type <code>stop</code>.</p>
 <h2>4. Add Slimefun and a few addons</h2>
 <p>Put these files in the <code>plugins</code> folder. This is a small set that we started together on a clean server.</p>

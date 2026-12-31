@@ -6,8 +6,36 @@ const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt()};`);
 const saved = k => { try { return new Set(JSON.parse(localStorage[k] || '[]')); } catch { return new Set(); } }, keep = (k, s) => { try { localStorage[k] = JSON.stringify([...s]); } catch {} };
 const room = () => stage.style.setProperty('--h', document.querySelector('header').offsetHeight + 'px'); room(); addEventListener('resize', room);
 let gl, D;
-try { gl = new T.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); D = await fetch('islands.json').then(r => r.json()); } catch { stage.classList.add('nogl'); }
-if (gl && D) start();
+try { D = await fetch('islands.json').then(r => r.json()); } catch {}
+const hasHardwareWebGL = () => {
+  try {
+    const test = document.createElement('canvas');
+    const ctx = test.getContext('webgl2', { failIfMajorPerformanceCaveat: true }) || test.getContext('webgl', { failIfMajorPerformanceCaveat: true });
+    if (!ctx) return false;
+    const dbg = ctx.getExtension('WEBGL_debug_renderer_info');
+    if (dbg) {
+      const r = String(ctx.getParameter(dbg.UNMASKED_RENDERER_WEBGL) || '');
+      if (/swiftshader|llvmpipe|softpipe|software|basic render driver|mesa offscreen/i.test(r)) return false;
+    }
+    return true;
+  } catch { return false; }
+};
+const fallback = () => {
+  stage.classList.add('nogl');
+  $('wscore').textContent = D ? `3D map unavailable on this browser — browse all ${D.islands.length} addon islands below.` : '3D map unavailable on this browser — browse all addons in the list below.';
+  if (D && D.islands && !$('wfallback')) {
+    const grid = document.createElement('div');
+    grid.id = 'wfallback';
+    grid.className = 'grid wfb';
+    grid.innerHTML = D.islands.map(o => `<a class="card panel wfc" href="addon/${esc(o.s)}.html"><b>${esc(o.n)}</b><span class="meta">${esc(o.c)}</span><p>${esc(o.t)}</p></a>`).join('');
+    stage.append(grid);
+  }
+  for (const a of document.querySelectorAll('section .tags a.tag[href^="#"]')) a.setAttribute('href', 'addon/' + a.getAttribute('href').slice(1) + '.html');
+};
+if (D && hasHardwareWebGL()) {
+  try { gl = new T.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); } catch {}
+}
+if (gl && D) start(); else fallback();
 
 function start() {
   const scene = new T.Scene(), cam = new T.PerspectiveCamera(38, 1, .5, 700);

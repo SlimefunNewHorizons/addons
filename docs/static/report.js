@@ -5,13 +5,13 @@ const make = (tag, props = {}, ...kids) => { const e = Object.assign(document.cr
 const day = t => new Date(t * 1000).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 const STATUS = { new: ['New', 'Waiting for a person to read it.'], info: ['Needs information', 'We need a little more to find the cause.'], added: ['Information added', 'Thank you. We will read what you added.'], review: ['Under review', 'We are looking into it.'], fixed: ['Fixed', ''], notbug: ['Not a bug', 'It works this way on purpose, or the cause is outside our files.'], dup: ['Duplicate', ''], solved: ['Closed by the reporter', 'It is solved.'], rejected: ['Closed', 'This report was not accepted, and its content was deleted.'] };
 const NEED = { steps: 'The exact steps that cause it', versions: 'The addon file date or version, and the Slimefun and Minecraft versions', log: 'The server log or the Slimefun error report file', photo: 'A photo of the problem', video: 'A video that shows it', addon: 'Which addon the item or machine comes from', alone: 'Whether it still happens with only Slimefun and this addon installed', expected: 'What you expected to happen', when: 'The date and time it happened', spot: 'The world and the coordinates', items: 'The exact items or money, and how many' };
-const SAY = { addon: 'Choose an addon, or "I\'m not sure".', title: 'Write one sentence with at least 10 characters.', detail: 'Tell us a bit more: at least 80 characters.', credit: 'Use 2 to 40 characters, without links or the symbols < > @ #.', premium: 'Java names have 3 to 16 letters, numbers or underscores. If this is another kind of name, clear the box below.', video: 'Use the full https link of a video on YouTube, Streamable, Medal, Twitch, Vimeo, Imgur or Google Drive.', versions: 'Keep each version under 60 characters.',
+const SAY = { addon: 'Choose an addon, or "I\'m not sure".', page_url: 'Use a valid http:// or https:// page URL without private tokens.', title: 'Write one sentence with at least 10 characters.', detail: 'Tell us a bit more: at least 80 characters.', credit: 'Use 2 to 40 characters, without links or the symbols < > @ #.', premium: 'Java names have 3 to 16 letters, numbers or underscores. If this is another kind of name, clear the box below.', video: 'Use the full https link of a video on YouTube, Streamable, Medal, Twitch, Vimeo, Imgur or Google Drive.', versions: 'Keep each version under 60 characters.',
   photo: 'This photo could not be read, or it is too detailed. Send a screenshot or a smaller PNG, JPG or WebP photo.', log: 'This does not look like a text log. Unzip it first if it ends in .gz or .zip.', size: 'This file is too large.', enough: 'This report cannot take more files or notes.', closed: 'This report is closed. Send a new one if it happens again.', slow: 'You have sent a lot in a short time. Wait an hour and try again.', busy: 'We are busy right now. Try again in a minute.', full: 'We have many reports waiting. Try again tomorrow.',
   text: 'Write at least 10 characters.', missing: 'We could not find this report. Check that the link is complete. It may also have been deleted.', net: 'We could not reach the report service. Check your connection and try again.' };
 const say = k => SAY[k] || 'Something went wrong on our side. Try again in a few minutes.';
 const stored = () => { try { const l = JSON.parse(localStorage.sfReports || '[]'); return Array.isArray(l) ? l.filter(r => /^\d+\.[\w-]{32}$/.test(r?.ref)) : []; } catch { return []; } };
 const store = l => { try { localStorage.sfReports = JSON.stringify(l.slice(0, 40)); return true; } catch { return false; } };
-const names = Object.fromEntries([...el.addon.options].filter(o => o.value).map(o => [o.value, o.text])); names['not-sure'] = 'Addon not known yet'; names.server = 'DrakesCraft server';
+const names = Object.fromEntries([...el.addon.options].filter(o => o.value).map(o => [o.value, o.text])); names['not-sure'] = 'Addon not known yet'; names.server = 'DrakesCraft server'; names.website = 'Website (sf.drakescraft.cl)'; names.security = 'Security & privacy';
 const nameOf = s => names[s] || 'Another addon';
 const plain = s => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
 
@@ -62,17 +62,34 @@ addEventListener('paste', e => { const l = [...e.clipboardData?.files || []].fil
 
 // ---- the form ----
 const shots = picker({ drop: $('drop'), input: $('photos'), button: $('pick'), list: $('thumbs'), error: $('e-photo'), room: () => 4 });
-const TEXTS = ['title', 'detail', 'video', 'mc', 'sf', 'ver', 'credit'], PICKS = ['addon', 'place'];
+const TEXTS = ['title', 'detail', 'video', 'mc', 'sf', 'ver', 'credit', 'page_url', 'device', 'lang'], PICKS = ['addon', 'place'];
 const secret = () => btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(24)))).replace(/\+/g, '-').replace(/\//g, '_');
 let key = secret();   // the private half of the link. Kept until the report arrives, so sending twice never makes two reports
 const sync = () => {
-  const old = el.place.value === 'old'; $('old').hidden = !old; $('server').hidden = el.place.value !== 'drakescraft'; $('rest').hidden = old || el.place.value === 'drakescraft'; 
-  $('unsure').hidden = el.addon.value !== 'not-sure';
+  const place = el.place.value, old = place === 'old', srv = place === 'drakescraft', web = place === 'web', sec = place === 'security';
+  $('old').hidden = !old; $('server').hidden = !srv; $('rest').hidden = old || srv;
+  $('sec-note').hidden = !sec;
+  $('web-fields').hidden = !web;
+  $('addon-wrap').hidden = web;
+  $('tech').hidden = web;
+  $('video-wrap').hidden = web;
+  $('premium-wrap').hidden = web;
+  $('unsure').hidden = web || el.addon.value !== 'not-sure';
+  el.addon.required = !web && !sec;
+  $('lbl-title').textContent = web ? 'What is wrong on the page, in one sentence?' : 'What goes wrong, in one sentence?';
+  el.title.placeholder = web ? 'Filter count resets when pressing Back on Addons page' : 'Cargo node stops moving items after a restart';
+  $('lbl-detail').textContent = web ? 'Steps to reproduce, what you expected, and what happened instead' : 'What happened, step by step?';
+  el.detail.placeholder = web ? '1. Page or button I used…\n2. What I expected…\n3. What happened instead…' : '1. I placed…\n2. I clicked…\n3. I expected… but instead…';
+  $('lbl-media').innerHTML = web ? 'Screenshot <span class="opt">optional, helps a lot</span>' : 'Show it <span class="opt">at least one helps a lot</span>';
+  $('lbl-credit').textContent = web ? 'Name or handle you want us to show' : 'Minecraft name, or the name you want us to show';
+  $('priv-note').textContent = sec
+    ? 'Confidential report: nothing (not even the ticket number, addon name, or submission date) is ever published publicly before human review. Do not include passwords or secrets you do not need to share.'
+    : 'Do not include passwords, real names or addresses. Your text, photos, video and log stay private: only our team and the AI tools we use to find bugs read them. The list below shows the report number, the addon and the date at once. If we accept the report, it also shows a short title and your credit name.';
   const n = el.detail.value.trim().length; $('count').textContent = n < 80 ? `${80 - n} more characters` : `${n.toLocaleString('en')} of 6,000`; $('count').classList.toggle('good', n >= 80);
 };
 form.oninput = e => { const x = $('e-' + e.target.name); if (x) { x.textContent = ''; e.target.removeAttribute('aria-invalid'); } if (e.target.name === 'premium') { $('e-credit').textContent = ''; } sync(); try { sessionStorage.sfDraft = JSON.stringify({ key, ...Object.fromEntries([...TEXTS, ...PICKS].map(k => [k, el[k].value])) }); } catch {} };
 try { const d = JSON.parse(sessionStorage.sfDraft || '{}'); for (const k of [...TEXTS, ...PICKS]) if (typeof d[k] === 'string') el[k].value = d[k]; if (/^[\w-]{32}$/.test(d.key)) key = d.key; } catch {}
-const MARKED = ['addon', 'title', 'detail', 'video', 'credit'];
+const MARKED = ['addon', 'title', 'detail', 'video', 'credit', 'page_url'];
 for (const k of MARKED) el[k].setAttribute('aria-describedby', 'e-' + k);
 
 const fail = (k, text) => { const f = k === 'premium' ? 'credit' : k; $('e-' + f).textContent = text || say(k); if (el[f]) { el[f].setAttribute('aria-invalid', true); return el[f]; } };
@@ -81,14 +98,22 @@ form.onsubmit = async e => {
   e.preventDefault();
   const v = Object.fromEntries([...TEXTS, ...PICKS, 'website'].map(k => [k, el[k].value.trim()])); v.premium = el.premium.checked; v.secret = key;
   form.querySelectorAll('.err').forEach(x => x.textContent = ''); $('msg').textContent = '';
-  const log = $('log').files[0], wrong = [];
-  if (!v.addon) wrong.push(fail('addon'));
+  const web = v.place === 'web', sec = v.place === 'security';
+  if (web) { v.addon = 'website'; v.premium = false; v.mc = v.sf = v.ver = v.video = ''; v.kind = 'web'; }
+  if (sec) { if (!v.addon) v.addon = 'not-sure'; v.kind = 'security'; v.confidential = true; }
+  const log = web ? null : $('log').files[0], wrong = [];
+  if (!web && !sec && !v.addon) wrong.push(fail('addon'));
+  if (web && v.page_url && !/^https?:\/\/\S+$/i.test(v.page_url)) wrong.push(fail('page_url'));
   if (v.title.length < 10) wrong.push(fail('title'));
   if (v.detail.length < 80) wrong.push(fail('detail'));
-  if (v.video && !VIDEO.test(v.video)) wrong.push(fail('video'));
+  if (!web && v.video && !VIDEO.test(v.video)) wrong.push(fail('video'));
   if (log && log.size > 1 << 20) { $('tech').open = true; $('e-log').textContent = 'This log is over 1 MB. Send only the part with the error.'; wrong.push($('log')); }
   if (v.premium ? !/^\w{3,16}$/.test(v.credit) : v.credit.length < 2 || /https?:|www\.|discord\.gg|[<>@#]/i.test(v.credit)) wrong.push(fail(v.premium && v.credit ? 'premium' : 'credit'));
   if (wrong.length) { wrong[0].focus(); $('msg').textContent = 'Check the fields marked above.'; return; }
+  if (web) {
+    const meta = [v.page_url && `Page URL: ${v.page_url}`, v.device && `Device/Browser: ${v.device}`, v.lang && `Language: ${v.lang}`].filter(Boolean);
+    if (meta.length) v.detail = meta.join('\n') + '\n\n' + v.detail;
+  }
   const b = $('send'); b.disabled = true; $('msg').textContent = 'Sending…';
   try {
     const r = await call('new', v), missed = [];
@@ -192,10 +217,17 @@ $('b-addon').onchange = $('b-status').onchange = list;
 
 // report.html#r=<private link> opens a report. report.html#addon=<plugin name>&v=&mc=&sf=&err= fills in the form.
 function route() {
-  const q = new URLSearchParams(location.hash.slice(1)), ref = q.get('r');
+  const qs = new URLSearchParams(location.search), q = new URLSearchParams(location.hash.slice(1)), ref = q.get('r');
   $('v-form').hidden = !!ref; $('v-status').hidden = !ref; paste = ref ? null : shots; mine();
   if (ref) { scrollTo(0, 0); follow(ref); return; }
-  if (q.has('server')) el.place.value = 'drakescraft';
+  const kind = qs.get('kind') || q.get('kind');
+  if (kind === 'web') {
+    el.place.value = 'web';
+    if (!el.page_url.value && document.referrer) {
+      try { const u = new URL(document.referrer); if (u.origin === location.origin && !u.pathname.endsWith('/report.html')) el.page_url.value = u.origin + u.pathname + u.search; } catch {}
+    }
+  } else if (kind === 'security') el.place.value = 'security';
+  else if (q.has('server')) el.place.value = 'drakescraft';
   const a = q.get('addon'); if (a) { const o = [...el.addon.options].find(o => o.value && (plain(o.value) === plain(a) || plain(o.text) === plain(a))); if (o) el.addon.value = o.value; }
   for (const [k, f] of [['v', 'ver'], ['mc', 'mc'], ['sf', 'sf']]) if (q.get(k)) { el[f].value = q.get(k).slice(0, 60); $('tech').open = true; }
   if (q.get('err') && !el.detail.value) el.detail.value = `The server shows this error:\n${q.get('err').slice(0, 1500)}\n\nWhat I was doing:\n`;
