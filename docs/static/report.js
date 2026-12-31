@@ -99,8 +99,8 @@ form.onsubmit = async e => {
   const v = Object.fromEntries([...TEXTS, ...PICKS, 'website'].map(k => [k, el[k].value.trim()])); v.premium = el.premium.checked; v.secret = key;
   form.querySelectorAll('.err').forEach(x => x.textContent = ''); $('msg').textContent = '';
   const web = v.place === 'web', sec = v.place === 'security';
-  if (web) { v.addon = 'website'; v.premium = false; v.mc = v.sf = v.ver = v.video = ''; v.kind = 'web'; }
-  if (sec) { if (!v.addon) v.addon = 'not-sure'; v.kind = 'security'; v.confidential = true; }
+  if (web) { v.place = 'other'; v.addon = 'website'; v.premium = false; v.mc = v.sf = v.ver = v.video = ''; v.kind = 'web'; v.device_browser = v.device || ''; if (v.page_url) v.page_url = v.page_url.split('#')[0]; }
+  if (sec) { v.place = 'other'; if (!v.addon) v.addon = 'not-sure'; v.kind = 'security'; v.confidential = true; }
   const log = web ? null : $('log').files[0], wrong = [];
   if (!web && !sec && !v.addon) wrong.push(fail('addon'));
   if (web && v.page_url && !/^https?:\/\/\S+$/i.test(v.page_url)) wrong.push(fail('page_url'));
